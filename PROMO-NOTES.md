@@ -77,3 +77,19 @@
 - Individual template Gumroad product IDs are still unavailable, so single-template pages send buyers to the Gumroad bundle or email ordering.
 - Gumroad account approval and payout settings must be verified by the owner.
 - USDC remains available on request only; no public address is promoted on the main pages.
+
+## Value stack + high-intent landing pages pass
+- Added a reusable value stack to every page with a Gumroad link: price, exact 25-template list, formats, license, instant delivery, 14-day file-quality guarantee, and a card-vs-USDC comparison.
+- Added three high-intent landing pages:
+  - /invoice-template-for-consultants/
+  - /contract-template-for-freelance-designers/
+  - /proposal-template-for-web-designers/
+- Wired the new pages into the homepage footer, the freelance templates page, and sitemap.xml.
+- Changed product-page delivery wording to distinguish instant Gumroad bundle delivery from manual single-template email orders.
+
+## Claims: real vs needs confirmation
+- Real: 25 templates, €99 bundle, €299 separate total, CSV/Markdown formats, commercial-use license, Gumroad receipt/download, 14-day replacement/refund for corrupted, wrong, or undelivered files.
+- Real but limited: refunds are not general change-of-mind refunds after download; the guarantee is the file-quality guarantee in LICENSE_AND_REFUND_POLICY.md.
+- Real: USDC is manual and has no automatic receipt or platform refund flow. Manual USDC refunds still exist under the same policy, so the page does not claim "no refund path".
+- Needs owner confirmation: Gumroad product settings, payout/account approval, and whether each product is configured for instant delivery exactly as described.
+- Missing account access: single-template Gumroad product IDs. New landing pages therefore use a clearly labeled bundle CTA pointing at the existing Gumroad bundle; single-template checkout is marked as not live yet.
