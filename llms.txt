@@ -1,0 +1,61 @@
+# Digital Templates Store
+
+> Digital Templates Store sells 25 editable templates in CSV and Markdown, a €99 complete bundle (€299 if bought separately), a €29 per-template customization, a €79 branded setup for up to five templates, and a free 3-template starter pack. Gumroad is the card checkout; USDC is available on request and is not the promoted checkout.
+
+All prices below are the existing catalog prices. All figures are the existing catalog prices.
+
+## Money pages
+
+- [Digital Templates Store](https://digital-templates-store.sitey.my/): Homepage for the 25 editable templates, the €99 bundle, services and free starter pack.
+- [Complete Template Bundle — €99](https://digital-templates-store.sitey.my/bundle/): All 25 editable templates for €99; the same 25 bought separately total €299.
+- [All Offers](https://digital-templates-store.sitey.my/offers/): The existing bundles, single templates, customization and branded setup.
+- [Per-Template Customization — €29](https://digital-templates-store.sitey.my/customization/): One template branded with your business name, logo, colors and contact details; one revision round.
+- [Branded Template Setup — €79](https://digital-templates-store.sitey.my/branded-setup/): Up to five templates branded with your business details; one revision round across the set.
+- [Free 3-Template Starter Pack](https://digital-templates-store.sitey.my/free/): Direct downloads for the invoice CSV, budget tracker CSV and freelance proposal Markdown.
+- [Free Single Template](https://digital-templates-store.sitey.my/free-sample/): The direct-download route for one free invoice, budget or proposal template.
+- [Partner Application](https://digital-templates-store.sitey.my/partners/): Application route for referring freelancers; terms are agreed in writing.
+- [Referral Application](https://digital-templates-store.sitey.my/referral/): Points to the partner application; terms are agreed in writing.
+- [Template Buying Guides](https://digital-templates-store.sitey.my/buying-guides/): Hub for format, invoice, contract, proposal, bundle and services guides.
+- [CSV or Markdown? 25 Template Formats](https://digital-templates-store.sitey.my/template-formats-guide/): The 5 CSV and 20 Markdown templates, with real formats and prices.
+- [Freelance Invoice Template Guide](https://digital-templates-store.sitey.my/invoice-template-guide/): What a freelance invoice needs and what the €9 CSV invoice template contains.
+- [Freelance Contract Template Guide](https://digital-templates-store.sitey.my/contract-template-guide/): The €12 Markdown contract template and the clauses to check.
+- [Freelance Proposal Template Guide](https://digital-templates-store.sitey.my/proposal-template-guide/): The €12 Markdown proposal template with scope, deliverables, timeline and price.
+- [€99 Bundle vs €299 Singles](https://digital-templates-store.sitey.my/complete-bundle-guide/): The full 25-template list and the €99 bundle vs €299 separate-total comparison.
+- [Customization vs Branded Setup](https://digital-templates-store.sitey.my/branded-template-services-guide/): The €29 per-template customization and €79 branded setup services, with manual delivery.
+- [Invoice Template for Consultants — €9](https://digital-templates-store.sitey.my/invoice-template-for-consultants/): Consultant-focused page for the existing €9 CSV invoice template.
+- [Contract Template for Freelance Designers — €12](https://digital-templates-store.sitey.my/contract-template-for-freelance-designers/): Designer-focused page for the existing €12 Markdown contract template.
+- [Proposal Template for Web Designers — €12](https://digital-templates-store.sitey.my/proposal-template-for-web-designers/): Web-designer-focused page for the existing €12 Markdown proposal template.
+- [Freelance Templates](https://digital-templates-store.sitey.my/freelance-templates/): Collection page for the freelance templates in the catalog.
+- [Content Marketing Templates](https://digital-templates-store.sitey.my/content-marketing-templates/): Collection page for the content and marketing templates in the catalog.
+- [Small Business Templates](https://digital-templates-store.sitey.my/small-business-templates/): Collection page for the small-business templates in the catalog.
+- [Invoice Template — €9](https://digital-templates-store.sitey.my/templates/invoice-template/): CSV template. CSV invoice with line items, tax and payment status columns.
+- [Monthly Budget Tracker — €12](https://digital-templates-store.sitey.my/templates/monthly-budget-tracker/): CSV template. CSV budget with categories, planned vs actual and a monthly summary.
+- [Pricing Strategy Template — €12](https://digital-templates-store.sitey.my/templates/pricing-strategy-template/): Markdown template. Markdown pricing worksheet covering cost-plus, value-based and competitive pricing.
+- [Social Media Content Calendar — €9](https://digital-templates-store.sitey.my/templates/social-media-content-calendar/): CSV template. CSV calendar for planning, drafting and scheduling posts with status tracking.
+- [SEO Audit Checklist — €15](https://digital-templates-store.sitey.my/templates/seo-audit-checklist/): Markdown template. Markdown checklist covering technical, on-page, keyword, off-page and local SEO.
+- [Social Media Audit Checklist — €12](https://digital-templates-store.sitey.my/templates/social-media-audit-checklist/): Markdown template. Markdown audit for profiles, content, engagement, competitors and analytics.
+- [Cold Email Outreach Pack — €15](https://digital-templates-store.sitey.my/templates/cold-email-outreach-pack/): Markdown template. Markdown cold email templates and follow-up sequences.
+- [Freelance Proposal Template — €12](https://digital-templates-store.sitey.my/templates/freelance-proposal-template/): Markdown template. Markdown proposal with scope, deliverables, timeline, price and terms.
+- [Freelance Contract Template — €12](https://digital-templates-store.sitey.my/templates/freelance-contract-template/): Markdown template. Markdown contract sections for scope, payment, IP, confidentiality and termination.
+- [Sales Funnel Template — €15](https://digital-templates-store.sitey.my/templates/sales-funnel-template/): Markdown template. Markdown five-stage sales funnel with metrics and a weekly review.
+- [Customer Persona Template — €12](https://digital-templates-store.sitey.my/templates/customer-persona-template/): Markdown template. Markdown persona covering demographics, psychographics and buying behaviour.
+- [One-Page Business Plan — €15](https://digital-templates-store.sitey.my/templates/one-page-business-plan/): Markdown template. Markdown one-page plan with problem, solution, market, revenue, metrics and risks.
+- [Business Model Canvas — €12](https://digital-templates-store.sitey.my/templates/business-model-canvas/): Markdown template. Markdown nine-block business model canvas with a value proposition canvas.
+- [SWOT Analysis Template — €9](https://digital-templates-store.sitey.my/templates/swot-analysis-template/): Markdown template. Markdown SWOT quadrants with evidence and an action plan.
+- [Marketing Plan Template — €15](https://digital-templates-store.sitey.my/templates/marketing-plan-template/): Markdown template. Markdown marketing plan with market analysis, channel strategy and a 90-day plan.
+- [Competitor Analysis Template — €15](https://digital-templates-store.sitey.my/templates/competitor-analysis-template/): Markdown template. Markdown competitor profiles, feature matrix and pricing analysis.
+- [Goal-Setting Worksheet — €9](https://digital-templates-store.sitey.my/templates/goal-setting-worksheet/): Markdown template. Markdown SMART goals, 90-day plan and weekly check-ins.
+- [Client Onboarding Checklist — €12](https://digital-templates-store.sitey.my/templates/client-onboarding-checklist/): Markdown template. Markdown onboarding checklist for pre-kickoff, kickoff, first week and first month.
+- [Meeting Notes Template — €7](https://digital-templates-store.sitey.my/templates/meeting-notes-template/): Markdown template. Markdown meeting notes for decisions, action items and follow-ups.
+- [Project Management Tracker — €12](https://digital-templates-store.sitey.my/templates/project-management-tracker/): CSV template. CSV project tracker with tasks, milestones, dashboard, roster and formulas.
+- [SOP Template — €12](https://digital-templates-store.sitey.my/templates/sop-template/): Markdown template. Markdown standard operating procedure with process documentation and checklists.
+- [KPI Dashboard Template — €15](https://digital-templates-store.sitey.my/templates/kpi-dashboard-template/): Markdown template. Markdown KPI selection framework and monthly dashboard.
+- [Resume / CV Template — €7](https://digital-templates-store.sitey.my/templates/resume-cv-template/): Markdown template. Markdown ATS-friendly resume with summary, skills, experience and education.
+- [Habit Tracker (30-Day) — €9](https://digital-templates-store.sitey.my/templates/habit-tracker-30-day/): CSV template. CSV 30-day habit tracker with daily entries and weekly summaries.
+- [Email Templates Pack — €15](https://digital-templates-store.sitey.my/templates/email-templates-pack/): Markdown template. Markdown email templates for outreach, proposals, onboarding, updates and invoices.
+
+## Machine-readable
+
+- [Sitemap](https://digital-templates-store.sitey.my/sitemap.xml): XML sitemap of the live pages.
+- [Atom feed](https://digital-templates-store.sitey.my/feed.xml): Atom feed of the offer pages listed above.
+- [IndexNow key](https://digital-templates-store.sitey.my/e477f1573ae9440ac34d918814b2d387.txt): key file used for search-engine submission.

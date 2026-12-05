@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Digital Templates Store — offers and buying guides</title>
+  <subtitle>Real offer pages, buyer guides and service pages from Digital Templates Store.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://digital-templates-store.sitey.my/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/"/>
+  <id>https://digital-templates-store.sitey.my/feed.xml</id>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Digital Templates Store</name></author>
+  <entry>
+    <title>Digital Templates Store</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/"/>
+    <id>https://digital-templates-store.sitey.my/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Homepage for the 25 editable templates, the €99 bundle, services and free starter pack.</summary>
+  </entry>
+  <entry>
+    <title>Complete Template Bundle — €99</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/bundle/"/>
+    <id>https://digital-templates-store.sitey.my/bundle/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>All 25 editable templates for €99; the same 25 bought separately total €299.</summary>
+  </entry>
+  <entry>
+    <title>All Offers</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/offers/"/>
+    <id>https://digital-templates-store.sitey.my/offers/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>The existing bundles, single templates, customization and branded setup.</summary>
+  </entry>
+  <entry>
+    <title>Per-Template Customization — €29</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/customization/"/>
+    <id>https://digital-templates-store.sitey.my/customization/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>One template branded with your business name, logo, colors and contact details; one revision round.</summary>
+  </entry>
+  <entry>
+    <title>Branded Template Setup — €79</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/branded-setup/"/>
+    <id>https://digital-templates-store.sitey.my/branded-setup/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Up to five templates branded with your business details; one revision round across the set.</summary>
+  </entry>
+  <entry>
+    <title>Free 3-Template Starter Pack</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/free/"/>
+    <id>https://digital-templates-store.sitey.my/free/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Direct downloads for the invoice CSV, budget tracker CSV and freelance proposal Markdown.</summary>
+  </entry>
+  <entry>
+    <title>Free Single Template</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/free-sample/"/>
+    <id>https://digital-templates-store.sitey.my/free-sample/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>The direct-download route for one free invoice, budget or proposal template.</summary>
+  </entry>
+  <entry>
+    <title>Partner Application</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/partners/"/>
+    <id>https://digital-templates-store.sitey.my/partners/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Application route for referring freelancers; terms are agreed in writing.</summary>
+  </entry>
+  <entry>
+    <title>Referral Application</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/referral/"/>
+    <id>https://digital-templates-store.sitey.my/referral/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Points to the partner application; terms are agreed in writing.</summary>
+  </entry>
+  <entry>
+    <title>Template Buying Guides</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/buying-guides/"/>
+    <id>https://digital-templates-store.sitey.my/buying-guides/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Hub for format, invoice, contract, proposal, bundle and services guides.</summary>
+  </entry>
+  <entry>
+    <title>CSV or Markdown? 25 Template Formats</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/template-formats-guide/"/>
+    <id>https://digital-templates-store.sitey.my/template-formats-guide/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>The 5 CSV and 20 Markdown templates, with real formats and prices.</summary>
+  </entry>
+  <entry>
+    <title>Freelance Invoice Template Guide</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/invoice-template-guide/"/>
+    <id>https://digital-templates-store.sitey.my/invoice-template-guide/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>What a freelance invoice needs and what the €9 CSV invoice template contains.</summary>
+  </entry>
+  <entry>
+    <title>Freelance Contract Template Guide</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/contract-template-guide/"/>
+    <id>https://digital-templates-store.sitey.my/contract-template-guide/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>The €12 Markdown contract template and the clauses to check.</summary>
+  </entry>
+  <entry>
+    <title>Freelance Proposal Template Guide</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/proposal-template-guide/"/>
+    <id>https://digital-templates-store.sitey.my/proposal-template-guide/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>The €12 Markdown proposal template with scope, deliverables, timeline and price.</summary>
+  </entry>
+  <entry>
+    <title>€99 Bundle vs €299 Singles</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/complete-bundle-guide/"/>
+    <id>https://digital-templates-store.sitey.my/complete-bundle-guide/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>The full 25-template list and the €99 bundle vs €299 separate-total comparison.</summary>
+  </entry>
+  <entry>
+    <title>Customization vs Branded Setup</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/branded-template-services-guide/"/>
+    <id>https://digital-templates-store.sitey.my/branded-template-services-guide/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>The €29 per-template customization and €79 branded setup services, with manual delivery.</summary>
+  </entry>
+  <entry>
+    <title>Invoice Template for Consultants — €9</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/invoice-template-for-consultants/"/>
+    <id>https://digital-templates-store.sitey.my/invoice-template-for-consultants/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Consultant-focused page for the existing €9 CSV invoice template.</summary>
+  </entry>
+  <entry>
+    <title>Contract Template for Freelance Designers — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/contract-template-for-freelance-designers/"/>
+    <id>https://digital-templates-store.sitey.my/contract-template-for-freelance-designers/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Designer-focused page for the existing €12 Markdown contract template.</summary>
+  </entry>
+  <entry>
+    <title>Proposal Template for Web Designers — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/proposal-template-for-web-designers/"/>
+    <id>https://digital-templates-store.sitey.my/proposal-template-for-web-designers/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Web-designer-focused page for the existing €12 Markdown proposal template.</summary>
+  </entry>
+  <entry>
+    <title>Freelance Templates</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/freelance-templates/"/>
+    <id>https://digital-templates-store.sitey.my/freelance-templates/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Collection page for the freelance templates in the catalog.</summary>
+  </entry>
+  <entry>
+    <title>Content Marketing Templates</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/content-marketing-templates/"/>
+    <id>https://digital-templates-store.sitey.my/content-marketing-templates/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Collection page for the content and marketing templates in the catalog.</summary>
+  </entry>
+  <entry>
+    <title>Small Business Templates</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/small-business-templates/"/>
+    <id>https://digital-templates-store.sitey.my/small-business-templates/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Collection page for the small-business templates in the catalog.</summary>
+  </entry>
+  <entry>
+    <title>Invoice Template — €9</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/invoice-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/invoice-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>CSV template. CSV invoice with line items, tax and payment status columns.</summary>
+  </entry>
+  <entry>
+    <title>Monthly Budget Tracker — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/monthly-budget-tracker/"/>
+    <id>https://digital-templates-store.sitey.my/templates/monthly-budget-tracker/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>CSV template. CSV budget with categories, planned vs actual and a monthly summary.</summary>
+  </entry>
+  <entry>
+    <title>Pricing Strategy Template — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/pricing-strategy-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/pricing-strategy-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown pricing worksheet covering cost-plus, value-based and competitive pricing.</summary>
+  </entry>
+  <entry>
+    <title>Social Media Content Calendar — €9</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/social-media-content-calendar/"/>
+    <id>https://digital-templates-store.sitey.my/templates/social-media-content-calendar/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>CSV template. CSV calendar for planning, drafting and scheduling posts with status tracking.</summary>
+  </entry>
+  <entry>
+    <title>SEO Audit Checklist — €15</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/seo-audit-checklist/"/>
+    <id>https://digital-templates-store.sitey.my/templates/seo-audit-checklist/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown checklist covering technical, on-page, keyword, off-page and local SEO.</summary>
+  </entry>
+  <entry>
+    <title>Social Media Audit Checklist — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/social-media-audit-checklist/"/>
+    <id>https://digital-templates-store.sitey.my/templates/social-media-audit-checklist/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown audit for profiles, content, engagement, competitors and analytics.</summary>
+  </entry>
+  <entry>
+    <title>Cold Email Outreach Pack — €15</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/cold-email-outreach-pack/"/>
+    <id>https://digital-templates-store.sitey.my/templates/cold-email-outreach-pack/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown cold email templates and follow-up sequences.</summary>
+  </entry>
+  <entry>
+    <title>Freelance Proposal Template — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/freelance-proposal-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/freelance-proposal-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown proposal with scope, deliverables, timeline, price and terms.</summary>
+  </entry>
+  <entry>
+    <title>Freelance Contract Template — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/freelance-contract-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/freelance-contract-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown contract sections for scope, payment, IP, confidentiality and termination.</summary>
+  </entry>
+  <entry>
+    <title>Sales Funnel Template — €15</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/sales-funnel-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/sales-funnel-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown five-stage sales funnel with metrics and a weekly review.</summary>
+  </entry>
+  <entry>
+    <title>Customer Persona Template — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/customer-persona-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/customer-persona-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown persona covering demographics, psychographics and buying behaviour.</summary>
+  </entry>
+  <entry>
+    <title>One-Page Business Plan — €15</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/one-page-business-plan/"/>
+    <id>https://digital-templates-store.sitey.my/templates/one-page-business-plan/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown one-page plan with problem, solution, market, revenue, metrics and risks.</summary>
+  </entry>
+  <entry>
+    <title>Business Model Canvas — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/business-model-canvas/"/>
+    <id>https://digital-templates-store.sitey.my/templates/business-model-canvas/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown nine-block business model canvas with a value proposition canvas.</summary>
+  </entry>
+  <entry>
+    <title>SWOT Analysis Template — €9</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/swot-analysis-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/swot-analysis-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown SWOT quadrants with evidence and an action plan.</summary>
+  </entry>
+  <entry>
+    <title>Marketing Plan Template — €15</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/marketing-plan-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/marketing-plan-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown marketing plan with market analysis, channel strategy and a 90-day plan.</summary>
+  </entry>
+  <entry>
+    <title>Competitor Analysis Template — €15</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/competitor-analysis-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/competitor-analysis-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown competitor profiles, feature matrix and pricing analysis.</summary>
+  </entry>
+  <entry>
+    <title>Goal-Setting Worksheet — €9</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/goal-setting-worksheet/"/>
+    <id>https://digital-templates-store.sitey.my/templates/goal-setting-worksheet/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown SMART goals, 90-day plan and weekly check-ins.</summary>
+  </entry>
+  <entry>
+    <title>Client Onboarding Checklist — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/client-onboarding-checklist/"/>
+    <id>https://digital-templates-store.sitey.my/templates/client-onboarding-checklist/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown onboarding checklist for pre-kickoff, kickoff, first week and first month.</summary>
+  </entry>
+  <entry>
+    <title>Meeting Notes Template — €7</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/meeting-notes-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/meeting-notes-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown meeting notes for decisions, action items and follow-ups.</summary>
+  </entry>
+  <entry>
+    <title>Project Management Tracker — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/project-management-tracker/"/>
+    <id>https://digital-templates-store.sitey.my/templates/project-management-tracker/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>CSV template. CSV project tracker with tasks, milestones, dashboard, roster and formulas.</summary>
+  </entry>
+  <entry>
+    <title>SOP Template — €12</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/sop-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/sop-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown standard operating procedure with process documentation and checklists.</summary>
+  </entry>
+  <entry>
+    <title>KPI Dashboard Template — €15</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/kpi-dashboard-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/kpi-dashboard-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown KPI selection framework and monthly dashboard.</summary>
+  </entry>
+  <entry>
+    <title>Resume / CV Template — €7</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/resume-cv-template/"/>
+    <id>https://digital-templates-store.sitey.my/templates/resume-cv-template/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown ATS-friendly resume with summary, skills, experience and education.</summary>
+  </entry>
+  <entry>
+    <title>Habit Tracker (30-Day) — €9</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/habit-tracker-30-day/"/>
+    <id>https://digital-templates-store.sitey.my/templates/habit-tracker-30-day/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>CSV template. CSV 30-day habit tracker with daily entries and weekly summaries.</summary>
+  </entry>
+  <entry>
+    <title>Email Templates Pack — €15</title>
+    <link rel="alternate" type="text/html" href="https://digital-templates-store.sitey.my/templates/email-templates-pack/"/>
+    <id>https://digital-templates-store.sitey.my/templates/email-templates-pack/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Markdown template. Markdown email templates for outreach, proposals, onboarding, updates and invoices.</summary>
+  </entry>
+</feed>
