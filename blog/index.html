@@ -48,6 +48,12 @@
       "logo": "https://digital-templates-store.sitey.my/images/social-promo.jpg"
     },
     {
+      "@type": "WebSite",
+      "name": "Digital Templates Store Blog",
+      "url": "https://digital-templates-store.sitey.my/blog/",
+      "description": "Templates, automation and productivity for freelancers and small businesses."
+    },
+    {
       "@type": "Blog",
       "name": "Digital Templates Store blog",
       "url": "https://digital-templates-store.sitey.my/blog/"
@@ -59,6 +65,11 @@
 <link rel="icon" href="/assets/favicon.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Digital Templates Store Blog" href="feed.xml">
+<!-- ANALYTICS_HOOK_PLACEHOLDER
+Privacy-friendly analytics is disabled by default. To enable, replace this comment with one of:
+  Plausible: <script defer data-domain="digital-templates-store.sitey.my" src="https://plausible.io/js/script.js"></script>
+  Umami:     <script async defer data-website-id="YOUR_UMAMI_WEBSITE_ID" src="https://your-umami-instance/script.js"></script>
+No data is collected until you add a provider. -->
 </head>
 <body>
 <div class="wrap">
@@ -127,6 +138,7 @@
 </section>
 <script>
 var LEAD_ENDPOINT='https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads';
+var FORMSPREE_ENDPOINT=''; // Set to https://formspree.io/f/your-form-id to enable the documented fallback.
 function buildLeadMailto(email){return 'mailto:medinaskatter@gmail.com?subject='+encodeURIComponent('Free Starter Pack Request')+'&body='+encodeURIComponent('Please send the free starter template to: '+email);}
 document.addEventListener('DOMContentLoaded',function(){
   var f=document.getElementById('blogLeadForm'); if(!f) return;

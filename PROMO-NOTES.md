@@ -51,3 +51,17 @@
 - Gumroad individual product IDs are not available; product pages still use mailto ordering.
 - Lead capture depends on the Freebuff lead worker; if it is removed, switch to Formspree and update LEAD_ENDPOINT in index.html, blog/index.html, and templates/*/index.html.
 - No real testimonials or sales data yet; avoid inventing social proof.
+
+## SEO and resilience pass completed
+- Confirmed robots.txt and sitemap.xml are present and return 200.
+- Added WebSite JSON-LD to the homepage and blog index; all pages already have canonical, Open Graph, and Twitter tags; JSON-LD validated.
+- Added privacy-friendly analytics placeholder hook to all 50 HTML pages with activation instructions.
+- Added Formspree fallback constant and documented activation steps in docs/FORMSPREE-FALLBACK.md.
+- Created docs/promotion-content/ with 3 publishable blog posts, 5 social posts, and a 5-email nurture sequence.
+- Extended docs/monetization-roadmap.md with 5 additional revenue streams with pricing and implementation points.
+
+## Remaining blockers
+- Analytics is disabled until a provider account and site ID are added.
+- Formspree fallback is documented but inactive until FORMSPREE_ENDPOINT is set.
+- /website/ is a duplicate of the homepage and is intentionally not in the sitemap.
+- Affiliate commission IDs and Gumroad product IDs are still unavailable.

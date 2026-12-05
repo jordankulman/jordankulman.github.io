@@ -23,3 +23,34 @@
 1. White-label licensing for agencies.
 2. Bundle upgrades (Freelancer, Business, Complete).
 3. Optional migration from GitHub Pages to a host with cleaner analytics and forms.
+
+## Additional logical revenue streams
+
+### 1. Template customization service
+- **Offer:** adapt any template to the client's brand, currency, tax rules, and workflow.
+- **Price:** €29 (light edits), €79 (full brand + workflow), €149 (multi-file set).
+- **Implementation:** reuse `/customization/` and `/services/` pages; add a short intake form (name, template, brand assets, deadline) that posts to the lead worker with `source=customization`; deliver via email/Gumroad private link.
+- **Upsell:** bundle customization with the template purchase.
+
+### 2. White-label licensing for agencies
+- **Offer:** agencies resell the templates under their own brand.
+- **Price:** €199 one-time license or €29/month for updates.
+- **Implementation:** `/branded-setup/` page already exists; add a license key field stored in a simple JSON file per client; deliver branded PDFs/Sheets; track renewals in the Monthly Budget Tracker.
+- **Upsell:** branded onboarding package and monthly retainer.
+
+### 3. Store affiliate program
+- **Offer:** partners earn 20-30% on referrals to the bundle and single templates.
+- **Price:** commission only; no fixed cost.
+- **Implementation:** create `/partners/` landing (exists), issue unique coupon codes via Gumroad, track clicks with UTM parameters, pay monthly via PayPal/bank transfer; document payout rules in `PROMO-NOTES.md`.
+- **Upsell:** top affiliates get early access to new templates.
+
+### 4. Membership / template club
+- **Offer:** new template every month plus updates to existing ones.
+- **Price:** €9/month or €89/year.
+- **Implementation:** use Gumroad membership; gate a private "members" folder; announce new drops via the nurture email list; track churn with the budget tracker.
+- **Upsell:** annual plan discount and lifetime upgrade.
+
+### 5. Sponsored tool recommendations
+- **Offer:** one sponsored slot on `/affiliates/` and in the newsletter once traffic justifies it.
+- **Price:** €50-€200 per placement.
+- **Implementation:** keep recommendations labeled as sponsored; only accept tools already used in the templates; rotate monthly; disclose in the privacy policy.
