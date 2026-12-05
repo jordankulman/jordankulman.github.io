@@ -3,7 +3,7 @@
 Ready-to-copy listing content for Etsy, Gumroad, and Payhip.
 **Audit note:** All 25 template files were reviewed (invoices, budgets, calendars, checklists, proposals, contracts, strategy, marketing, operations). Each is complete, well-structured, includes sample data and usage instructions, and is professional enough to sell at €7–€15. No rewrites were needed.
 
-**USDC payment address (include in listings where payment is collected off-platform):** `0x96905a6d83e753ef89321f0529b59e5971e28287`
+**Primary checkout:** https://medinaskat.gumroad.com/l/template-bundle-access — card payment, instant download, automatic receipt. PayPal and bank transfer are available by email; USDC on request only.
 
 ---
 

@@ -65,7 +65,7 @@
 **Payment terms:**
 - 50% deposit to begin work.
 - 50% on completion, before final handover.
-- Accepted: bank transfer / USDC / [other method].
+- Accepted: bank transfer / PayPal / Gumroad / [other method].
 - Late payments: [X]% per month after [Y] days.
 
 ---

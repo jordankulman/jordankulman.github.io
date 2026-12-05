@@ -65,3 +65,15 @@
 - Formspree fallback is documented but inactive until FORMSPREE_ENDPOINT is set.
 - /website/ is a duplicate of the homepage and is intentionally not in the sitemap.
 - Affiliate commission IDs and Gumroad product IDs are still unavailable.
+
+## Gumroad-first payment pass
+- Made Gumroad card checkout the primary payment CTA on the homepage, bundle, offers, customization, branded setup, collection pages, and product pages.
+- Moved USDC behind an "on request" disclosure; removed the public USDC address from the main FAQ and marketing docs.
+- Added direct Gumroad CTAs to product pages ("Get all 25 on Gumroad"), customization, and branded setup.
+- Updated FAQ, README, marketing playbook, promotional content, marketplace listings, terms, product docs, and the promotion email sequence to lead with Gumroad.
+- Kept PayPal and bank transfer as the email fallback.
+
+## Remaining payment blockers
+- Individual template Gumroad product IDs are still unavailable, so single-template pages send buyers to the Gumroad bundle or email ordering.
+- Gumroad account approval and payout settings must be verified by the owner.
+- USDC remains available on request only; no public address is promoted on the main pages.

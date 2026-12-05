@@ -68,11 +68,11 @@ A: Yes. All CSV templates work in LibreOffice Calc and OpenOffice Calc.
 
 ## Payment & Licensing
 
-**Q: What payment methods do you accept?**
-A: Through Etsy: credit/debit card, PayPal, Apple Pay, Google Pay. Through Gumroad/Payhip: credit/debit card, PayPal. Direct sales: USDC (Ethereum, Polygon, or Arbitrum networks).
+**Q: How do I pay?**
+A: The fastest and recommended option is Gumroad card checkout: pay by card, get an automatic receipt, and download immediately. PayPal and bank transfer are available by email. USDC is available on request for direct orders.
 
-**Q: What's your USDC payment address?**
-A: 0x96905a6d83e753ef89321f0529b59e5971e28287 (always verify on our official channels before sending)
+**Q: Is USDC available?**
+A: Yes, on request. Email medinaskatter@gmail.com before sending so we can confirm the amount and network. Gumroad card checkout remains the recommended option.
 
 **Q: Can I share templates with my team?**
 A: A single purchase covers one user. For team use (5+ users), contact us for a team license at a discounted rate.

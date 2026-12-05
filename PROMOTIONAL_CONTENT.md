@@ -3,7 +3,7 @@
 Ready-to-use promotional content for every major platform. Copy, paste, and post. All links point to the live store.
 
 **Store URL:** https://digital-templates-store.sitey.my/
-**USDC Wallet:** 0x96905a6d83e753ef89321f0529b59e5971e28287
+**Recommended checkout:** https://medinaskat.gumroad.com/l/template-bundle-access
 
 ---
 
@@ -112,14 +112,14 @@ I built a digital templates store from scratch with zero upfront investment. Her
 
 **Product:** 25 professional templates (invoices, budgets, calendars, checklists, proposals, business plans, etc.)
 **Hosting:** GitHub Pages (free)
-**Payment:** USDC wallet + email-based invoicing
+**Payment:** Gumroad card checkout (recommended) + email fallback for PayPal/bank transfer
 **Marketing:** 30-day content calendar, email sequences, SEO strategy
 
 **What I learned:**
 1. Templates are the easiest digital product to create — you already use them
 2. GitHub Pages is genuinely free hosting with no limits for this use case
 3. The hardest part isn't creating the product — it's distribution
-4. USDC payments work but need clear instructions for non-crypto users
+4. Card checkout removes the biggest friction; USDC is only a fallback
 
 **Next steps:** Listing on Etsy/Gumroad/Payhip, Notion template versions, SEO content marketing.
 
@@ -168,7 +168,7 @@ Pricing:
 - Complete bundle (all 25): €99 (save 67%)
 - Starter bundle (3 templates): €19
 
-Pay with USDC or PayPal/bank transfer.
+Pay by card on Gumroad, or by PayPal/bank transfer through email.
 
 Store: https://digital-templates-store.sitey.my/
 
@@ -290,7 +290,7 @@ Productivity, Freelance, Small Business, Templates, Digital Products
 **How I built it (€0 cost):**
 - Product: Created in CSV/Markdown (free tools)
 - Hosting: GitHub Pages (free)
-- Payment: USDC wallet + email invoicing (free)
+- Payment: Gumroad card checkout (free to start) + email fallback
 - Marketing: 30-day content calendar, SEO strategy, email sequences (all free)
 - Images: AI-generated mockups (free)
 
@@ -316,7 +316,7 @@ Productivity, Freelance, Small Business, Templates, Digital Products
 **Lessons learned:**
 1. Distribution > Product. The templates are good, but nobody knows they exist.
 2. Free hosting works. GitHub Pages handles this fine.
-3. Payment friction is real. USDC is great for crypto users but confusing for others. Need PayPal/Stripe.
+3. Payment friction is real. Gumroad card checkout fixes it for most buyers; USDC is only for people who ask.
 4. Content marketing compounds. SEO blog posts will pay off in 3-6 months.
 
 Happy to answer questions or share the marketing playbook!
@@ -332,7 +332,7 @@ I built a set of 25 professional templates for freelancers and small businesses.
 
 All templates are CSV/Markdown — they work in Excel, Google Sheets, Word, or any text editor. No subscriptions, no lock-in, no special software.
 
-The store is hosted on GitHub Pages (free) and payments are via USDC or email-based invoicing.
+The store is hosted on GitHub Pages (free) and payments are via Gumroad card checkout, with PayPal or bank transfer by email as a fallback.
 
 I'd appreciate feedback on:
 1. Which templates are most useful?

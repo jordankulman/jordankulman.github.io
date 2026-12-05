@@ -42,7 +42,7 @@ The Freelancer agrees to provide the following services to the Client:
 - [X]% upon [milestone] (€[Amount])
 - [X]% upon completion (€[Amount])
 
-**Payment method:** [Bank transfer / PayPal / USDC / etc.]
+**Payment method:** [Gumroad / Bank transfer / PayPal / etc.]
 **Payment terms:** Net [15/30] days from invoice date
 **Late payment:** [1.5]% monthly interest on overdue amounts
 

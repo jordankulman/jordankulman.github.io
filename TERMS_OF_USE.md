@@ -34,7 +34,7 @@ All templates, designs, and content are the intellectual property of Digital Tem
 
 ## 6. Payment
 
-Payments are processed through third-party platforms (Etsy, Gumroad, Payhip) or directly via USDC (Ethereum, Polygon, or Arbitrum networks). For direct USDC payments:
+Payments are processed through Gumroad (recommended), Etsy or Payhip, or directly via PayPal or bank transfer. USDC is available on request. For direct USDC payments:
 
 - Receiving address: `0x96905a6d83e753ef89321f0529b59e5971e28287`
 - Buyer must email transaction hash and product name to medinaskatter@gmail.com
@@ -43,7 +43,7 @@ Payments are processed through third-party platforms (Etsy, Gumroad, Payhip) or 
 
 ## 7. Delivery
 
-Digital products are delivered instantly after payment via download link (Etsy/Gumroad/Payhip) or email (direct USDC sales). No shipping is involved.
+Digital products are delivered instantly after payment via download link (Gumroad/Etsy/Payhip) or by email for manual direct orders. No shipping is involved.
 
 ## 8. Refunds
 

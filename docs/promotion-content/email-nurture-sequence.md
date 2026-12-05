@@ -72,7 +72,9 @@ Hi [First name],
 
 If you have used the free pack and want the full set, the complete bundle is €99 and includes 25 templates across invoicing, budgeting, proposals, marketing, and operations.
 
-https://digital-templates-store.sitey.my/bundle/
+https://medinaskat.gumroad.com/l/template-bundle-access
+
+Gumroad checkout is the fastest option: card payment, instant download, automatic receipt.
 
 If you only need one template, browse the full catalog:
 https://digital-templates-store.sitey.my/

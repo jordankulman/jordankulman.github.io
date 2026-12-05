@@ -9,7 +9,7 @@ A complete, step-by-step marketing playbook for launching and growing the Digita
 ### Day 1–2: Foundation
 - [ ] Create marketplace accounts (Etsy, Gumroad, Payhip) — all free to start
 - [ ] Set up payment methods on each platform (PayPal, Stripe, bank transfer)
-- [ ] Configure USDC payment option where supported (address: 0x96905a6d83e753ef89321f0529b59e5971e28287)
+- [ ] Configure Gumroad checkout as the primary payment method (card payments + instant download)
 - [ ] Create a consistent brand identity: name, colors (navy #0f172a + cyan #38bdf8), logo
 - [ ] Set up social media accounts: Instagram, LinkedIn, Twitter/X, Pinterest, TikTok
 - [ ] Create a Linktree or similar link-in-bio page pointing to store
@@ -297,25 +297,22 @@ Subject: [Tip/Insight] + [Template highlight]
 
 ---
 
-## USDC Payment Integration
+## Payment Priority: Gumroad First
 
-### For Direct Sales (Off-Platform)
-When selling directly (not through Etsy/Gumroad/Payhip), accept USDC:
+### Recommended checkout
+Use Gumroad for every offer that has a Gumroad product:
+1. Buyer pays by card on Gumroad.
+2. Gumroad issues the receipt and delivers the download.
+3. No manual confirmation, wallet setup, or network fee.
 
-**Receiving address:** 0x96905a6d83e753ef89321f0529b59e5971e28287
+### Email fallback
+If a buyer cannot use a card, offer PayPal or bank transfer by email. USDC is available on request only; do not lead with it in ads, listings, or product pages.
 
-**Process:**
-1. Buyer sends USDC to the address above (on Ethereum, Polygon, or Arbitrum — specify network)
-2. Buyer emails transaction hash + product name to medinaskatter@gmail.com
-3. Verify transaction on block explorer (Etherscan, Polygonscan, Arbiscan)
-4. Send template files via email within 24 hours
-5. Keep records of all transactions for tax purposes
-
-**Important:**
-- Always verify the transaction on-chain before delivering
-- Specify which network (Ethereum mainnet, Polygon, Arbitrum) — fees vary
-- Include the USDC address in all direct-sale communications
-- Never share private keys or seed phrases
+### Why this order matters
+- Card checkout is familiar and does not require a crypto wallet.
+- Instant delivery reduces buyer anxiety and support messages.
+- A platform receipt gives the buyer a record they expect.
+- Manual email orders are slower and should be positioned as a fallback, not the default.
 
 ---
 
@@ -328,7 +325,7 @@ When selling directly (not through Etsy/Gumroad/Payhip), accept USDC:
 | Negative reviews | Respond professionally, offer refund, improve product based on feedback |
 | Platform account suspension | Diversify across 3+ platforms, maintain email list as owned audience |
 | Template copying | Accept that some piracy is inevitable; focus on brand and value-add (updates, support) |
-| Payment fraud | Use platform payment processors (they handle fraud); for direct USDC, verify on-chain |
+| Payment fraud | Use Gumroad or another platform processor (they handle fraud); for direct orders, verify payment before delivery |
 
 ---
 

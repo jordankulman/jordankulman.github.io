@@ -38,7 +38,7 @@ A professional invoice includes these essential elements:
 ### 6. Payment Instructions
 - Bank details / IBAN
 - PayPal email
-- USDC wallet address (for crypto payments)
+- Payment link (Gumroad, PayPal, or bank transfer)
 - Payment link
 
 ### 7. Notes

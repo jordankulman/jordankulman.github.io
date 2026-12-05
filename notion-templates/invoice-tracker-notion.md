@@ -16,7 +16,7 @@
 | Tax Amount | Formula | Subtotal × Tax Rate |
 | Total | Formula | Subtotal + Tax Amount |
 | Paid Date | Date | When payment received |
-| Payment Method | Select | Bank Transfer / PayPal / USDC / Card |
+| Payment Method | Select | Gumroad / Card / PayPal / Bank Transfer |
 | Notes | Text | Additional notes |
 
 ### Formula: Tax Amount

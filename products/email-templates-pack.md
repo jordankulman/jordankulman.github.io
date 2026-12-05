@@ -139,7 +139,7 @@ Please find attached Invoice #[Number] for [description of work completed — e.
 **Invoice details:**
 - Amount: [€/$ amount]
 - Due date: [date]
-- Payment method: [bank transfer / PayPal / USDC to 0x96905a6d83e753ef89321f0529b59e5971e28287]
+- Payment method: [Gumroad card checkout / PayPal / bank transfer]
 
 If you have any questions about the invoice or need it reissued, just let me know. Otherwise, payment by [date] is appreciated.
 

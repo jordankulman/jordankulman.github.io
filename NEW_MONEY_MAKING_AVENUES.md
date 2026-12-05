@@ -136,7 +136,7 @@ Logical, zero/low-cost revenue streams that complement the existing template sto
 - Build simple HTML/JS form generator
 - Use the existing templates as base
 - Host on GitHub Pages (free)
-- Charge via USDC or PayPal
+- Charge via Gumroad card checkout (recommended), or PayPal by email
 
 ### 11. Amazon KDP Physical Planners
 **What:** Print templates as physical planners/journals on Amazon KDP (print-on-demand, zero upfront).

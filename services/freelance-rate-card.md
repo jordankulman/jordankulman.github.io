@@ -1,6 +1,6 @@
 # Freelance Services — Rate Card & Offerings
 
-Ready-to-use service offerings for freelancers and small businesses. All services priced in EUR. Payment accepted via bank transfer or USDC (address: `0x96905a6d83e753ef89321f0529b59e5971e28287`).
+Ready-to-use service offerings for freelancers and small businesses. All services priced in EUR. Payment accepted via Gumroad card checkout (recommended), PayPal, or bank transfer. USDC is available on request.
 
 ---
 
@@ -81,7 +81,7 @@ Transform rough drafts into professional, publication-ready documents.
 - **Delivery:** Files delivered via email or shared link within agreed timeline.
 - **Revisions:** 2 rounds included; additional rounds at €15/hour.
 - **Refunds:** Full refund if work not delivered as agreed; no refunds after delivery & approval.
-- **USDC payments:** Verify on-chain via Etherscan/BaseScan before marking as received. Distinguish pending vs. confirmed.
+- **Direct payments:** Verify PayPal or bank transfer before marking as received. For USDC on request, verify on-chain and distinguish pending vs. confirmed.
 
 ---
 

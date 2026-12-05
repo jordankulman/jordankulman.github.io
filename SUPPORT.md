@@ -34,7 +34,7 @@ Open the CSV in Excel or Google Sheets, then **Save As → .xlsx**. All formatti
 ### "I purchased but didn't receive the download link"
 - Check your spam/junk folder
 - Log into your Etsy/Gumroad/Payhip account and check "Purchases" or "Downloads"
-- For direct USDC purchases, email us your transaction hash and we'll resend
+- For direct PayPal or bank-transfer orders, email us the payment reference and we will resend. For USDC (on request), include the transaction hash.
 
 ### "The template doesn't fit my needs"
 We offer custom template design. Email us with your requirements and we'll provide a quote (starting at €50).

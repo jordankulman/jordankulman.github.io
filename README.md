@@ -54,10 +54,11 @@ Both pages also include a buyer FAQ covering what is delivered and in what forma
 
 ## Payment
 
-- USDC (public receiving address): `0x96905a6d83e753ef89321f0529b59e5971e28287`
-- Or standard payment methods via email: medinaskatter@gmail.com
+- **Recommended:** Gumroad card checkout — instant download and automatic receipt.
+- Email orders: PayPal or bank transfer via medinaskatter@gmail.com.
+- USDC is available on request, but it is not the primary checkout.
 
-Orders are collected by email, then fulfilled manually with payment instructions and download links.
+Gumroad orders are fulfilled automatically. Email orders are fulfilled manually with payment instructions and download links.
 
 ## License
 

@@ -138,4 +138,4 @@ No public reviews yet. The free template exists so you can judge the file qualit
 The bundle is already the lowest-priced way to get all 25 files, and the free template covers the trial. I do not run time-limited discounts.
 
 **“Can you invoice me?”**
-Yes — reply with the template or offer, your billing details and preferred method (USDC, PayPal or bank transfer), and I will send payment instructions.
+Yes — reply with the template or offer, your billing details and preferred method (Gumroad card checkout preferred, PayPal, or bank transfer), and I will send payment instructions.
