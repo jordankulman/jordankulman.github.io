@@ -58,10 +58,12 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Digital Templates Store Blog" href="feed.xml">
 </head>
 <body>
 <div class="wrap">
-  <nav class="top"><a href="../">Digital Templates Store</a><a href="./">Blog</a><a href="../bundle/">Bundle</a><a href="../affiliates/">Tools</a><a href="../tools/invoice-calculator.html">Free Tools</a></nav>
+  <nav class="top"><a href="../">Digital Templates Store</a><a href="./">Blog</a><a href="../bundle/">Bundle</a><a href="../affiliates/">Tools</a>
+      <a href="../partners/">Partners</a><a href="../tools/invoice-calculator.html">Free Tools</a></nav>
   <h1>Blog</h1>
   <p class="sub">Practical guides for freelancers and small businesses.</p>
 
@@ -137,7 +139,7 @@ document.addEventListener('DOMContentLoaded',function(){
     fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:location.pathname})})
     .then(function(r){return r.json();}).then(function(d){
       if(!d||!d.ok) throw new Error('failed');
-      if(s) s.textContent='Request received. Your free template will be emailed to '+email+'.';
+      if(s) s.innerHTML='Request received. <a href="../free/" style="color:var(--accent);text-decoration:underline;font-weight:600">Download your free starter pack now</a> — we will also email it to '+email+'.';
       f.reset();
     }).catch(function(){
       if(s) s.textContent='The form could not send. Opening your email app...';

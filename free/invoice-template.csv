@@ -1,0 +1,33 @@
+Invoice Number,Invoice Date,Due Date,Client Name,Client Email,Client Address,Your Business Name,Your Email,Your Address,Service / Product Description,Quantity,Unit Price (EUR),Line Total (EUR),Subtotal (EUR),Tax Rate (%),Tax Amount (EUR),Discount (%),Discount Amount (EUR),Total Due (EUR),Payment Method,Payment Status,Notes
+INV-001,2026-12-04,2026-12-18,Acme Corp,billing@acmecorp.com,"123 Main St, City",Your Business,you@example.com,"456 Business Ave, City",Website design - homepage,1,500.00,500.00,500.00,20,100.00,0,0.00,600.00,Bank transfer / USDC,Unpaid,Thank you for your business
+INV-002,2026-12-04,2026-12-18,Acme Corp,billing@acmecorp.com,"123 Main St, City",Your Business,you@example.com,"456 Business Ave, City",Logo design,1,250.00,250.00,750.00,20,150.00,5,37.50,862.50,Bank transfer / USDC,Unpaid,5% early-pay discount applied
+INV-003,2026-12-04,2026-12-18,Acme Corp,billing@acmecorp.com,"123 Main St, City",Your Business,you@example.com,"456 Business Ave, City",SEO audit report,1,300.00,300.00,1050.00,20,210.00,0,0.00,1260.00,Bank transfer / USDC,Paid,Net 14 days
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+
+# INSTRUCTIONS (delete this block before sending to clients):
+# - Row 1 is the header. Keep it.
+# - Rows 2-4 are sample data. Delete or replace with your own.
+# - Blank rows below are for new line items. Add as many as you need.
+# - Formulas: Line Total = Quantity x Unit Price. Subtotal = sum of Line Totals.
+#   Tax Amount = Subtotal x Tax Rate. Discount Amount = Subtotal x Discount %.
+#   Total Due = Subtotal + Tax Amount - Discount Amount.
+# - Payment Status: Unpaid / Paid / Overdue / Cancelled
+# - Save as .xlsx for Excel formulas, or use Google Sheets (File > Import).
+# - Recommended: lock formula cells (Review > Protect Sheet) before sending.

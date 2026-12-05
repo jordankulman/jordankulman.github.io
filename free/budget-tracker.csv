@@ -1,0 +1,45 @@
+Month,Category,Item,Budgeted (EUR),Actual (EUR),Difference (EUR),Status,Notes
+January,Housing,Rent,900.00,900.00,0.00,On track,
+January,Housing,Utilities (electricity),80.00,72.50,7.50,Under budget,
+January,Housing,Utilities (water),30.00,28.00,2.00,Under budget,
+January,Housing,Internet,40.00,40.00,0.00,On track,
+January,Food,Groceries,400.00,435.20,-35.20,Over budget,Review meal planning
+January,Food,Restaurants / takeout,120.00,95.00,25.00,Under budget,
+January,Transport,Fuel,120.00,108.40,11.60,Under budget,
+January,Transport,Public transport,60.00,55.00,5.00,Under budget,
+January,Transport,Car insurance,95.00,95.00,0.00,On track,
+January,Health,Insurance,150.00,150.00,0.00,On track,
+January,Health,Gym,45.00,45.00,0.00,On track,
+January,Personal,Clothing,80.00,0.00,80.00,Under budget,
+January,Personal,Subscriptions,35.00,32.99,2.01,Under budget,
+January,Personal,Entertainment,60.00,45.00,15.00,Under budget,
+January,Savings,Emergency fund,200.00,200.00,0.00,On track,
+January,Savings,Investments,150.00,150.00,0.00,On track,
+January,Debt,Credit card,100.00,100.00,0.00,On track,
+February,,,,,,,,,
+March,,,,,,,,,
+April,,,,,,,,,
+May,,,,,,,,,
+June,,,,,,,,,
+July,,,,,,,,,
+August,,,,,,,,,
+September,,,,,,,,,
+October,,,,,,,,,
+November,,,,,,,,,
+December,,,,,,,,,
+
+# SUMMARY ROWS (add below your data):
+# Total Budgeted: =SUM(D2:D18)  -> adjust range as needed
+# Total Actual:   =SUM(E2:E18)
+# Total Difference: =SUM(F2:F18)
+# Savings Rate:   = (Savings actual / Income) 
+#
+# INSTRUCTIONS:
+# - Fill in 'Budgeted' at the start of each month.
+# - Fill in 'Actual' as expenses occur.
+# - 'Difference' = Budgeted - Actual (positive = under budget, negative = over).
+# - Status: On track / Under budget / Over budget.
+# - Add rows for your own categories and items.
+# - Duplicate the January block for each month, or use a pivot table.
+# - Recommended: freeze the header row and use conditional formatting
+#   (red if Difference < 0, green if >= 0).
