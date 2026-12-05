@@ -33,3 +33,8 @@
 - Monthly "template club" via Gumroad membership for new templates.
 - Bundle upgrades: Freelancer/ Business bundles already listed; promote them separately.
 - Sponsored tool recommendations on /affiliates/ once traffic justifies it.
+
+## Clean URL (free subdomain)
+- Primary URL is now `https://digital-templates-store.sitey.my/` (free CNAME via sitey.my, expires 2027-01-05).
+- Renew inside the last 14 days using the saved owner token (stored locally in `.sitey-owner-token`, gitignored).
+- Old GitHub URL redirects to the new one.
