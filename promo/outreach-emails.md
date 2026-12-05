@@ -139,3 +139,82 @@ The bundle is already the lowest-priced way to get all 25 files, and the free te
 
 **“Can you invoice me?”**
 Yes — reply with the template or offer, your billing details and preferred method (Gumroad card checkout preferred, PayPal, or bank transfer), and I will send payment instructions.
+
+---
+
+## Sequence C — agencies and consultants (white-label, €199)
+
+Use only where there is a public signal that the person delivers client work under their own brand (portfolio, case studies, "we deliver X for clients"). Do not cold-email scraped lists. Every claim below matches the live store; no customer counts, reviews or revenue are claimed.
+
+Store: https://digital-templates-store.sitey.my/
+White-label page: https://digital-templates-store.sitey.my/white-label-templates/
+Free sample: https://digital-templates-store.sitey.my/free-sample/
+
+### Email 1 (day 0): the offer, no hype
+
+Subject: White-label template license for [agency] client work
+
+Hi [name],
+
+I run Digital Templates Store, a small library of 25 editable business documents — invoices, proposals, contracts, client onboarding, budgets, content calendars, SOPs and KPI dashboards.
+
+There is a white-label license for agencies and consultants: rebrand all 25 templates for one business and use them in client deliverables for up to 25 end clients. €199 one-time, one branding revision, delivered by email after payment. License terms are confirmed by email before payment. It is not a subscription and does not cover reselling the templates as standalone products, sharing the original files publicly, or claiming authorship.
+
+If that fits how you deliver documents to clients, the details are here:
+
+https://digital-templates-store.sitey.my/white-label-templates/
+
+If it is not a fit, no reply needed.
+
+Best,
+Daniel
+medinaskatter@gmail.com
+
+### Email 2 (day 4): the practical follow-up
+
+Subject: Re: White-label template license for [agency] client work
+
+Hi [name],
+
+One follow-up. If you are weighing it against branding one or two templates yourself, the comparison is:
+
+- €99 Complete Template Bundle — all 25 templates, single-user license, no white-label rights.
+- €109 Complete Bundle + One Branded Template — the bundle plus one template branded for your business.
+- €199 White-Label Reseller License — all 25 rebranded for one business, usable in deliverables for up to 25 end clients, one branding revision.
+
+A free sample template (invoice, budget tracker or proposal) is available here if you want to check the file format first:
+
+https://digital-templates-store.sitey.my/free-sample/
+
+Happy to confirm the license terms by email before any payment.
+
+Daniel
+
+### Email 3 (day 9): close the loop
+
+Subject: Last note on the white-label license
+
+Hi [name],
+
+I will stop here so I am not cluttering your inbox. The white-label page stays at:
+
+https://digital-templates-store.sitey.my/white-label-templates/
+
+If the timing is wrong, reply "later" and I will check back in a few months.
+
+Thanks,
+Daniel
+
+### Reply templates
+
+**"Can I see the files first?"**
+Yes — request the free sample (invoice, budget tracker or proposal) at https://digital-templates-store.sitey.my/free-sample/. The paid files use the same CSV/Markdown formats and include usage instructions.
+
+**"Is this a subscription?"**
+No. The white-label license is a one-time €199 payment.
+
+**"Can I resell the templates to my clients as products?"**
+No. The license covers use in your client deliverables for up to 25 end clients; it does not cover reselling or redistributing the templates as standalone products, sharing the original files publicly, or claiming authorship.
+
+**"How is it delivered?"**
+Manually by email after payment, once the license terms are confirmed by email.
