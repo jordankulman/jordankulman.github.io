@@ -237,4 +237,4 @@ Focus on: Optimization metrics
 
 ---
 
-*This template is part of the Digital Templates Store. For more templates, visit [Digital Templates Store](https://jordankulman.github.io/).*
+*This template is part of the Digital Templates Store. For more templates, visit [Digital Templates Store](https://digital-templates-store.sitey.my/).*

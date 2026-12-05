@@ -2,7 +2,7 @@
 
 All copy below is ready to paste. Nothing here has been posted or sent. Every price and URL matches the live store as of 5 December 2026. Replace nothing except optional personal details in square brackets.
 
-Store: https://jordankulman.github.io/
+Store: https://digital-templates-store.sitey.my/
 
 ---
 
@@ -17,7 +17,7 @@ I put the 25 documents I use for that into one place: invoices, proposals, contr
 - Files are CSV and Markdown, so they open in Excel, Google Sheets, Word, Notion or any text editor.
 - Orders are by email; files are delivered after payment.
 
-There is also a free template if you want to check the format first: https://jordankulman.github.io/free-sample/
+There is also a free template if you want to check the format first: https://digital-templates-store.sitey.my/free-sample/
 
 ---
 
@@ -29,7 +29,7 @@ Freelancers: the admin around client work is the part that eats evenings.
 
 Single files €7–15. All 25 for €99.
 
-Free one to try: https://jordankulman.github.io/free-sample/
+Free one to try: https://digital-templates-store.sitey.my/free-sample/
 
 ---
 
@@ -41,7 +41,7 @@ The paperwork is not the work, but it is what keeps the work from paying on time
 
 Prices: €7–€15 per template, €99 for all 25. Prefer it done for you? €29 to brand one template, €79 for up to five.
 
-Free template to try: link in bio → https://jordankulman.github.io/free-sample/
+Free template to try: link in bio → https://digital-templates-store.sitey.my/free-sample/
 
 #freelancer #smallbusiness #templates #productivity #invoicing
 
@@ -59,7 +59,7 @@ No card, no subscription. Just reply with which one you want and I will email th
 
 If you want the full set afterwards, all 25 templates are €99, and individual files are €7 to €15. There is also a €29 single-template branding service and a €79 setup for up to five templates.
 
-Store: https://jordankulman.github.io/
+Store: https://digital-templates-store.sitey.my/
 
 Best,
 Daniel
@@ -71,22 +71,22 @@ medinaskatter@gmail.com
 
 Each line works as a standalone post or as a reply. Cards live in `images/promo/`.
 
-**Free template (€0)** — https://jordankulman.github.io/free-sample/
+**Free template (€0)** — https://digital-templates-store.sitey.my/free-sample/
 Want to check the format before paying? Request one free template — invoice, budget tracker or proposal — and it arrives by email. No card, no subscription.
 
-**Complete bundle (€99)** — https://jordankulman.github.io/bundle/
+**Complete bundle (€99)** — https://digital-templates-store.sitey.my/bundle/
 All 25 templates for €99: invoices, proposals, contracts, budgets, content calendars, SOPs, KPI dashboards and planning files. Editable CSV and Markdown, delivered by email after payment.
 
-**Per-template customization (€29)** — https://jordankulman.github.io/customization/
+**Per-template customization (€29)** — https://digital-templates-store.sitey.my/customization/
 Buy one template with your business name, logo, colors and contact details already applied. €29, editable file by email, one revision round.
 
-**Branded setup (€79)** — https://jordankulman.github.io/branded-setup/
+**Branded setup (€79)** — https://digital-templates-store.sitey.my/branded-setup/
 Need invoices, proposals and client documents to look like one brand? Up to five templates branded for €79, one revision round, delivered by email.
 
-**Monthly retainer (€49/month)** — https://jordankulman.github.io/#retainer-service
+**Monthly retainer (€49/month)** — https://digital-templates-store.sitey.my/#retainer-service
 Two branded templates every month, one revision each and priority email support. €49/month, invoiced manually, cancel any month.
 
-**White-label license (€199)** — https://jordankulman.github.io/#white-label-license
+**White-label license (€199)** — https://digital-templates-store.sitey.my/#white-label-license
 Agencies and consultants: rebrand all 25 templates for your own client deliverables. €199 one-time, up to 25 end clients, license terms confirmed before payment.
 
 ---

@@ -50,7 +50,7 @@ Email: medinaskatter@gmail.com
 
 ## Social & Community
 
-- **Website:** https://jordankulman.github.io/
+- **Website:** https://digital-templates-store.sitey.my/
 - **Email:** medinaskatter@gmail.com
 - **GitHub:** https://github.com/jordankulman/digital-templates-store
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jordankulman.github.io/sitemap.xml
+Sitemap: https://digital-templates-store.sitey.my/sitemap.xml

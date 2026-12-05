@@ -81,7 +81,7 @@ Want a ready-to-use, printable version of this checklist with 60+ items across 6
 - Notes section for each item
 - Works in Excel, Google Sheets, or any spreadsheet app
 
-**Price: €15** — [Get it here](https://jordankulman.github.io/#payment)
+**Price: €15** — [Get it here](https://digital-templates-store.sitey.my/#payment)
 
 ## Free SEO Tools for Small Businesses
 
@@ -101,4 +101,4 @@ Want a ready-to-use, printable version of this checklist with 60+ items across 6
 
 ---
 
-*This article is part of the Digital Templates Store blog. For more templates, guides, and resources, visit [digital-templates-store](https://jordankulman.github.io/).*
+*This article is part of the Digital Templates Store blog. For more templates, guides, and resources, visit [digital-templates-store](https://digital-templates-store.sitey.my/).*

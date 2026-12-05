@@ -160,4 +160,4 @@ if(prop("Total Tasks") == 0, 0, prop("Done Tasks") / prop("Total Tasks") * 100)
 
 ---
 
-*This is a Notion-compatible version of our Project Management Tracker. For the Excel/Google Sheets version, visit [Digital Templates Store](https://jordankulman.github.io/).*
+*This is a Notion-compatible version of our Project Management Tracker. For the Excel/Google Sheets version, visit [Digital Templates Store](https://digital-templates-store.sitey.my/).*

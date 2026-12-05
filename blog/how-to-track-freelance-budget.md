@@ -108,7 +108,7 @@ Our **Monthly Budget Tracker** includes:
 - Visual charts for spending patterns
 - Works in Excel and Google Sheets
 
-**Price: €12** — [Get it here](https://jordankulman.github.io/#payment)
+**Price: €12** — [Get it here](https://digital-templates-store.sitey.my/#payment)
 
 ## Budget Tracking Tips from Successful Freelancers
 
@@ -166,4 +166,4 @@ Our **Monthly Budget Tracker** includes:
 
 ---
 
-*Need a ready-to-use budget tracker? Check out the [Digital Templates Store](https://jordankulman.github.io/) for instant download templates.*
+*Need a ready-to-use budget tracker? Check out the [Digital Templates Store](https://digital-templates-store.sitey.my/) for instant download templates.*

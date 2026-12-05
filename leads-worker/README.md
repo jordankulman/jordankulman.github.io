@@ -22,4 +22,4 @@ Delivery is manual: reply to each lead's email with the requested file attached 
 
 ## Allowed origins
 
-`https://jordankulman.github.io`, `http://127.0.0.1:8140`, `http://localhost:8140`. Requests from other origins get no CORS approval.
+`https://digital-templates-store.sitey.my`, `http://127.0.0.1:8140`, `http://localhost:8140`. Requests from other origins get no CORS approval.

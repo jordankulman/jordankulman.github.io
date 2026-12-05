@@ -2,7 +2,7 @@
 
 Ready-to-use promotional content for every major platform. Copy, paste, and post. All links point to the live store.
 
-**Store URL:** https://jordankulman.github.io/
+**Store URL:** https://digital-templates-store.sitey.my/
 **USDC Wallet:** 0x96905a6d83e753ef89321f0529b59e5971e28287
 
 ---
@@ -37,7 +37,7 @@ Individual templates: €7–€15. Complete bundle: €99 (save 67%).
 
 I'd love feedback from fellow freelancers — what templates do you wish existed? What's missing from the current set?
 
-Link: https://jordankulman.github.io/
+Link: https://digital-templates-store.sitey.my/
 
 ---
 
@@ -77,7 +77,7 @@ Which templates from this list would you want in Notion first?
 4. Project Management Tracker
 5. Goal-Setting Worksheet
 
-Feedback appreciated! Current versions: https://jordankulman.github.io/
+Feedback appreciated! Current versions: https://digital-templates-store.sitey.my/
 
 ---
 
@@ -123,7 +123,7 @@ I built a digital templates store from scratch with zero upfront investment. Her
 
 **Next steps:** Listing on Etsy/Gumroad/Payhip, Notion template versions, SEO content marketing.
 
-Store: https://jordankulman.github.io/
+Store: https://digital-templates-store.sitey.my/
 
 Would love to hear from other digital product sellers — what's your best distribution channel?
 
@@ -170,7 +170,7 @@ Pricing:
 
 Pay with USDC or PayPal/bank transfer.
 
-Store: https://jordankulman.github.io/
+Store: https://digital-templates-store.sitey.my/
 
 **Tweet 7:**
 What template do you wish existed? Reply and I'll consider adding it to the next batch.
@@ -216,31 +216,31 @@ What's the one document you wish you had a template for?
 ### Pin 1: Invoice Template
 **Title:** Professional Invoice Template for Freelancers — Editable Excel/Google Sheets
 **Description:** Create professional invoices in minutes with this editable template. Includes line items, tax calculation, discount support, and payment status tracking. Works in Excel, Google Sheets, and any spreadsheet app. Instant download. €9
-**Link:** https://jordankulman.github.io/#payment
+**Link:** https://digital-templates-store.sitey.my/#payment
 **Board:** Freelance Business Templates
 
 ### Pin 2: Budget Tracker
 **Title:** Monthly Budget Tracker Spreadsheet — 12-Month View with Variance Analysis
 **Description:** Track income and expenses by category across 12 months. Includes variance analysis, monthly summaries, and category breakdowns. Works in Excel and Google Sheets. Instant download. €12
-**Link:** https://jordankulman.github.io/#payment
+**Link:** https://digital-templates-store.sitey.my/#payment
 **Board:** Budgeting & Finance
 
 ### Pin 3: Content Calendar
 **Title:** Social Media Content Calendar Template — Plan Posts Across All Platforms
 **Description:** Plan, draft, and schedule social media posts across multiple platforms. Includes status tracking, content pillars, and hashtag management. Works in Excel and Google Sheets. Instant download. €9
-**Link:** https://jordankulman.github.io/#payment
+**Link:** https://digital-templates-store.sitey.my/#payment
 **Board:** Social Media Marketing
 
 ### Pin 4: SEO Checklist
 **Title:** SEO Audit Checklist — 60+ Items Across 6 Phases (Technical, On-Page, Local, Off-Page)
 **Description:** Comprehensive SEO checklist for small businesses and freelancers. 60+ actionable items across technical SEO, on-page optimization, local SEO, off-page SEO, content marketing, and measurement. Instant download. €15
-**Link:** https://jordankulman.github.io/#payment
+**Link:** https://digital-templates-store.sitey.my/#payment
 **Board:** SEO & Digital Marketing
 
 ### Pin 5: Complete Bundle
 **Title:** Complete Freelancer Template Bundle — 25 Professional Templates (Save 67%)
 **Description:** All 25 professional templates in one bundle: invoices, budgets, content calendars, SEO checklists, proposals, business plans, email templates, and more. Works in Excel, Google Sheets, Word. Instant download. €99 (save 67%)
-**Link:** https://jordankulman.github.io/#payment
+**Link:** https://digital-templates-store.sitey.my/#payment
 **Board:** Freelance Business Templates
 
 ---
@@ -339,4 +339,4 @@ I'd appreciate feedback on:
 2. What's missing?
 3. Is the pricing right? (€7-€15 individual, €99 bundle)
 
-Link: https://jordankulman.github.io/
+Link: https://digital-templates-store.sitey.my/

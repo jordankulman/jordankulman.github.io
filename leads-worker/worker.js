@@ -6,7 +6,7 @@ const ALLOWED_TEMPLATES = new Set([
 ]);
 
 const ALLOWED_ORIGINS = new Set([
-  'https://jordankulman.github.io',
+  'https://digital-templates-store.sitey.my',
   'http://127.0.0.1:8140',
   'http://localhost:8140'
 ]);
@@ -29,7 +29,7 @@ function ensureSchema(env) {
 
 function cors(req) {
   const origin = req.headers.get('Origin') || '';
-  const allow = ALLOWED_ORIGINS.has(origin) ? origin : 'https://jordankulman.github.io';
+  const allow = ALLOWED_ORIGINS.has(origin) ? origin : 'https://digital-templates-store.sitey.my';
   return {
     'Access-Control-Allow-Origin': allow,
     'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',

@@ -2,8 +2,8 @@
 
 Nothing here has been sent. Replace `[name]`, `[community]` and `[link]` before sending. All claims match the live store; no customer counts, reviews or revenue are claimed.
 
-Store: https://jordankulman.github.io/
-Free template: https://jordankulman.github.io/free-sample/
+Store: https://digital-templates-store.sitey.my/
+Free template: https://digital-templates-store.sitey.my/free-sample/
 
 ---
 
@@ -19,7 +19,7 @@ I run Digital Templates Store, a small library of editable business documents fo
 
 I would like to give your [community] one free template to share, no strings: the invoice, the monthly budget tracker or the freelance proposal. Members can pick one here and it arrives by email:
 
-https://jordankulman.github.io/free-sample/
+https://digital-templates-store.sitey.my/free-sample/
 
 If a resource post would help, I can write a short “which document to set up first” piece for your blog instead of a promo.
 
@@ -68,7 +68,7 @@ Hi [name],
 
 You mentioned looking for an invoice/proposal template in [thread]. I made a free one you can open in Excel, Google Sheets or Notion:
 
-https://jordankulman.github.io/free-sample/
+https://digital-templates-store.sitey.my/free-sample/
 
 If you want the full set (25 documents: proposals, contracts, onboarding, budgets, SOPs, dashboards), it is €99, and individual files are €7–€15. Happy to answer questions about formats before you buy anything.
 
@@ -96,7 +96,7 @@ Hi [name],
 
 I read [newsletter] and thought one of these might fit an upcoming issue: a free invoice, budget tracker or freelance proposal template that readers can request by email, no signup:
 
-https://jordankulman.github.io/free-sample/
+https://digital-templates-store.sitey.my/free-sample/
 
 I am not asking for a paid placement. If you want an exclusive angle, I can write a short piece on “the four documents every freelancer should set up before the first client” for your audience.
 
@@ -116,7 +116,7 @@ Hi [name],
 
 Your post “[post title]” is one of the better roundups on [topic]. If you update it, this might fit: a free, no-signup template page where readers can request an invoice, budget or proposal template by email.
 
-https://jordankulman.github.io/free-sample/
+https://digital-templates-store.sitey.my/free-sample/
 
 There is also a paid 25-template library at €99 if you prefer to link a full resource, but the free page is the better fit for a reader resource list.
 

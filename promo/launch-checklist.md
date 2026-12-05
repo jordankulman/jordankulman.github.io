@@ -4,7 +4,7 @@ Order matters: fix the shop first, then send traffic to it. Total time about 90 
 
 ## Before anything else (10 minutes)
 
-- [ ] Open https://jordankulman.github.io/ on your phone and desktop. Check the bundle, free template and offers pages load.
+- [ ] Open https://digital-templates-store.sitey.my/ on your phone and desktop. Check the bundle, free template and offers pages load.
 - [ ] Open the free-sample page and submit your own email once. Confirm the entry appears (ask the agent for the lead list or use `leads-worker/README.md`).
 - [ ] Open each Gumroad product from the store and confirm the buy button says “I want this!”.
 - [x] Pricing confirmed by the owner: €99 bundle vs €299 bought separately = 67% saving. Store, FAQ and promo copy now match.

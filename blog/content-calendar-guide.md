@@ -94,7 +94,7 @@ Our **Social Media Content Calendar** includes:
 - Hashtag management
 - Works in Excel and Google Sheets
 
-**Price: €9** — [Get it here](https://jordankulman.github.io/#payment)
+**Price: €9** — [Get it here](https://digital-templates-store.sitey.my/#payment)
 
 ## 30 Content Ideas for Freelancers
 
@@ -193,4 +193,4 @@ One piece of content can become 5+ posts:
 
 ---
 
-*Need a ready-to-use content calendar? Check out the [Digital Templates Store](https://jordankulman.github.io/) for instant download templates.*
+*Need a ready-to-use content calendar? Check out the [Digital Templates Store](https://digital-templates-store.sitey.my/) for instant download templates.*

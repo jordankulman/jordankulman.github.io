@@ -44,7 +44,7 @@ These 3 templates are just the beginning. The **Complete Template Bundle** inclu
 
 **Complete Bundle: €99** (save 67% vs buying individually at €299)
 
-**Get it here:** https://jordankulman.github.io/
+**Get it here:** https://digital-templates-store.sitey.my/
 
 ## Need Custom Templates?
 
