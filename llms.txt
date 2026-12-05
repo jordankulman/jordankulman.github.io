@@ -1,6 +1,6 @@
 # Digital Templates Store
 
-> Digital Templates Store sells 25 editable templates in CSV and Markdown, a €99 complete bundle (€299 if bought separately), a €29 per-template customization, a €79 branded setup for up to five templates, a €199 white-label reseller license for agencies, and a free 3-template starter pack. Gumroad is the card checkout; USDC is available on request and is not the promoted checkout.
+> Digital Templates Store sells 25 editable templates in CSV and Markdown, a €99 complete bundle (€299 if bought separately), a €29 per-template customization, a €79 branded setup for up to five templates, a €199 white-label reseller license for agencies, a free 3-template starter pack, and a referral program paying 10% of paid, non-refunded order value. Gumroad is the card checkout; USDC is available on request and is not the promoted checkout.
 
 All prices below are the existing catalog prices. All figures are the existing catalog prices.
 
@@ -15,7 +15,7 @@ All prices below are the existing catalog prices. All figures are the existing c
 - [Free 3-Template Starter Pack](https://digital-templates-store.sitey.my/free/): Direct downloads for the invoice CSV, budget tracker CSV and freelance proposal Markdown.
 - [Free Single Template](https://digital-templates-store.sitey.my/free-sample/): The direct-download route for one free invoice, budget or proposal template.
 - [Partner Application](https://digital-templates-store.sitey.my/partners/): Application route for referring freelancers; terms are agreed in writing.
-- [Referral Application](https://digital-templates-store.sitey.my/referral/): Points to the partner application; terms are agreed in writing.
+- [Referral Program — 10% commission](https://digital-templates-store.sitey.my/referral/): Refer freelancers and agencies; earn 10% of paid, non-refunded order value, paid monthly above €20. Terms, eligibility, tracking and payout conditions stated in full.
 - [Template Buying Guides](https://digital-templates-store.sitey.my/buying-guides/): Hub for format, invoice, contract, proposal, bundle and services guides.
 - [CSV or Markdown? 25 Template Formats](https://digital-templates-store.sitey.my/template-formats-guide/): The 5 CSV and 20 Markdown templates, with real formats and prices.
 - [Freelance Invoice Template Guide](https://digital-templates-store.sitey.my/invoice-template-guide/): What a freelance invoice needs and what the €9 CSV invoice template contains.

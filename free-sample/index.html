@@ -127,7 +127,7 @@ No data is collected until you add a provider. -->
       body:JSON.stringify({email:email, template:template, source:location.pathname, company: company ? company.value : ''})
     }).then(function(r){ return r.json(); }).then(function(data){
       if(!data || !data.ok) throw new Error('failed');
-      if(status){ status.innerHTML = 'Request saved. <a href="../free/" style="text-decoration:underline;font-weight:700">Open the free starter pack page</a> for direct downloads. No automatic email is sent.'; }
+      if(status){ status.innerHTML = 'Request saved. <a href="../free/" style="text-decoration:underline;font-weight:700">Open the free starter pack page</a> for direct downloads. No automatic email is sent. Know a freelancer? <a href="../referral/" style="text-decoration:underline;font-weight:700">Refer them — 10% of paid orders</a>.'; }
       form.reset();
     }).catch(function(){
       if(status){ status.textContent = 'The form could not send. Use the email fallback below.'; }
@@ -136,6 +136,8 @@ No data is collected until you add a provider. -->
   });
 })();
 </script>
+
+<p style="margin:16px 0 0">Know a freelancer? <a href="../referral/"><strong>Refer them — 10% of paid orders →</strong></a></p>
 
 <p style="margin:28px 0 0"><a href="/buying-guides/"><strong>Buying guides:</strong> formats, use cases and the €99 vs €299 comparison →</a></p>
 </main>
@@ -146,7 +148,7 @@ No data is collected until you add a provider. -->
       <a href="../offers/">All offers</a>
       <a href="../blog/">Blog</a>
       <a href="../partners/">Partner kit</a>
-      <a href="../referral/">Referral program</a>
+      <a href="../referral/">Refer & earn 10%</a>
     </p>
     <p>&copy; 2026 Digital Templates Store. Orders and delivery by email: <a href="mailto:medinaskatter@gmail.com">medinaskatter@gmail.com</a>.</p>
   </div>

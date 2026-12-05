@@ -9,12 +9,12 @@
       "url": "https://digital-templates-store.sitey.my/bundle/",
       "price": 99,
       "priceCurrency": "EUR",
-      "description": "All 25 editable templates in one bundle for €99.",
+      "description": "All 25 editable templates in one bundle for â‚¬99.",
       "image": "https://digital-templates-store.sitey.my/images/promo/bundle.png"
     },
     {
       "id": "separate-total-25",
-      "title": "25 Templates — Separate Purchase Total",
+      "title": "25 Templates â€” Separate Purchase Total",
       "url": "https://digital-templates-store.sitey.my/bundle/",
       "price": 299,
       "priceCurrency": "EUR",
@@ -245,7 +245,7 @@
       "url": "https://digital-templates-store.sitey.my/offers/",
       "price": 109,
       "priceCurrency": "EUR",
-      "description": "The €99 complete bundle plus one template branded with your business details.",
+      "description": "The â‚¬99 complete bundle plus one template branded with your business details.",
       "image": "https://digital-templates-store.sitey.my/images/promo/branded-setup.png"
     },
     {
@@ -265,6 +265,15 @@
       "priceCurrency": "EUR",
       "description": "Rebrand all 25 templates for one business and use them in deliverables for up to 25 end clients; one branding revision.",
       "image": "https://digital-templates-store.sitey.my/images/promo/white-label.png"
+    },
+    {
+      "id": "referral-program",
+      "title": "Referral Program",
+      "url": "https://digital-templates-store.sitey.my/referral/",
+      "kind": "program",
+      "commission": "10% of paid, non-refunded order value",
+      "description": "Refer freelancers and agencies; earn 10% of paid, non-refunded order value, paid monthly above €20. Terms, eligibility, tracking and payout conditions stated in full.",
+      "image": "https://digital-templates-store.sitey.my/images/promo/bundle.png"
     }
   ]
 }
