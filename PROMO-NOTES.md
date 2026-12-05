@@ -13,6 +13,7 @@
 - The worker stores `{email, template, source}` in D1. It does **not** send an automatic email or attach a file. Form copy says the request is saved and points to `/free/` for direct downloads.
 - Worker CORS now allows `https://digital-templates-store.sitey.my` and the old GitHub Pages origin.
 - Free starter pack is downloadable at `/free/` (ZIP + individual files) with the full 25-template list, formats, license, €99 vs €299, delivery and the 14-day file-quality guarantee.
+- Team/agency/white-label licensing is still owner-only. `/free/` labels it as not available yet and points to the existing €99 bundle; no new license or price is published.
 - Keep the `.leads-token` file private; GET listing is owner-only.
 
 ## Product landing pages
