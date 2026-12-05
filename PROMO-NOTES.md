@@ -16,6 +16,13 @@
 - Team/agency/white-label licensing is still owner-only. `/free/` labels it as not available yet and points to the existing €99 bundle; no new license or price is published.
 - Keep the `.leads-token` file private; GET listing is owner-only.
 
+## Buyer-intent discovery layer
+- `/buying-guides/` is the hub for the new guide pages: format guide, invoice guide, contract guide, proposal guide, bundle-vs-singles guide, and customization-vs-branded-setup guide.
+- Every guide carries the existing lead form, the /free/ CTA, and the same Gumroad €99 value stack with USDC below the card comparison.
+- Existing money pages link back to the hub; the hub links to all 25 product pages and the service/partner routes.
+- Sitemap is now 59 URLs. New pages use only existing catalog prices (€7–€15 single, €29 customization, €79 branded setup, €99 bundle, €299 separate total). No new product, discount, commission or license was created.
+- Team/agency/white-label licensing remains owner-only; `/free/` and the bundle guide label it as unavailable and point to the existing €99 bundle.
+
 ## Product landing pages
 - 25 SEO product pages are live under `/templates/<slug>/` using mailto order links (no invented Gumroad IDs). If you create individual Gumroad products, replace each mailto CTA with the real product link.
 
@@ -27,7 +34,7 @@
 
 ## Promotion
 - Use `docs/promotion-kit.md` and `/promo/` for social posts, outreach, UTM links and tracking checklist.
-- Submit the updated `sitemap.xml` (now 52 URLs) to Google Search Console and Bing Webmaster Tools.
+- Submit the updated `sitemap.xml` (now 59 URLs) to Google Search Console and Bing Webmaster Tools.
 
 ## New revenue ideas (logical, low cost)
 - Notion/Google Sheets premium versions of the top 5 templates (higher price, less competition).
