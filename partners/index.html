@@ -27,11 +27,112 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    {"@type":"Organization","name":"Digital Templates Store","url":"https://digital-templates-store.sitey.my/","email":"medinaskatter@gmail.com","logo":"https://digital-templates-store.sitey.my/images/social-promo.jpg"},
-    {"@type":"WebPage","name":"Partner application","url":"https://digital-templates-store.sitey.my/partners/","description":"Application route for referring freelancers. Terms are agreed in writing; no rate or payout is promised on this page."}
+    {
+      "@type": "Organization",
+      "name": "Digital Templates Store",
+      "url": "https://digital-templates-store.sitey.my/",
+      "email": "medinaskatter@gmail.com",
+      "logo": "https://digital-templates-store.sitey.my/images/social-promo.jpg"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Partner and promoter kit",
+      "url": "https://digital-templates-store.sitey.my/partners/",
+      "description": "Application route and link pack for promoting the real Digital Templates Store products. Terms are agreed in writing; no commission rate is promised on the page."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://digital-templates-store.sitey.my/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Partners",
+          "item": "https://digital-templates-store.sitey.my/partners/"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "Complete Template Bundle",
+      "url": "https://digital-templates-store.sitey.my/bundle/",
+      "description": "All 25 editable templates in one bundle for €99.",
+      "offers": {
+        "@type": "Offer",
+        "price": "99.00",
+        "priceCurrency": "EUR",
+        "url": "https://digital-templates-store.sitey.my/bundle/"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "25 Templates — Separate Purchase Total",
+      "url": "https://digital-templates-store.sitey.my/bundle/",
+      "description": "Total of the 25 individual template prices when bought separately; not a separate checkout.",
+      "offers": {
+        "@type": "Offer",
+        "price": "299.00",
+        "priceCurrency": "EUR",
+        "url": "https://digital-templates-store.sitey.my/bundle/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this an approved affiliate program?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This is an application route, not an approved affiliate program. Any referral terms are agreed in writing before you share anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much can I earn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No commission rate or payout is promised on this page. Whether referrals are compensated, and how, is agreed in writing before anything goes live."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which links should I share?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the product and Gumroad links in the link pack. Prices and checkout links are the live ones shown on the offers page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is not guaranteed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No traffic, sales, minimum payout, approval or timeline is promised. Approval and referral terms are not guaranteed."
+          }
+        }
+      ]
+    }
   ]
 }
 </script>
+<style>
+  .kit-table{width:100%;border-collapse:collapse;font-size:.92rem;margin:12px 0 0}
+  .kit-table th,.kit-table td{text-align:left;padding:8px;border-bottom:1px solid #e2d8c7;vertical-align:top}
+  .kit-table th{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#8a5a2b}
+  .blurb{width:100%;box-sizing:border-box;margin:4px 0 16px;padding:12px;border:1px solid #cfc5b4;border-radius:8px;background:#fffaf0;color:#0f172a;font:inherit;font-size:.9rem;line-height:1.5}
+  .kit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+  .kit-card{padding:16px;border:1px solid #d8d0c0;border-radius:12px;background:#f6efe2}
+  .kit-card h3{margin:0 0 6px;font-size:1rem}
+  .kit-card p{margin:0;font-size:.9rem}
+  .apply input,.apply textarea,.apply select{box-sizing:border-box;width:100%;padding:11px 12px;border:1px solid #cfc5b4;border-radius:8px;background:#fff;color:#0f172a;font:inherit;margin:4px 0 12px}
+  .apply label{font-weight:650;font-size:.9rem}
+</style>
 </head>
 <body>
 <header class="site">
@@ -48,36 +149,153 @@
   </div>
 </header>
 <main class="wrap">
-<h1>Apply to refer freelancers</h1>
-<p class="lead">If you write, teach or run a community for freelancers, you can apply to refer them to Digital Templates Store. This is an application, not an approved affiliate program. Any referral terms — including whether referrals are compensated and how — are agreed in writing before you share anything. No commission rate or payout is promised on this page.</p>
+<h1>Partner and promoter kit</h1>
+<p class="lead">For writers, teachers, newsletter operators, community owners and creators who already talk to freelancers or small businesses. Share the real templates and send buyers to the existing Gumroad checkout. This is an application route, not an approved affiliate program; any referral terms are agreed in writing before you share anything.</p>
 
-<h2>How to apply</h2>
-<ol>
-  <li>Email <a href="mailto:medinaskatter@gmail.com?subject=Partner%20Application">medinaskatter@gmail.com</a> with “Partner Application” as the subject.</li>
-  <li>Tell us your channel (blog, newsletter, YouTube, community, social), your audience and what you would actually share.</li>
-  <li>We reply with a yes or no. If yes, we send written terms covering the referral, disclosure and payment method before anything goes live.</li>
-  <li>Only share after both sides have agreed those terms in writing.</li>
-</ol>
+<h2>What you can promote</h2>
+<p>These are the live offers and prices. Gumroad is the card checkout; email orders are also available.</p>
+<div style="overflow-x:auto">
+  <table class="kit-table">
+    <thead><tr><th>Offer</th><th>Price</th><th>Checkout</th></tr></thead>
+    <tbody>
+        <tr><td>Complete Template Bundle</td><td>€99</td><td><a href="https://medinaskat.gumroad.com/l/template-bundle-access">Open Gumroad</a></td></tr>
+        <tr><td>Complete bundle + one branded template</td><td>€109</td><td><a href="https://medinaskat.gumroad.com/l/bundle-plus-branding">Open Gumroad</a></td></tr>
+        <tr><td>Per-template customization</td><td>€29</td><td><a href="https://medinaskat.gumroad.com/l/template-customization-live">Open Gumroad</a></td></tr>
+        <tr><td>Branded setup</td><td>€79</td><td><a href="https://medinaskat.gumroad.com/l/branded-setup-live">Open Gumroad</a></td></tr>
+        <tr><td>Monthly retainer</td><td>€49</td><td><a href="https://medinaskat.gumroad.com/l/branded-template-retainer">Open Gumroad</a></td></tr>
+        <tr><td>White-label license</td><td>€199</td><td><a href="https://medinaskat.gumroad.com/l/white-label-license-live">Open Gumroad</a></td></tr>
+    </tbody>
+  </table>
+</div>
 
-<h2>What we will not do on this page</h2>
+<h3 style="margin-top:28px">25 individual templates</h3>
+<p><strong>25 Templates — Separate Purchase Total:</strong> €299 when bought separately; this is not a separate checkout.</p>
+<p>Each link opens the live product page with the same price shown here.</p>
+<div style="overflow-x:auto">
+  <table class="kit-table">
+    <thead><tr><th>Template</th><th>Price</th></tr></thead>
+    <tbody>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/business-model-canvas/">Business Model Canvas</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/client-onboarding-checklist/">Client Onboarding Checklist</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/cold-email-outreach-pack/">Cold Email Outreach Pack</a></td><td>€15</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/competitor-analysis-template/">Competitor Analysis Template</a></td><td>€15</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/customer-persona-template/">Customer Persona Template</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/email-templates-pack/">Email Templates Pack</a></td><td>€15</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/freelance-contract-template/">Freelance Contract Template</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/freelance-proposal-template/">Freelance Proposal Template</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/goal-setting-worksheet/">Goal-Setting Worksheet</a></td><td>€9</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/habit-tracker-30-day/">Habit Tracker (30-Day)</a></td><td>€9</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/invoice-template/">Invoice Template</a></td><td>€9</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/kpi-dashboard-template/">KPI Dashboard Template</a></td><td>€15</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/marketing-plan-template/">Marketing Plan Template</a></td><td>€15</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/meeting-notes-template/">Meeting Notes Template</a></td><td>€7</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/monthly-budget-tracker/">Monthly Budget Tracker</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/one-page-business-plan/">One-Page Business Plan</a></td><td>€15</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/pricing-strategy-template/">Pricing Strategy Template</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/project-management-tracker/">Project Management Tracker</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/resume-cv-template/">Resume / CV Template</a></td><td>€7</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/seo-audit-checklist/">SEO Audit Checklist</a></td><td>€15</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/sop-template/">SOP Template</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/swot-analysis-template/">SWOT Analysis Template</a></td><td>€9</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/sales-funnel-template/">Sales Funnel Template</a></td><td>€15</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/social-media-audit-checklist/">Social Media Audit Checklist</a></td><td>€12</td></tr>
+        <tr><td><a href="https://digital-templates-store.sitey.my/templates/social-media-content-calendar/">Social Media Content Calendar</a></td><td>€9</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Copy-and-paste promo blurbs</h2>
+<p>Use these as written or adapt them to your channel. Keep the price and link accurate.</p>
+  <label for="blurb1">Blurb 1</label>
+  <textarea id="blurb1" class="blurb" readonly rows="5">Freelancers: 25 editable templates for invoices, proposals, contracts, client onboarding, budgets, content calendars, SEO checklists and Notion-ready Markdown. Single files are €7–€15; all 25 are €99 (€299 when bought separately). CSV for Excel and Sheets, Markdown for Word, Notion or any text editor. See the store: https://digital-templates-store.sitey.my/</textarea>
+  <label for="blurb2">Blurb 2</label>
+  <textarea id="blurb2" class="blurb" readonly rows="5">If you write for freelancers or small businesses, the Digital Templates Store has 25 ready-to-edit templates. The complete bundle is €99 one-time, not a subscription; single templates are €7–€15. Card checkout is on Gumroad, and email orders are also available. Buying guides: https://digital-templates-store.sitey.my/buying-guides/</textarea>
+  <label for="blurb3">Blurb 3</label>
+  <textarea id="blurb3" class="blurb" readonly rows="5">Resource for freelancers: 25 editable business templates, including invoice, proposal, contract, client onboarding, budget tracker, SEO checklist and Notion-ready Markdown. €99 for all 25, or €7–€15 each. The €29 customization and €79 branded setup are available if someone wants the files branded. See the offers page: https://digital-templates-store.sitey.my/offers/</textarea>
+
+<h2>Shareable assets</h2>
+<div class="kit-grid">
+  <div class="kit-card"><h3>Product feed</h3><p><a href="/offers.json">/offers.json</a> — machine-readable product names, prices and live URLs.</p></div>
+  <div class="kit-card"><h3>Machine-readable index</h3><p><a href="/llms.txt">/llms.txt</a> — the store’s offer and guide index for outside tools.</p></div>
+  <div class="kit-card"><h3>Buying guides</h3><p><a href="/buying-guides/">/buying-guides/</a> — formats, use cases and the €99 vs €299 comparison.</p></div>
+  <div class="kit-card"><h3>Bundle image</h3><p><a href="/images/promo/bundle.png">bundle.png</a> — the existing 25-template promo image.</p></div>
+  <div class="kit-card"><h3>Service images</h3><p><a href="/images/promo/customization.png">customization.png</a> · <a href="/images/promo/branded-setup.png">branded-setup.png</a> · <a href="/images/promo/retainer.png">retainer.png</a> · <a href="/images/promo/white-label.png">white-label.png</a></p></div>
+  <div class="kit-card"><h3>Product mockup</h3><p><a href="/images/product-mockup.jpg">product-mockup.jpg</a> — the existing product mockup image.</p></div>
+</div>
+
+<h2>What is not guaranteed</h2>
 <ul>
-  <li>Publish a commission percentage before terms are agreed.</li>
-  <li>Promise a payout, a minimum or a timeline that has not been agreed in writing.</li>
-  <li>Approve a channel that relies on spam, misleading claims or bidding on our brand terms.</li>
+  <li>No traffic, sales, minimum payout, commission rate, approval or timeline is promised.</li>
+  <li>Approval is not guaranteed. Terms are agreed in writing before anything goes live.</li>
+  <li>No rate is published on this page. If you prefer a platform-managed affiliate route, use the affiliate settings of the platform that hosts the product you want to promote.</li>
 </ul>
 
-<h2>What to include in your application</h2>
-<ul>
-  <li>Your name and the channel you want to use.</li>
-  <li>A link to the channel and a short note on audience size and topic.</li>
-  <li>The country and payment method you would use if terms are agreed.</li>
-  <li>Any disclosure you already use for referral or sponsor content.</li>
-</ul>
+<h2 id="apply">Apply to promote</h2>
+<p>Send your channel, audience, country and what you would actually share. The owner replies with a yes or no. If yes, written terms cover the referral, disclosure and payment method before anything goes live.</p>
+<form id="partnerLeadForm" class="apply" method="post" action="https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads" novalidate>
+  <input type="hidden" id="partnerIntent" name="intent" value="partner">
+  <input type="hidden" id="partnerTemplate" name="template" value="Freelancer Starter Pack">
+  <label for="partnerName">Name</label>
+  <input id="partnerName" name="name" type="text" autocomplete="name" placeholder="Your name">
+  <label for="partnerEmail">Email</label>
+  <input id="partnerEmail" name="email" type="email" autocomplete="email" placeholder="your@email.com" required>
+  <label for="partnerChannel">Channel</label>
+  <input id="partnerChannel" name="channel" type="text" placeholder="Blog, newsletter, YouTube, community, social">
+  <label for="partnerAudience">Audience and size</label>
+  <input id="partnerAudience" name="audience" type="text" placeholder="Who follows you, and roughly how many">
+  <label for="partnerCountry">Country and payment method</label>
+  <input id="partnerCountry" name="country" type="text" placeholder="Country and payment method if terms are agreed">
+  <label for="partnerShare">What you would share</label>
+  <textarea id="partnerShare" name="share" rows="4" placeholder="The links, format and disclosure you would use"></textarea>
+  <button type="submit" class="btn" style="border:0;cursor:pointer">Send partner application</button>
+</form>
+<p id="partnerLeadStatus" role="status" aria-live="polite" style="min-height:1.3em;font-size:.9rem"></p>
+<p><a id="partnerLeadFallback" href="mailto:medinaskatter@gmail.com?subject=Partner%20Application" style="display:none">If the form did not work, email medinaskatter@gmail.com with “Partner Application” as the subject.</a></p>
+<p class="fine">The form saves your email and a partner intent marker to the existing lead endpoint. No automatic email is sent; the owner replies by email.</p>
 
-<p><a class="btn" href="mailto:medinaskatter@gmail.com?subject=Partner%20Application&body=Name:%0AChannel:%0AAudience%20size:%0ACountry:%0APayment%20method:%0AWhat%20I%20would%20share:%0A">Apply by email</a></p>
-<p class="fine">No rate is published here because none is agreed until both sides sign off in writing. If you prefer a platform-managed affiliate route, use the affiliate settings of the platform that hosts the product you want to promote; this page does not create a second program or promise one.</p>
+<h2 id="faq">Questions before you apply</h2>
+    <h3>Is this an approved affiliate program?</h3>
+    <p>No. This is an application route, not an approved affiliate program. Any referral terms are agreed in writing before you share anything.</p>
+    <h3>How much can I earn?</h3>
+    <p>No commission rate or payout is promised on this page. Whether referrals are compensated, and how, is agreed in writing before anything goes live.</p>
+    <h3>Which links should I share?</h3>
+    <p>Use the product and Gumroad links in the link pack. Prices and checkout links are the live ones shown on the offers page.</p>
+    <h3>What is not guaranteed?</h3>
+    <p>No traffic, sales, minimum payout, approval or timeline is promised. Approval and referral terms are not guaranteed.</p>
+
 <p style="margin:28px 0 0"><a href="/buying-guides/"><strong>Buying guides:</strong> formats, use cases and the €99 vs €299 comparison →</a></p>
 </main>
-<footer class="site-footer"><div class="wrap"><p>© 2026 Digital Templates Store · <a href="../">Store</a> · <a href="../bundle/">Bundle</a> · <a href="../blog/">Blog</a> · <a href="../partners/">Partners</a></p></div></footer>
+<footer class="site-footer"><div class="wrap"><p>© 2026 Digital Templates Store · <a href="../">Store</a> · <a href="../bundle/">Bundle</a> · <a href="../offers/">Offers</a> · <a href="../buying-guides/">Guides</a> · <a href="../partners/">Partners</a> · <a href="../blog/">Blog</a> · <a href="../feed.xml">Feed</a> · <a href="../llms.txt">llms.txt</a> · <a href="../offers.json">offers.json</a></p></div></footer>
+<script>
+(function(){
+  var LEAD_ENDPOINT='https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads';
+  var form=document.getElementById('partnerLeadForm');
+  if(!form) return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('partnerName').value.trim();
+    var email=document.getElementById('partnerEmail').value.trim();
+    var channel=document.getElementById('partnerChannel').value.trim();
+    var audience=document.getElementById('partnerAudience').value.trim();
+    var country=document.getElementById('partnerCountry').value.trim();
+    var share=document.getElementById('partnerShare').value.trim();
+    var intent=document.getElementById('partnerIntent').value;
+    var status=document.getElementById('partnerLeadStatus');
+    if(!email||email.indexOf('@')<1){ if(status) status.textContent='Enter a valid email.'; return; }
+    if(status) status.textContent='Saving your application...';
+    var source=(location.pathname+'?intent='+encodeURIComponent(intent)+'&name='+encodeURIComponent(name)+'&channel='+encodeURIComponent(channel)+'&audience='+encodeURIComponent(audience)+'&country='+encodeURIComponent(country)+'&share='+encodeURIComponent(share)).slice(0,200);
+    fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:document.getElementById('partnerTemplate').value,source:source,intent:intent,name:name,channel:channel,audience:audience,country:country,share:share})})
+      .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
+      .then(function(d){ if(!d||!d.ok) throw new Error('failed');
+        if(status) status.textContent='Application saved. Terms are not agreed yet; the owner will reply by email.';
+        form.reset();
+      })
+      .catch(function(){
+        if(status) status.textContent='Could not save the application. You can still email the owner.';
+        var f=document.getElementById('partnerLeadFallback'); if(f) f.style.display='inline';
+      });
+  });
+})();
+</script>
 </body>
 </html>
