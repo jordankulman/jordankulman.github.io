@@ -238,6 +238,33 @@
       "price": 9.0,
       "priceCurrency": "EUR",
       "description": "4 quadrants with checklists, evidence, SOAR framework, and action plan."
+    },
+    {
+      "id": "bundle-plus-branding",
+      "title": "Complete Bundle + One Branded Template",
+      "url": "https://digital-templates-store.sitey.my/offers/",
+      "price": 109,
+      "priceCurrency": "EUR",
+      "description": "The €99 complete bundle plus one template branded with your business details.",
+      "image": "https://digital-templates-store.sitey.my/images/promo/branded-setup.png"
+    },
+    {
+      "id": "monthly-branded-retainer",
+      "title": "Monthly Branded Template Retainer",
+      "url": "https://digital-templates-store.sitey.my/offers/",
+      "price": 49,
+      "priceCurrency": "EUR",
+      "description": "Two branded templates per month, one revision each, priority email support.",
+      "image": "https://digital-templates-store.sitey.my/images/promo/retainer.png"
+    },
+    {
+      "id": "white-label-reseller-license",
+      "title": "White-Label Reseller License",
+      "url": "https://digital-templates-store.sitey.my/white-label-templates/",
+      "price": 199,
+      "priceCurrency": "EUR",
+      "description": "Rebrand all 25 templates for one business and use them in deliverables for up to 25 end clients; one branding revision.",
+      "image": "https://digital-templates-store.sitey.my/images/promo/white-label.png"
     }
   ]
 }

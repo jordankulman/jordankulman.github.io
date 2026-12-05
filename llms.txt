@@ -1,6 +1,6 @@
 # Digital Templates Store
 
-> Digital Templates Store sells 25 editable templates in CSV and Markdown, a €99 complete bundle (€299 if bought separately), a €29 per-template customization, a €79 branded setup for up to five templates, and a free 3-template starter pack. Gumroad is the card checkout; USDC is available on request and is not the promoted checkout.
+> Digital Templates Store sells 25 editable templates in CSV and Markdown, a €99 complete bundle (€299 if bought separately), a €29 per-template customization, a €79 branded setup for up to five templates, a €199 white-label reseller license for agencies, and a free 3-template starter pack. Gumroad is the card checkout; USDC is available on request and is not the promoted checkout.
 
 All prices below are the existing catalog prices. All figures are the existing catalog prices.
 
@@ -11,6 +11,7 @@ All prices below are the existing catalog prices. All figures are the existing c
 - [All Offers](https://digital-templates-store.sitey.my/offers/): The existing bundles, single templates, customization and branded setup.
 - [Per-Template Customization — €29](https://digital-templates-store.sitey.my/customization/): One template branded with your business name, logo, colors and contact details; one revision round.
 - [Branded Template Setup — €79](https://digital-templates-store.sitey.my/branded-setup/): Up to five templates branded with your business details; one revision round across the set.
+- [White-Label Templates for Agencies — €199](https://digital-templates-store.sitey.my/white-label-templates/): Rebrand all 25 templates for one business and use them in deliverables for up to 25 end clients; one branding revision.
 - [Free 3-Template Starter Pack](https://digital-templates-store.sitey.my/free/): Direct downloads for the invoice CSV, budget tracker CSV and freelance proposal Markdown.
 - [Free Single Template](https://digital-templates-store.sitey.my/free-sample/): The direct-download route for one free invoice, budget or proposal template.
 - [Partner Application](https://digital-templates-store.sitey.my/partners/): Application route for referring freelancers; terms are agreed in writing.
