@@ -246,4 +246,4 @@
 
 ---
 
-*This template is part of the Digital Templates Store. For more templates, visit [Digital Templates Store](https://jordankulman.github.io/digital-templates-store/).*
+*This template is part of the Digital Templates Store. For more templates, visit [Digital Templates Store](https://jordankulman.github.io/).*

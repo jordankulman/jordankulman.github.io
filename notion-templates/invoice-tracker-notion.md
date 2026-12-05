@@ -107,4 +107,4 @@ prop("Total Billed") - prop("Total Paid")
 
 ---
 
-*This is a Notion-compatible version of our Invoice Template. For the Excel/Google Sheets version, visit [Digital Templates Store](https://jordankulman.github.io/digital-templates-store/).*
+*This is a Notion-compatible version of our Invoice Template. For the Excel/Google Sheets version, visit [Digital Templates Store](https://jordankulman.github.io/).*

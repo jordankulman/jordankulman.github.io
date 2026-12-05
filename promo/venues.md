@@ -4,8 +4,8 @@ Every URL below was fetched on **5 December 2026** and returned HTTP 200. Login 
 
 Rules first: read each community's self-promotion rules before posting. Where a venue is a community rather than a directory, participate in a thread and mention the store only when it answers the question. Do not post the same text everywhere on the same day.
 
-Store link: https://jordankulman.github.io/digital-templates-store/
-Free lead magnet: https://jordankulman.github.io/digital-templates-store/free-sample/
+Store link: https://jordankulman.github.io/
+Free lead magnet: https://jordankulman.github.io/free-sample/
 
 ---
 
@@ -16,7 +16,7 @@ Free lead magnet: https://jordankulman.github.io/digital-templates-store/free-sa
 - Login: yes
 - What: one Show HN submission; the link should be the free-sample page, not the sales page.
 - Title: `Show HN: 25 editable templates for freelancers (CSV and Markdown)`
-- First comment: `I kept rebuilding the same invoice, proposal and onboarding documents, so I packaged 25 as plain CSV/Markdown files. No app, no subscription: they open in Excel, Google Sheets, Notion or any text editor. One template is free to check the format: https://jordankulman.github.io/digital-templates-store/free-sample/ — feedback on the files themselves is welcome.`
+- First comment: `I kept rebuilding the same invoice, proposal and onboarding documents, so I packaged 25 as plain CSV/Markdown files. No app, no subscription: they open in Excel, Google Sheets, Notion or any text editor. One template is free to check the format: https://jordankulman.github.io/free-sample/ — feedback on the files themselves is welcome.`
 
 ### 2. Indie Hackers — Products
 - URL: https://www.indiehackers.com/products (verified 200)
@@ -114,7 +114,7 @@ Free lead magnet: https://jordankulman.github.io/digital-templates-store/free-sa
 - URL: https://dev.to/new (verified 200)
 - Login: yes
 - What: a technical post, not an ad. Suggested title: “Building a static template store with a D1 lead form”.
-- Copy: `I built a store for 25 editable business templates with no framework: static HTML on GitHub Pages, a tiny Cloudflare Worker with D1 for free-template requests, and Gumroad for card checkout. The interesting bits were the copy-to-clipboard fallback and keeping the email order path working. Free template here if useful: https://jordankulman.github.io/digital-templates-store/free-sample/`
+- Copy: `I built a store for 25 editable business templates with no framework: static HTML on GitHub Pages, a tiny Cloudflare Worker with D1 for free-template requests, and Gumroad for card checkout. The interesting bits were the copy-to-clipboard fallback and keeping the email order path working. Free template here if useful: https://jordankulman.github.io/free-sample/`
 
 ### 17. Hashnode
 - URL: https://hashnode.com/onboard (verified 200)
@@ -144,7 +144,7 @@ Free lead magnet: https://jordankulman.github.io/digital-templates-store/free-sa
 - URL: https://www.freelancer.com/community (verified 200)
 - Login: yes
 - What: answer invoicing/proposal threads; link only when relevant.
-- Comment: `If it helps, I put together a free invoice template (CSV, opens in Excel or Sheets) here: https://jordankulman.github.io/digital-templates-store/free-sample/ — no signup needed.`
+- Comment: `If it helps, I put together a free invoice template (CSV, opens in Excel or Sheets) here: https://jordankulman.github.io/free-sample/ — no signup needed.`
 
 ### 22. X / Twitter
 - URL: https://x.com/compose/post (verified 200)

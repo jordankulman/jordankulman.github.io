@@ -184,4 +184,4 @@ if(prop("Reach") == 0, 0, prop("Engagement") / prop("Reach") * 100)
 
 ---
 
-*This is a Notion-compatible version of our Social Media Content Calendar. For the Excel/Google Sheets version, visit [Digital Templates Store](https://jordankulman.github.io/digital-templates-store/).*
+*This is a Notion-compatible version of our Social Media Content Calendar. For the Excel/Google Sheets version, visit [Digital Templates Store](https://jordankulman.github.io/).*

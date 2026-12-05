@@ -100,7 +100,7 @@ Creating invoices from scratch every time wastes hours. Our **Invoice Template**
 - Payment status tracking (Paid / Pending / Overdue)
 - Professional formatting ready to customize
 
-**Price: €9** — [Get it here](https://jordankulman.github.io/digital-templates-store/#payment)
+**Price: €9** — [Get it here](https://jordankulman.github.io/#payment)
 
 Works in Excel, Google Sheets, LibreOffice, and any CSV-compatible app.
 
@@ -115,4 +115,4 @@ Works in Excel, Google Sheets, LibreOffice, and any CSV-compatible app.
 
 ---
 
-*Need a professional invoice template? Check out the [Digital Templates Store](https://jordankulman.github.io/digital-templates-store/) for instant download templates.*
+*Need a professional invoice template? Check out the [Digital Templates Store](https://jordankulman.github.io/) for instant download templates.*

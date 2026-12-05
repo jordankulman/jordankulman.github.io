@@ -151,4 +151,4 @@ In any cell: `=SPARKLINE(B2:B13, {"charttype","line";"color","#38bdf8"})`
 
 ---
 
-*This is the Google Sheets-optimized version of our Budget Tracker. For the Excel/CSV version, visit [Digital Templates Store](https://jordankulman.github.io/digital-templates-store/).*
+*This is the Google Sheets-optimized version of our Budget Tracker. For the Excel/CSV version, visit [Digital Templates Store](https://jordankulman.github.io/).*

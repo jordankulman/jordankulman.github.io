@@ -211,7 +211,7 @@ I specialize in creating and customizing professional business templates — inv
 **Hourly rate:** €20-35/hour
 **Fixed price projects:** €50-200 depending on scope
 
-**Portfolio:** https://jordankulman.github.io/digital-templates-store/
+**Portfolio:** https://jordankulman.github.io/
 
 ---
 

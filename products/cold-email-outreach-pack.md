@@ -292,4 +292,4 @@ Best of luck with [Company]!
 
 ---
 
-*This template pack is part of the Digital Templates Store. For more templates, visit [Digital Templates Store](https://jordankulman.github.io/digital-templates-store/).*
+*This template pack is part of the Digital Templates Store. For more templates, visit [Digital Templates Store](https://jordankulman.github.io/).*

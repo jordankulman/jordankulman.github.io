@@ -208,4 +208,4 @@ if(prop("Monthly Contribution") == 0, 0, (prop("Target Amount") - prop("Current 
 
 ---
 
-*This is a Notion-compatible version of our Monthly Budget Tracker. For the Excel/Google Sheets version, visit [Digital Templates Store](https://jordankulman.github.io/digital-templates-store/).*
+*This is a Notion-compatible version of our Monthly Budget Tracker. For the Excel/Google Sheets version, visit [Digital Templates Store](https://jordankulman.github.io/).*
