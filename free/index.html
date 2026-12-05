@@ -88,7 +88,7 @@ No data is collected until you add a provider. -->
 <section aria-labelledby="money-lead-title" style="margin:48px 0;padding:26px;border:1px solid #d8d0c0;border-radius:14px;background:#f6efe2;color:#0f172a">
   <p style="margin:0 0 8px;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#8a5a2b">Free starter pack</p>
   <h2 id="money-lead-title" style="margin:0 0 8px;font-size:1.45rem">Get the free 3-template pack.</h2>
-  <p style="margin:0 0 14px">Enter your email to save the request. The next page has direct download links for the invoice, budget tracker and proposal. No automatic email is sent.</p>
+  <p style="margin:0 0 14px">Enter your email to save the request. The download links are above. No automatic email is sent.</p>
   <form id="moneyLeadForm" novalidate style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
     <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address" style="flex:1 1 180px;padding:11px 12px;border-radius:8px;border:1px solid #cfc5b4;background:#fff;color:#0f172a;font-family:inherit">
     <select name="template" aria-label="Which free template" style="flex:1 1 180px;padding:11px 12px;border-radius:8px;border:1px solid #cfc5b4;background:#fff;color:#0f172a;font-family:inherit">
@@ -117,7 +117,7 @@ No data is collected until you add a provider. -->
     fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:location.pathname})})
       .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
       .then(function(d){ if(!d||!d.ok) throw new Error('failed');
-        if(status) status.innerHTML='Request saved. <a href="/free/" style="text-decoration:underline;font-weight:700">Open the free starter pack page</a> for direct downloads. No automatic email is sent.';
+        if(status) status.innerHTML='Request saved. The download links are above. No automatic email is sent.';
         form.reset();
       })
       .catch(function(){
