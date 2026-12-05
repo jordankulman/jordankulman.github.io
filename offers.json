@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "generated": "2026-12-05",
+  "currency": "EUR",
+  "offers": [
+    {
+      "id": "complete-bundle",
+      "title": "Complete Template Bundle",
+      "url": "https://digital-templates-store.sitey.my/bundle/",
+      "price": 99,
+      "priceCurrency": "EUR",
+      "description": "All 25 editable templates in one bundle for €99.",
+      "image": "https://digital-templates-store.sitey.my/images/promo/bundle.png"
+    },
+    {
+      "id": "separate-total-25",
+      "title": "25 Templates — Separate Purchase Total",
+      "url": "https://digital-templates-store.sitey.my/bundle/",
+      "price": 299,
+      "priceCurrency": "EUR",
+      "description": "Total of the 25 individual template prices when bought separately; not a separate checkout.",
+      "image": "https://digital-templates-store.sitey.my/images/promo/bundle.png"
+    },
+    {
+      "id": "per-template-customization",
+      "title": "Per-Template Customization",
+      "url": "https://digital-templates-store.sitey.my/customization/",
+      "price": 29,
+      "priceCurrency": "EUR",
+      "description": "One existing template branded with your business name, logo, colors and contact details; one revision.",
+      "image": "https://digital-templates-store.sitey.my/images/promo/customization.png"
+    },
+    {
+      "id": "branded-template-setup",
+      "title": "Branded Template Setup",
+      "url": "https://digital-templates-store.sitey.my/branded-setup/",
+      "price": 79,
+      "priceCurrency": "EUR",
+      "description": "Up to five existing templates branded with your business details; one revision across the set.",
+      "image": "https://digital-templates-store.sitey.my/images/promo/branded-setup.png"
+    },
+    {
+      "id": "business-model-canvas",
+      "title": "Business Model Canvas",
+      "url": "https://digital-templates-store.sitey.my/templates/business-model-canvas/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "All 9 building blocks with examples, value proposition canvas, and cost analysis."
+    },
+    {
+      "id": "client-onboarding-checklist",
+      "title": "Client Onboarding Checklist",
+      "url": "https://digital-templates-store.sitey.my/templates/client-onboarding-checklist/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "Step-by-step onboarding: pre-kickoff, kickoff agenda, first week, first month."
+    },
+    {
+      "id": "cold-email-outreach-pack",
+      "title": "Cold Email Outreach Pack",
+      "url": "https://digital-templates-store.sitey.my/templates/cold-email-outreach-pack/",
+      "price": 15.0,
+      "priceCurrency": "EUR",
+      "description": "10 cold email templates + follow-up sequences for B2B sales and client acquisition."
+    },
+    {
+      "id": "competitor-analysis-template",
+      "title": "Competitor Analysis Template",
+      "url": "https://digital-templates-store.sitey.my/templates/competitor-analysis-template/",
+      "price": 15.0,
+      "priceCurrency": "EUR",
+      "description": "Competitor profiles, feature matrix, SWOT, pricing analysis, market gaps, monitoring plan."
+    },
+    {
+      "id": "customer-persona-template",
+      "title": "Customer Persona Template",
+      "url": "https://digital-templates-store.sitey.my/templates/customer-persona-template/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "Buyer persona with demographics, psychographics, buying behavior, and research methods."
+    },
+    {
+      "id": "email-templates-pack",
+      "title": "Email Templates Pack",
+      "url": "https://digital-templates-store.sitey.my/templates/email-templates-pack/",
+      "price": 15.0,
+      "priceCurrency": "EUR",
+      "description": "15 professional emails: outreach, proposals, onboarding, updates, invoicing, follow-ups."
+    },
+    {
+      "id": "freelance-contract-template",
+      "title": "Freelance Contract Template",
+      "url": "https://digital-templates-store.sitey.my/templates/freelance-contract-template/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "Professional freelance contract: scope, payment, IP, confidentiality, termination. Ready to customize."
+    },
+    {
+      "id": "freelance-proposal-template",
+      "title": "Freelance Proposal Template",
+      "url": "https://digital-templates-store.sitey.my/templates/freelance-proposal-template/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "Win more clients with a structured proposal: scope, timeline, pricing, terms."
+    },
+    {
+      "id": "goal-setting-worksheet",
+      "title": "Goal-Setting Worksheet",
+      "url": "https://digital-templates-store.sitey.my/templates/goal-setting-worksheet/",
+      "price": 9.0,
+      "priceCurrency": "EUR",
+      "description": "SMART goals, 90-day action plan, obstacle planning, weekly check-ins."
+    },
+    {
+      "id": "habit-tracker-30-day",
+      "title": "Habit Tracker (30-Day)",
+      "url": "https://digital-templates-store.sitey.my/templates/habit-tracker-30-day/",
+      "price": 9.0,
+      "priceCurrency": "EUR",
+      "description": "Track up to 10 habits daily with weekly summaries and monthly completion scores."
+    },
+    {
+      "id": "invoice-template",
+      "title": "Invoice Template",
+      "url": "https://digital-templates-store.sitey.my/templates/invoice-template/",
+      "price": 9.0,
+      "priceCurrency": "EUR",
+      "description": "Professional invoice with line items, tax, discount, and payment status tracking. CSV/Excel ready."
+    },
+    {
+      "id": "kpi-dashboard-template",
+      "title": "KPI Dashboard Template",
+      "url": "https://digital-templates-store.sitey.my/templates/kpi-dashboard-template/",
+      "price": 15.0,
+      "priceCurrency": "EUR",
+      "description": "KPI selection framework, 4 categories, monthly dashboard, review processes."
+    },
+    {
+      "id": "marketing-plan-template",
+      "title": "Marketing Plan Template",
+      "url": "https://digital-templates-store.sitey.my/templates/marketing-plan-template/",
+      "price": 15.0,
+      "priceCurrency": "EUR",
+      "description": "Market analysis, channel strategy, 90-day launch plan, KPI tracking, risk assessment."
+    },
+    {
+      "id": "meeting-notes-template",
+      "title": "Meeting Notes Template",
+      "url": "https://digital-templates-store.sitey.my/templates/meeting-notes-template/",
+      "price": 7.0,
+      "priceCurrency": "EUR",
+      "description": "Capture decisions, action items, and follow-ups for any meeting type."
+    },
+    {
+      "id": "monthly-budget-tracker",
+      "title": "Monthly Budget Tracker",
+      "url": "https://digital-templates-store.sitey.my/templates/monthly-budget-tracker/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "Track income and expenses by category across 12 months with variance analysis."
+    },
+    {
+      "id": "one-page-business-plan",
+      "title": "One-Page Business Plan",
+      "url": "https://digital-templates-store.sitey.my/templates/one-page-business-plan/",
+      "price": 15.0,
+      "priceCurrency": "EUR",
+      "description": "Clarity in one page: problem, solution, market, revenue, metrics, risks, milestones."
+    },
+    {
+      "id": "pricing-strategy-template",
+      "title": "Pricing Strategy Template",
+      "url": "https://digital-templates-store.sitey.my/templates/pricing-strategy-template/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "Cost-plus, value-based, competitive pricing with psychology tactics and worksheets."
+    },
+    {
+      "id": "project-management-tracker",
+      "title": "Project Management Tracker",
+      "url": "https://digital-templates-store.sitey.my/templates/project-management-tracker/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "21-task tracker with milestones, dashboard, team roster, and formulas."
+    },
+    {
+      "id": "resume-cv-template",
+      "title": "Resume / CV Template",
+      "url": "https://digital-templates-store.sitey.my/templates/resume-cv-template/",
+      "price": 7.0,
+      "priceCurrency": "EUR",
+      "description": "ATS-friendly resume with professional summary, skills, experience, and education sections."
+    },
+    {
+      "id": "sales-funnel-template",
+      "title": "Sales Funnel Template",
+      "url": "https://digital-templates-store.sitey.my/templates/sales-funnel-template/",
+      "price": 15.0,
+      "priceCurrency": "EUR",
+      "description": "5-stage funnel with metrics, optimization framework, and weekly review."
+    },
+    {
+      "id": "seo-audit-checklist",
+      "title": "SEO Audit Checklist",
+      "url": "https://digital-templates-store.sitey.my/templates/seo-audit-checklist/",
+      "price": 15.0,
+      "priceCurrency": "EUR",
+      "description": "Comprehensive 60+ item SEO checklist: technical, on-page, keywords, off-page, local."
+    },
+    {
+      "id": "social-media-audit-checklist",
+      "title": "Social Media Audit Checklist",
+      "url": "https://digital-templates-store.sitey.my/templates/social-media-audit-checklist/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "40-point audit: profiles, content, engagement, competitors, analytics."
+    },
+    {
+      "id": "social-media-content-calendar",
+      "title": "Social Media Content Calendar",
+      "url": "https://digital-templates-store.sitey.my/templates/social-media-content-calendar/",
+      "price": 9.0,
+      "priceCurrency": "EUR",
+      "description": "Plan, draft, and schedule posts across platforms with status tracking."
+    },
+    {
+      "id": "sop-template",
+      "title": "SOP Template",
+      "url": "https://digital-templates-store.sitey.my/templates/sop-template/",
+      "price": 12.0,
+      "priceCurrency": "EUR",
+      "description": "Standard Operating Procedures with process documentation, checklists, and review schedule."
+    },
+    {
+      "id": "swot-analysis-template",
+      "title": "SWOT Analysis Template",
+      "url": "https://digital-templates-store.sitey.my/templates/swot-analysis-template/",
+      "price": 9.0,
+      "priceCurrency": "EUR",
+      "description": "4 quadrants with checklists, evidence, SOAR framework, and action plan."
+    }
+  ]
+}
