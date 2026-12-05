@@ -38,3 +38,16 @@
 - Primary URL is now `https://digital-templates-store.sitey.my/` (free CNAME via sitey.my, expires 2027-01-05).
 - Renew inside the last 14 days using the saved owner token (stored locally in `.sitey-owner-token`, gitignored).
 - Old GitHub URL redirects to the new one.
+
+## Conversion pass completed
+- Replaced affiliate placeholder URLs with direct, working links and documented the pending affiliate IDs.
+- Added lead-capture forms to all 25 product landing pages.
+- Added a comparison section to the homepage.
+- Expanded promotion kit with SEO keywords, a 30-day calendar, outreach sequence, and tracking columns.
+- Added docs/monetization-roadmap.md.
+
+## Remaining blockers
+- Notion and Gumroad affiliate IDs are not configured; affiliate links currently pay no commission.
+- Gumroad individual product IDs are not available; product pages still use mailto ordering.
+- Lead capture depends on the Freebuff lead worker; if it is removed, switch to Formspree and update LEAD_ENDPOINT in index.html, blog/index.html, and templates/*/index.html.
+- No real testimonials or sales data yet; avoid inventing social proof.

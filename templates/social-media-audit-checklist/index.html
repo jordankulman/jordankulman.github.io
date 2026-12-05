@@ -102,6 +102,50 @@
       <li><a href="../email-templates-pack/">Email Templates Pack</a> — €15</li>
 </ul>
 <p>Not sure? <a href="../../free/">Download the free starter pack</a> to test the format, or <a href="../../free-sample/">request one free template by email</a>.</p>
+
+<section class="free-band" aria-labelledby="lead-title">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Free sample</p>
+      <h2 id="lead-title">Try the format before you buy.</h2>
+      <p>Get one template free by email. Same structure and instructions as the paid files.</p>
+    </div>
+    <div>
+      <form id="leadForm" novalidate style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
+        <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address" style="flex:1 1 150px;padding:12px 13px;border-radius:7px;border:1px solid rgba(255,250,240,.5);background:var(--cream);color:var(--ink);font-family:inherit">
+        <select name="template" aria-label="Which free template" style="flex:1 1 150px;padding:12px 13px;border-radius:7px;border:1px solid rgba(255,250,240,.5);background:var(--cream);color:var(--ink);font-family:inherit">
+          <option>Invoice Template</option>
+          <option>Monthly Budget Tracker</option>
+          <option>Freelance Proposal Template</option>
+          <option>Freelancer Starter Pack</option>
+        </select>
+        <button type="submit" style="flex:1 1 100%;padding:12px 18px;border-radius:7px;border:1px solid var(--ink);background:var(--ink);color:var(--cream);font-family:inherit;font-weight:650;font-size:0.9rem;cursor:pointer">Send me the free template</button>
+      </form>
+      <p id="leadStatus" role="status" aria-live="polite" style="color:var(--cream);font-size:0.85rem;margin:8px 0 0;min-height:1.2em"></p>
+      <a id="leadFallback" href="mailto:medinaskatter@gmail.com?subject=Free%20Starter%20Pack%20Request" style="display:none;color:var(--cream);font-size:0.82rem;text-decoration:underline">If the form did not work, email us instead</a>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var LEAD_ENDPOINT='https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads';
+  var form=document.getElementById('leadForm');
+  var status=document.getElementById('leadStatus');
+  if(!form) return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=form.email.value.trim();
+    var template=form.template.value;
+    if(!email){ if(status) status.textContent='Please enter your email.'; return; }
+    if(status) status.textContent='Sending...';
+    fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:location.pathname})})
+      .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
+      .then(function(){ if(status) status.innerHTML='Request received. <a href="../../free/" style="color:var(--cream);text-decoration:underline;font-weight:600">Download your free starter pack now</a>.'; form.reset(); })
+      .catch(function(){ if(status) status.textContent='Could not reach the form service.'; var f=document.getElementById('leadFallback'); if(f) f.style.display='inline'; });
+  });
+})();
+</script>
+
 </main>
 <footer class="site-footer"><div class="wrap"><p>© 2026 Digital Templates Store · <a href="../../">Store</a> · <a href="../../bundle/">Bundle</a> · <a href="../../blog/">Blog</a> · <a href="../../free/">Free</a> · <a href="../../affiliates/">Tools</a></p></div></footer>
 </body>

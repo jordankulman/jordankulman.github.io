@@ -42,3 +42,25 @@ No reply needed if not useful.
 - [ ] Track bundle vs individual sales monthly.
 - [ ] Review top 3 channels after 30 days and double down.
 - [ ] Refresh social posts every 2 weeks with new template spotlight.
+
+## SEO keyword targets
+- "freelance invoice template" -> /templates/invoice-template/
+- "monthly budget tracker template" -> /templates/monthly-budget-tracker/
+- "freelance proposal template" -> /templates/freelance-proposal-template/
+- "social media content calendar template" -> /templates/social-media-content-calendar/
+- "small business templates bundle" -> /bundle/
+- "notion templates for freelancers" -> /blog/best-notion-templates-for-freelancers.html
+
+## 30-day content calendar
+- Week 1: publish LinkedIn post (ready-to-post), submit sitemap, post free sample offer in 3 communities.
+- Week 2: email 20 small-business owners using outreach-emails.md; publish one blog post on invoicing.
+- Week 3: spotlight one template per day on X; add a case study to /services/.
+- Week 4: review clicks/leads/sales; double down on best channel; refresh top 3 posts.
+
+## Outreach sequence (3 emails)
+1. Day 0: free template offer (no pitch).
+2. Day 4: one specific template + use case + price.
+3. Day 10: bundle + done-for-you setup, with a reply-to-book CTA.
+
+## Tracking sheet columns
+Date | Channel | Asset | UTM link | Clicks | Leads | Sales | Revenue | Notes
