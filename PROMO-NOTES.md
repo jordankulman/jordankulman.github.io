@@ -9,22 +9,24 @@
 - Other links (Obsidian, GitHub Pages, Cloudflare, PayPal) are plain references with no commission.
 
 ## Lead capture / email
-- The homepage and blog capture leads to the Freebuff lead worker (`templates-lead-capture-...`). If you prefer a no-backend form, create a Formspree form and replace the `LEAD_ENDPOINT` / form action in `index.html` and `blog/index.html`.
-- Free sample delivery is handled by the worker; keep the `.leads-token` file private.
-- Free starter pack is now downloadable at `/free/` (ZIP + individual files). Update the worker to send the ZIP link if you want email delivery.
+- Lead forms now post to `https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads` from the homepage, bundle, offers, all 25 product pages, customization, branded-setup, the three new landing pages, the collection pages and `/free/`.
+- The worker stores `{email, template, source}` in D1. It does **not** send an automatic email or attach a file. Form copy says the request is saved and points to `/free/` for direct downloads.
+- Worker CORS now allows `https://digital-templates-store.sitey.my` and the old GitHub Pages origin.
+- Free starter pack is downloadable at `/free/` (ZIP + individual files) with the full 25-template list, formats, license, €99 vs €299, delivery and the 14-day file-quality guarantee.
+- Keep the `.leads-token` file private; GET listing is owner-only.
 
 ## Product landing pages
 - 25 SEO product pages are live under `/templates/<slug>/` using mailto order links (no invented Gumroad IDs). If you create individual Gumroad products, replace each mailto CTA with the real product link.
 
 ## Partner program
-- `/partners/` recruits affiliates for 20% commission with manual payouts. Replace the TODO Gumroad affiliate profile link once approved.
+- `/partners/` is now an application route. It states no commission rate and promises no payout; terms are agreed in writing first.
 
 ## Paid services
 - `/services/` offers branded setup, migration and custom work with placeholder pricing. Adjust prices and scope before promoting.
 
 ## Promotion
 - Use `docs/promotion-kit.md` and `/promo/` for social posts, outreach, UTM links and tracking checklist.
-- Submit the updated `sitemap.xml` (now 49 URLs) to Google Search Console and Bing Webmaster Tools.
+- Submit the updated `sitemap.xml` (now 52 URLs) to Google Search Console and Bing Webmaster Tools.
 
 ## New revenue ideas (logical, low cost)
 - Notion/Google Sheets premium versions of the top 5 templates (higher price, less competition).

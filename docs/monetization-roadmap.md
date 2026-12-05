@@ -39,9 +39,9 @@
 - **Upsell:** branded onboarding package and monthly retainer.
 
 ### 3. Store affiliate program
-- **Offer:** partners earn 20-30% on referrals to the bundle and single templates.
-- **Price:** commission only; no fixed cost.
-- **Implementation:** create `/partners/` landing (exists), issue unique coupon codes via Gumroad, track clicks with UTM parameters, pay monthly via PayPal/bank transfer; document payout rules in `PROMO-NOTES.md`.
+- **Offer:** referral terms are not published. Any rate is agreed in writing before a partner shares anything.
+- **Price:** not published. Any compensation is agreed in writing before a partner shares anything.
+- **Implementation:** the `/partners/` application route exists. If terms are agreed in writing, the owner decides coupon codes, tracking and payment method; no payout schedule is promised on the site.
 - **Upsell:** top affiliates get early access to new templates.
 
 ### 4. Membership / template club

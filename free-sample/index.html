@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Free Invoice, Budget or Proposal Template by Email</title>
-<meta name="description" content="Request one free editable template: invoice, monthly budget tracker, branded freelance proposal or the three-file starter pack. No card and no subscription; delivered by email.">
+<meta name="description" content="Get one free editable template: invoice, monthly budget tracker, freelance proposal or the three-file starter pack. No card and no subscription; the free pack page has direct download links.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://digital-templates-store.sitey.my/free-sample/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Digital Templates Store">
 <meta property="og:title" content="Free Invoice, Budget or Proposal Template by Email">
-<meta property="og:description" content="Request one free editable template: invoice, monthly budget tracker, branded freelance proposal or the three-file starter pack. No card and no subscription; delivered by email.">
+<meta property="og:description" content="Get one free editable template: invoice, monthly budget tracker, freelance proposal or the three-file starter pack. No card and no subscription; the free pack page has direct download links.">
 <meta property="og:url" content="https://digital-templates-store.sitey.my/free-sample/">
 <meta property="og:image" content="https://digital-templates-store.sitey.my/images/promo/free-sample.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Free Invoice, Budget or Proposal Template by Email">
-<meta name="twitter:description" content="Request one free editable template: invoice, monthly budget tracker, branded freelance proposal or the three-file starter pack. No card and no subscription; delivered by email.">
+<meta name="twitter:description" content="Get one free editable template: invoice, monthly budget tracker, freelance proposal or the three-file starter pack. No card and no subscription; the free pack page has direct download links.">
 <meta name="twitter:image" content="https://digital-templates-store.sitey.my/images/promo/free-sample.png">
 <link rel="stylesheet" href="../assets/landing.css">
 <script type="application/ld+json">
@@ -35,7 +35,7 @@
       "@type": "WebPage",
       "name": "Free template request",
       "url": "https://digital-templates-store.sitey.my/free-sample/",
-      "description": "Request one free editable template: invoice, monthly budget tracker, branded freelance proposal or the three-file starter pack. No card and no subscription; delivered by email."
+      "description": "Get one free editable template: invoice, monthly budget tracker, freelance proposal or the three-file starter pack. No card and no subscription; the free pack page has direct download links."
     }
   ]
 }
@@ -66,10 +66,10 @@ No data is collected until you add a provider. -->
 <main class="wrap">
 
 <h1>Get one free template</h1>
-<p class="lead">Pick one of three templates and we will email it to you. No card, no subscription, no newsletter — one file, free.</p>
+<p class="lead">Pick one of three templates and open the free starter pack page. No card, no subscription, no newsletter — one file, free.</p>
 
 <div class="cta-box">
-  <h2>Request your free template</h2>
+  <h2>Get your free template</h2>
   <form id="sampleForm" novalidate style="margin:8px 0 4px;">
     <p style="margin:0 0 10px;">
       <label for="sampleEmail" class="fine" style="display:block;margin-bottom:4px;">Your email</label>
@@ -85,14 +85,14 @@ No data is collected until you add a provider. -->
       </select>
     </p>
     <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
-    <button class="btn" type="submit">Email me the free template</button>
+    <button class="btn" type="submit">Save my email and show the free pack</button>
   </form>
   <p id="sampleStatus" role="status" aria-live="polite" class="fine" style="min-height:1.3em;color:var(--green);"></p>
   <p id="sampleFallback" class="fine" style="display:none;">If the form did not work, email <a href="mailto:medinaskatter@gmail.com?subject=Free%20template%20request">medinaskatter@gmail.com</a> with the template you want.</p>
-  <p class="fine">We use your email only to send the requested file and answer follow-up questions. Delivery is manual, so it may take a little while; the file arrives as an email attachment.</p>
+  <p class="fine">We use your email only to save the request. No automatic email is sent; the free starter pack page opens with direct download links for the invoice, budget tracker and proposal.</p>
 </div>
 
-<h2>What you can request</h2>
+<h2>What you can download</h2>
 <table>
   <thead><tr><th>Template</th><th>Normally</th><th>What it is</th></tr></thead>
   <tbody>
@@ -127,7 +127,7 @@ No data is collected until you add a provider. -->
       body:JSON.stringify({email:email, template:template, source:location.pathname, company: company ? company.value : ''})
     }).then(function(r){ return r.json(); }).then(function(data){
       if(!data || !data.ok) throw new Error('failed');
-      if(status){ status.textContent = 'Request received. Your free template will be emailed to ' + email + '.'; }
+      if(status){ status.innerHTML = 'Request saved. <a href="../free/" style="text-decoration:underline;font-weight:700">Open the free starter pack page</a> for direct downloads. No automatic email is sent.'; }
       form.reset();
     }).catch(function(){
       if(status){ status.textContent = 'The form could not send. Use the email fallback below.'; }

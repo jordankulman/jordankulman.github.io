@@ -7,6 +7,8 @@ const ALLOWED_TEMPLATES = new Set([
 
 const ALLOWED_ORIGINS = new Set([
   'https://digital-templates-store.sitey.my',
+  'https://www.digital-templates-store.sitey.my',
+  'https://jordankulman.github.io',
   'http://127.0.0.1:8140',
   'http://localhost:8140'
 ]);

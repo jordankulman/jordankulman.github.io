@@ -29,7 +29,7 @@
 ### Team & Bulk Licensing
 
 - **Single user license** (default): 1 person
-- **Team license** (5+ users): 20% discount — contact for pricing
+- **Team license** (5+ users): separate written agreement — contact for terms
 - **White-label license**: Full rebranding rights — contact for pricing
 - **Bulk/agency license**: Unlimited internal use — contact for pricing
 

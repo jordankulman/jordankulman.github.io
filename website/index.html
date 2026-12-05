@@ -1134,7 +1134,7 @@ No data is collected until you add a provider. -->
       <div>
         <p class="kicker">No card needed</p>
         <h2 id="free-title">Try one file before you buy.</h2>
-        <p>Get the invoice, budget tracker or proposal template free by email. The real file, same structure and instructions as the paid library — not a stripped demo.</p>
+        <p>Get the invoice, budget tracker or proposal template free. The real file, same structure and instructions as the paid library — not a stripped demo. Enter your email to save the request; the free pack page opens with direct downloads.</p>
       </div>
       <div>
         <form id="leadForm" novalidate style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
@@ -1145,7 +1145,7 @@ No data is collected until you add a provider. -->
             <option>Freelance Proposal Template</option>
             <option>Freelancer Starter Pack</option>
           </select>
-          <button type="submit" style="flex:1 1 100%;padding:12px 18px;border-radius:7px;border:1px solid var(--ink);background:var(--ink);color:var(--cream);font-family:inherit;font-weight:650;font-size:0.9rem;cursor:pointer">Send me the free template</button>
+          <button type="submit" style="flex:1 1 100%;padding:12px 18px;border-radius:7px;border:1px solid var(--ink);background:var(--ink);color:var(--cream);font-family:inherit;font-weight:650;font-size:0.9rem;cursor:pointer">Save my email and show the free pack</button>
         </form>
         <p id="leadStatus" role="status" aria-live="polite" style="color:var(--cream);font-size:0.85rem;margin:8px 0 0;min-height:1.2em"></p>
         <a id="leadFallback" href="mailto:medinaskatter@gmail.com?subject=Free%20Starter%20Pack%20Request" style="display:none;color:var(--cream);font-size:0.82rem;text-decoration:underline">If the form did not work, email us instead</a>
@@ -1154,7 +1154,7 @@ No data is collected until you add a provider. -->
           <button type="button" class="copy-lead" style="background:transparent;border:1px solid rgba(255,250,240,.45);color:var(--cream);border-radius:5px;padding:3px 7px;font-size:0.7rem;cursor:pointer;margin-left:6px">Copy</button>
           <span class="copy-confirm" role="status" aria-live="polite"></span>
         </p>
-        <p style="color:rgba(255,250,240,.65);font-size:0.72rem;margin:8px 0 0">One email, used only to send the file. No newsletter.</p>
+        <p style="color:rgba(255,250,240,.65);font-size:0.72rem;margin:8px 0 0">One email, saved with your request. No automatic email is sent; the download page opens next.</p>
       </div>
     </div>
   </section>
@@ -1219,8 +1219,8 @@ No data is collected until you add a provider. -->
         <p class="fine">Also on Gumroad: <a href="https://medinaskat.gumroad.com/l/bundle-plus-branding">Bundle + branding €109</a> · <a href="https://medinaskat.gumroad.com/l/template-customization-live">Customization €29</a> · <a href="https://medinaskat.gumroad.com/l/branded-setup-live">Setup €79</a> · <a href="https://medinaskat.gumroad.com/l/branded-template-retainer">Retainer €49</a> · <a href="https://medinaskat.gumroad.com/l/white-label-license-live">White-label €199</a></p>
       </div>
       <details class="faq-item" style="margin-top:18px">
-        <summary>Other payment options (email / PayPal / USDC on request)</summary>
-        <p>If you cannot use a card, email <a href="mailto:medinaskatter@gmail.com">medinaskatter@gmail.com</a> for PayPal or bank transfer. USDC is available on request for buyers who prefer it; include your email and the template name, then send the transaction hash. Email orders are manual and may take up to one business day.</p>
+        <summary>Other payment options (email / PayPal)</summary>
+        <p>If you cannot use a card, email <a href="mailto:medinaskatter@gmail.com">medinaskatter@gmail.com</a> for PayPal or bank transfer. Include your email and the template name. Email orders are manual and may take up to one business day.</p>
       </details>
       <p class="fine">Questions about payment, licensing or delivery? Email <a href="mailto:medinaskatter@gmail.com">medinaskatter@gmail.com</a>.</p>
     </div>
@@ -1360,7 +1360,7 @@ document.addEventListener('DOMContentLoaded', function(){
         if(wrap) wrap.style.display = 'block';
         var fb = document.getElementById('leadFallback');
         if(fb){ fb.href = buildLeadMailto(email); fb.style.display = 'inline-block'; }
-        if(status) status.textContent = 'Request received. Your free template will be emailed to ' + email + '.';
+        if(status) status.innerHTML = 'Request saved. <a href="/free/" style="color:inherit;text-decoration:underline;font-weight:700">Open the free starter pack page</a> for direct downloads. No automatic email is sent.';
         form.reset();
       }).catch(function(){
         var addr = document.getElementById('leadAddress');

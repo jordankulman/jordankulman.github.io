@@ -74,7 +74,7 @@ A complete, step-by-step marketing playbook for launching and growing the Digita
 
 ### Week 3: Expansion
 - [ ] Create 2 new templates based on customer requests or search trends
-- [ ] Launch an affiliate program (Gumroad/Payhip built-in, 20–30% commission)
+- [ ] Decide whether to launch an affiliate program. Publish no rate or payout promise until terms are agreed in writing.
 - [ ] Create a free resource (checklist or guide) as a lead magnet
 - [ ] Start an email newsletter (weekly tips + product highlights)
 - [ ] Collaborate with 1 complementary creator (cross-promotion)
@@ -101,7 +101,7 @@ A complete, step-by-step marketing playbook for launching and growing the Digita
 
 ### Quarterly Tasks
 - [ ] Create a seasonal bundle (e.g., "New Year Planning Bundle")
-- [ ] Run a promotion (20% off, buy-one-get-one)
+- [ ] Run a promotion only after the owner decides the offer. No discount is published by default.
 - [ ] Update all templates with fresh content and new year branding
 - [ ] Review pricing strategy (raise prices if demand is strong)
 - [ ] Consider expanding to new platforms (Creative Market, TemplateMonster)

@@ -66,17 +66,127 @@ No data is collected until you add a provider. -->
 </header>
 <main class="wrap">
 <h1>Free starter template pack</h1>
-<p class="lead">Three editable templates to run a freelance business: invoice, monthly budget tracker and proposal. CSV and Markdown, no card, no subscription.</p>
+<p class="lead">Three editable templates to run a freelance business: invoice, monthly budget tracker and proposal. CSV and Markdown, no card, no subscription, no automatic email. The download links are on this page.</p>
 <p><a class="btn" href="starter-pack.zip">Download the full pack (ZIP)</a></p>
 <ul>
   <li><a href="invoice-template.csv">Invoice Template (CSV)</a></li>
   <li><a href="budget-tracker.csv">Monthly Budget Tracker (CSV)</a></li>
   <li><a href="freelance-proposal-template.md">Freelance Proposal Template (Markdown)</a></li>
 </ul>
-<p>If the download did not start, email <a href="mailto:medinaskatter@gmail.com?subject=Free%20Starter%20Pack%20Request">medinaskatter@gmail.com</a> and we will send the files.</p>
-<h2>Want all 25?</h2>
-<p>The complete library is <a href="../bundle/">all 25 templates for €99</a> (€299 bought separately), with the same editable formats and instructions.</p>
-<p><a class="btn outline" href="../bundle/">See the bundle</a> <a class="btn" href="../free-sample/">Request by email</a></p>
+<p class="fine">If a download does not start, email <a href="mailto:medinaskatter@gmail.com?subject=Free%20Starter%20Pack%20Download">medinaskatter@gmail.com</a> and we will help. No email is sent automatically by the form below.</p>
+
+<h2>What is in the free pack</h2>
+<table>
+  <thead><tr><th>File</th><th>Format</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>Invoice Template</td><td>CSV</td><td>Line items, tax, discount and payment status columns; opens in Excel, Google Sheets, LibreOffice or Numbers.</td></tr>
+    <tr><td>Monthly Budget Tracker</td><td>CSV</td><td>Categories, planned vs actual and a monthly summary; same spreadsheet formats.</td></tr>
+    <tr><td>Freelance Proposal Template</td><td>Markdown</td><td>Scope, deliverables, timeline and price; opens in any text editor, Notion or Obsidian.</td></tr>
+  </tbody>
+</table>
+
+<section aria-labelledby="money-lead-title" style="margin:48px 0;padding:26px;border:1px solid #d8d0c0;border-radius:14px;background:#f6efe2;color:#0f172a">
+  <p style="margin:0 0 8px;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#8a5a2b">Free starter pack</p>
+  <h2 id="money-lead-title" style="margin:0 0 8px;font-size:1.45rem">Get the free 3-template pack.</h2>
+  <p style="margin:0 0 14px">Enter your email to save the request. The next page has direct download links for the invoice, budget tracker and proposal. No automatic email is sent.</p>
+  <form id="moneyLeadForm" novalidate style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
+    <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address" style="flex:1 1 180px;padding:11px 12px;border-radius:8px;border:1px solid #cfc5b4;background:#fff;color:#0f172a;font-family:inherit">
+    <select name="template" aria-label="Which free template" style="flex:1 1 180px;padding:11px 12px;border-radius:8px;border:1px solid #cfc5b4;background:#fff;color:#0f172a;font-family:inherit">
+      <option>Freelancer Starter Pack</option>
+      <option>Invoice Template</option>
+      <option>Monthly Budget Tracker</option>
+      <option>Freelance Proposal Template</option>
+    </select>
+    <button type="submit" style="flex:1 1 100%;padding:11px 16px;border-radius:8px;border:1px solid #0f172a;background:#0f172a;color:#fffaf0;font-weight:700;cursor:pointer">Save my email and show the free pack</button>
+  </form>
+  <p id="moneyLeadStatus" role="status" aria-live="polite" style="margin:8px 0 0;min-height:1.2em;font-size:0.88rem"></p>
+  <a id="moneyLeadFallback" href="mailto:medinaskatter@gmail.com?subject=Free%20Starter%20Pack%20Request" style="display:none;font-size:0.82rem;text-decoration:underline">If the form did not work, email us instead</a>
+</section>
+<script>
+(function(){
+  var LEAD_ENDPOINT='https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads';
+  var form=document.getElementById('moneyLeadForm');
+  if(!form) return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=form.email.value.trim();
+    var template=form.template.value;
+    var status=document.getElementById('moneyLeadStatus');
+    if(!email||email.indexOf('@')<1){ if(status) status.textContent='Enter a valid email.'; return; }
+    if(status) status.textContent='Saving your request...';
+    fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:location.pathname})})
+      .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
+      .then(function(d){ if(!d||!d.ok) throw new Error('failed');
+        if(status) status.innerHTML='Request saved. <a href="/free/" style="text-decoration:underline;font-weight:700">Open the free starter pack page</a> for direct downloads. No automatic email is sent.';
+        form.reset();
+      })
+      .catch(function(){
+        if(status) status.textContent='Could not save the request. You can still open the free starter pack.';
+        var f=document.getElementById('moneyLeadFallback'); if(f) f.style.display='inline';
+      });
+  });
+})();
+</script>
+
+<h2>The full library: 25 templates</h2>
+<p>Everything below is included in the <a href="../bundle/">complete bundle for €99</a>. The same 25 files bought separately total €299.</p>
+<table>
+  <thead><tr><th>#</th><th>Template</th><th>Format</th><th>Separately</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Invoice Template</td><td>CSV / Excel / Google Sheets</td><td>€9</td></tr>
+    <tr><td>2</td><td>Monthly Budget Tracker</td><td>CSV / Excel / Google Sheets</td><td>€12</td></tr>
+    <tr><td>3</td><td>Pricing Strategy Template</td><td>Markdown / Word / Google Docs</td><td>€12</td></tr>
+    <tr><td>4</td><td>Social Media Content Calendar</td><td>CSV / Excel / Google Sheets</td><td>€9</td></tr>
+    <tr><td>5</td><td>SEO Audit Checklist</td><td>Markdown / Word / Google Docs</td><td>€15</td></tr>
+    <tr><td>6</td><td>Social Media Audit Checklist</td><td>Markdown / Word / Google Docs</td><td>€12</td></tr>
+    <tr><td>7</td><td>Cold Email Outreach Pack</td><td>Markdown / Word / Google Docs</td><td>€15</td></tr>
+    <tr><td>8</td><td>Freelance Proposal Template</td><td>Markdown / Word / Google Docs</td><td>€12</td></tr>
+    <tr><td>9</td><td>Freelance Contract Template</td><td>Markdown / Word / Google Docs</td><td>€12</td></tr>
+    <tr><td>10</td><td>Sales Funnel Template</td><td>Markdown / Word / Google Docs</td><td>€15</td></tr>
+    <tr><td>11</td><td>Customer Persona Template</td><td>Markdown / Word / Google Docs</td><td>€12</td></tr>
+    <tr><td>12</td><td>One-Page Business Plan</td><td>Markdown / Word / Google Docs</td><td>€15</td></tr>
+    <tr><td>13</td><td>Business Model Canvas</td><td>Markdown / Word / Google Docs</td><td>€12</td></tr>
+    <tr><td>14</td><td>SWOT Analysis Template</td><td>Markdown / Word / Google Docs</td><td>€9</td></tr>
+    <tr><td>15</td><td>Marketing Plan Template</td><td>Markdown / Word / Google Docs</td><td>€15</td></tr>
+    <tr><td>16</td><td>Competitor Analysis Template</td><td>Markdown / Word / Google Docs</td><td>€15</td></tr>
+    <tr><td>17</td><td>Goal-Setting Worksheet</td><td>Markdown / Word / Google Docs</td><td>€9</td></tr>
+    <tr><td>18</td><td>Client Onboarding Checklist</td><td>Markdown / Word / Google Docs</td><td>€12</td></tr>
+    <tr><td>19</td><td>Meeting Notes Template</td><td>Markdown / Word / Google Docs</td><td>€7</td></tr>
+    <tr><td>20</td><td>Project Management Tracker</td><td>CSV / Excel / Google Sheets</td><td>€12</td></tr>
+    <tr><td>21</td><td>SOP Template</td><td>Markdown / Word / Google Docs</td><td>€12</td></tr>
+    <tr><td>22</td><td>KPI Dashboard Template</td><td>Markdown / Word / Google Docs</td><td>€15</td></tr>
+    <tr><td>23</td><td>Resume / CV Template</td><td>Markdown / Word / Google Docs</td><td>€7</td></tr>
+    <tr><td>24</td><td>Habit Tracker (30-Day)</td><td>CSV / Excel / Google Sheets</td><td>€9</td></tr>
+    <tr><td>25</td><td>Email Templates Pack</td><td>Markdown / Word / Google Docs</td><td>€15</td></tr>
+  </tbody>
+</table>
+
+<h2>€99 vs €299</h2>
+<p><strong>All 25 together: €99.</strong> Bought one at a time at the listed prices, the same 25 files total €299. That is the whole price comparison; there is no subscription and no upsell required to use the files.</p>
+<p><a class="btn" href="https://medinaskat.gumroad.com/l/template-bundle-access">Buy all 25 on Gumroad — €99</a></p>
+<p class="fine">Gumroad handles the card checkout and receipt. If you prefer a manual order, email <a href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Complete%20Bundle%20%E2%82%AC99">medinaskatter@gmail.com</a> with “Complete Bundle”. The bundle is the existing product; no new product or price is created on this page.</p>
+
+<h2>License, in plain language</h2>
+<ul>
+  <li><strong>You can:</strong> use the templates for your own work, in your business, for client deliverables, and edit or adapt them.</li>
+  <li><strong>You can:</strong> share them inside your own organization for internal use.</li>
+  <li><strong>You cannot:</strong> resell or redistribute the files as-is or with minor changes, publish the original files, or claim authorship.</li>
+  <li><strong>Team, agency or white-label use:</strong> the €99 bundle is a single-user license. Team, agency or white-label use needs a separate written agreement. Email <a href="mailto:medinaskatter@gmail.com?subject=Team%20or%20white-label%20license">medinaskatter@gmail.com</a>; this page does not create or price that license.</li>
+</ul>
+
+<h2>Delivery</h2>
+<ul>
+  <li><strong>Gumroad:</strong> instant download and receipt after card checkout.</li>
+  <li><strong>Manual order by email:</strong> the owner replies with payment instructions, then delivers the files after payment. This is manual, not instant.</li>
+  <li><strong>Free pack on this page:</strong> direct download links above; the form only saves your request. No file is emailed automatically.</li>
+</ul>
+
+<h2>14-day file-quality guarantee</h2>
+<p>If a file is corrupted, defective, the wrong file, a duplicate purchase or a platform delivery error, email within 14 days with your order number and a description. We will replace it or refund it. Change-of-mind refunds after download are not available, because the files cannot be returned. This is the existing policy, not a new guarantee.</p>
+
+<h2>Not sure yet?</h2>
+<p>Open the <a href="../free-sample/">single free template page</a> for the same direct-download route, or compare the <a href="../offers/">offers</a> and the <a href="../bundle/">bundle</a>. The free pack is the real format, not a stripped demo.</p>
+<p class="fine">No purchase is required for the free files. Prices shown are the existing catalog prices; this page does not create a discount, subscription or new product.</p>
 </main>
 <footer class="site-footer"><div class="wrap"><p>© 2026 Digital Templates Store · <a href="../">Store</a> · <a href="../bundle/">Bundle</a> · <a href="../blog/">Blog</a> · <a href="../free/">Free</a></p></div></footer>
 </body>

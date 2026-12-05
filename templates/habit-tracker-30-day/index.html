@@ -112,7 +112,7 @@ No data is collected until you add a provider. -->
     <div>
       <p class="kicker">Free sample</p>
       <h2 id="lead-title">Try the format before you buy.</h2>
-      <p>Get one template free by email. Same structure and instructions as the paid files.</p>
+      <p>Get the free starter pack. Same structure and instructions as the paid files. Enter your email to save the request; the free pack page opens with direct downloads.</p>
     </div>
     <div>
       <form id="leadForm" novalidate style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
@@ -123,7 +123,7 @@ No data is collected until you add a provider. -->
           <option>Freelance Proposal Template</option>
           <option>Freelancer Starter Pack</option>
         </select>
-        <button type="submit" style="flex:1 1 100%;padding:12px 18px;border-radius:7px;border:1px solid var(--ink);background:var(--ink);color:var(--cream);font-family:inherit;font-weight:650;font-size:0.9rem;cursor:pointer">Send me the free template</button>
+        <button type="submit" style="flex:1 1 100%;padding:12px 18px;border-radius:7px;border:1px solid var(--ink);background:var(--ink);color:var(--cream);font-family:inherit;font-weight:650;font-size:0.9rem;cursor:pointer">Save my email and show the free pack</button>
       </form>
       <p id="leadStatus" role="status" aria-live="polite" style="color:var(--cream);font-size:0.85rem;margin:8px 0 0;min-height:1.2em"></p>
       <a id="leadFallback" href="mailto:medinaskatter@gmail.com?subject=Free%20Starter%20Pack%20Request" style="display:none;color:var(--cream);font-size:0.82rem;text-decoration:underline">If the form did not work, email us instead</a>
@@ -145,12 +145,12 @@ No data is collected until you add a provider. -->
     if(status) status.textContent='Sending...';
     fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:location.pathname})})
       .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
-      .then(function(){ if(status) status.innerHTML='Request received. <a href="../../free/" style="color:var(--cream);text-decoration:underline;font-weight:600">Download your free starter pack now</a>.'; form.reset(); })
+      .then(function(){ if(status) status.innerHTML='Request saved. <a href="../../free/" style="color:var(--cream);text-decoration:underline;font-weight:600">Open the free starter pack page</a> for direct downloads. No automatic email is sent.'; form.reset(); })
       .catch(function(){
         if (FORMSPREE_ENDPOINT) {
           fetch(FORMSPREE_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:location.pathname,_replyto:email})})
             .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json().catch(function(){return {};}); })
-            .then(function(){ if(status) status.innerHTML='Request received via backup form. <a href="../../free/" style="color:var(--cream);text-decoration:underline;font-weight:600">Download your free starter pack now</a>.'; form.reset(); })
+            .then(function(){ if(status) status.innerHTML='Request saved via backup form. <a href="../../free/" style="color:var(--cream);text-decoration:underline;font-weight:600">Open the free starter pack page</a> for direct downloads. No automatic email is sent.'; form.reset(); })
             .catch(function(){ if(status) status.textContent='Could not reach the form service.'; var f=document.getElementById('leadFallback'); if(f) f.style.display='inline'; });
         } else {
           if(status) status.textContent='Could not reach the form service.'; var f=document.getElementById('leadFallback'); if(f) f.style.display='inline';

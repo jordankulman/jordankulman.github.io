@@ -123,7 +123,7 @@ No data is collected until you add a provider. -->
   <a class="cta" href="../#payment">Browse 25 professional templates &rarr;</a>
   <section style="margin:32px 0;padding:24px;background:var(--card);border:1px solid var(--border);border-radius:12px;">
   <h2 style="margin:0 0 8px;color:var(--text)">Get a free starter template</h2>
-  <p style="color:var(--muted);margin:0 0 12px">Request the invoice, budget tracker or proposal template by email. One file, free, no card.</p>
+  <p style="color:var(--muted);margin:0 0 12px">Save your email and open the free starter pack page. One file, free, no card. No automatic email is sent.</p>
   <form id="blogLeadForm" novalidate style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
     <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address" style="flex:1 1 180px;padding:10px 12px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--text)">
     <select name="template" aria-label="Which free template" style="flex:1 1 180px;padding:10px 12px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--text)">
@@ -132,7 +132,7 @@ No data is collected until you add a provider. -->
       <option>Freelance Proposal Template</option>
       <option>Freelancer Starter Pack</option>
     </select>
-    <button type="submit" style="flex:1 1 100%;padding:10px 16px;border-radius:8px;border:none;background:var(--green);color:#0f172a;font-weight:700;cursor:pointer">Email me the free template</button>
+    <button type="submit" style="flex:1 1 100%;padding:10px 16px;border-radius:8px;border:none;background:var(--green);color:#0f172a;font-weight:700;cursor:pointer">Save my email and show the free pack</button>
   </form>
   <p id="blogLeadStatus" role="status" aria-live="polite" style="color:var(--muted);font-size:0.85rem;margin:8px 0 0;min-height:1.2em"></p>
 </section>
@@ -151,7 +151,7 @@ document.addEventListener('DOMContentLoaded',function(){
     fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:location.pathname})})
     .then(function(r){return r.json();}).then(function(d){
       if(!d||!d.ok) throw new Error('failed');
-      if(s) s.innerHTML='Request received. <a href="../free/" style="color:var(--accent);text-decoration:underline;font-weight:600">Download your free starter pack now</a> — we will also email it to '+email+'.';
+      if(s) s.innerHTML='Request saved. <a href="../free/" style="color:var(--accent);text-decoration:underline;font-weight:600">Open the free starter pack page</a> for direct downloads. No automatic email is sent.';
       f.reset();
     }).catch(function(){
       if(s) s.textContent='The form could not send. Opening your email app...';
