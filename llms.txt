@@ -20,6 +20,9 @@ All prices below are the existing catalog prices. All figures are the existing c
 - [Template Buying Guides](https://digital-templates-store.sitey.my/buying-guides/): Hub for format, invoice, contract, proposal, bundle and services guides.
 - [CSV or Markdown? 25 Template Formats](https://digital-templates-store.sitey.my/template-formats-guide/): The 5 CSV and 20 Markdown templates, with real formats and prices.
 - [Freelance Invoice Template Guide](https://digital-templates-store.sitey.my/invoice-template-guide/): What a freelance invoice needs and what the €9 CSV invoice template contains.
+- [Best Invoice Template for Freelancers](https://digital-templates-store.sitey.my/best-invoice-template-for-freelancers/): Fields an invoice needs, CSV vs PDF/Word, single vs bundle.
+- [One-Time vs Subscription Templates](https://digital-templates-store.sitey.my/one-time-vs-subscription-templates/): Total cost, ownership and what you keep.
+- [How to Choose a Template Bundle](https://digital-templates-store.sitey.my/how-to-choose-a-template-bundle/): Six-point checklist with the €99 bundle as the example.
 - [Freelance Contract Template Guide](https://digital-templates-store.sitey.my/contract-template-guide/): The €12 Markdown contract template and the clauses to check.
 - [Freelance Proposal Template Guide](https://digital-templates-store.sitey.my/proposal-template-guide/): The €12 Markdown proposal template with scope, deliverables, timeline and price.
 - [€99 Bundle vs €299 Singles](https://digital-templates-store.sitey.my/complete-bundle-guide/): The full 25-template list and the €99 bundle vs €299 separate-total comparison.
