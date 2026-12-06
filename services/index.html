@@ -130,6 +130,63 @@ No data is collected until you add a provider. -->
   <p><button class="btn" type="submit">Send inquiry by email</button></p>
 </form>
 <p class="fine">No payment is taken here. I reply with scope, price and timeline within two business days.</p>
+<h2>Request a quote (lead capture)</h2>
+<p class="fine">Fill in the form and your request is saved and emailed to the owner. Required fields are marked. Nothing is charged automatically.</p>
+<form id="quoteForm" novalidate style="display:grid;gap:12px;max-width:640px">
+  <p style="margin:0"><label for="qname">Name *</label><br><input id="qname" name="name" type="text" required autocomplete="name" style="width:100%;padding:10px;border:1px solid #cfc5b4;border-radius:8px;background:#fff;color:#0f172a;font-family:inherit"></p>
+  <p style="margin:0"><label for="qemail">Email *</label><br><input id="qemail" name="email" type="email" required autocomplete="email" style="width:100%;padding:10px;border:1px solid #cfc5b4;border-radius:8px;background:#fff;color:#0f172a;font-family:inherit"></p>
+  <p style="margin:0"><label for="qtier">Service of interest *</label><br>
+    <select id="qtier" name="service" required style="width:100%;padding:10px;border:1px solid #cfc5b4;border-radius:8px;background:#fff;color:#0f172a;font-family:inherit">
+      <option value="">Choose a service…</option>
+      <option value="Per-template customization (€29)">Per-template customization — €29</option>
+      <option value="Branded setup (€79)">Branded setup — up to 5 templates — €79</option>
+      <option value="White-label license (€199)">White-label license — all 25 for client deliverables — €199</option>
+      <option value="Custom project / other">Custom project / other (scope & price by quote)</option>
+    </select>
+  </p>
+  <p style="margin:0"><label for="qmsg">Project message *</label><br><textarea id="qmsg" name="message" required rows="5" style="width:100%;padding:10px;border:1px solid #cfc5b4;border-radius:8px;background:#fff;color:#0f172a;font-family:inherit" placeholder="Tell me what you need, your brand assets, and timeline."></textarea></p>
+  <p style="margin:0;display:none" aria-hidden="true"><label>Website (leave blank)<br><input id="qhp" name="website" type="text" tabindex="-1" autocomplete="off"></label></p>
+  <p style="margin:0"><button id="qsubmit" class="btn" type="submit">Send request</button></p>
+  <p id="qstatus" role="status" aria-live="polite" style="margin:0;min-height:1.3em;font-size:0.9rem"></p>
+  <p id="qfallback" style="margin:0;display:none;font-size:0.85rem">If the form did not work, <a href="mailto:medinaskatter@gmail.com?subject=Quote%20request%20from%20services%20page" style="text-decoration:underline">email the request directly</a>.</p>
+</form>
+<script>
+(function(){
+  var ENDPOINT='https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads';
+  var form=document.getElementById('quoteForm');
+  if(!form) return;
+  var status=document.getElementById('qstatus');
+  var submit=document.getElementById('qsubmit');
+  var fallback=document.getElementById('qfallback');
+  function show(t, ok){ if(status){ status.textContent=t; status.style.color=ok?'#166534':'#991b1b'; } }
+  function validEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(fallback) fallback.style.display='none';
+    var name=form.name.value.trim();
+    var email=form.email.value.trim();
+    var service=form.service.value;
+    var message=form.message.value.trim();
+    var hp=form.website.value.trim();
+    if(hp){ show('Submission blocked.', false); return; }
+    if(!name){ show('Please enter your name.', false); form.name.focus(); return; }
+    if(!email || !validEmail(email)){ show('Please enter a valid email address.', false); form.email.focus(); return; }
+    if(!service){ show('Please choose a service of interest.', false); form.service.focus(); return; }
+    if(!message){ show('Please add a short project message.', false); form.message.focus(); return; }
+    submit.disabled=true; submit.textContent='Sending…';
+    show('Sending your request…', true);
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,service:service,message:message,template:'Quote request — '+service,source:location.pathname})})
+      .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
+      .then(function(d){ if(!d||!d.ok) throw new Error('failed');
+        show('Request received (ref #'+(d.id||'') +'). The owner will reply with scope, price and timeline within two business days. Nothing was charged.', true);
+        form.reset();
+      })
+      .catch(function(){ show('Could not send the request. Please try again or use the email link below.', false); if(fallback) fallback.style.display='block'; })
+      .finally(function(){ submit.disabled=false; submit.textContent='Send request'; });
+  });
+})();
+</script>
+
 <p style="margin:28px 0 0"><a href="/buying-guides/"><strong>Buying guides:</strong> formats, use cases and the €99 vs €299 comparison →</a></p>
 
 <h2>Related revenue pages</h2>
