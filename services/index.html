@@ -89,6 +89,7 @@ No data is collected until you add a provider. -->
   ]
 }
 </script>
+<script src="/assets/tracking.js" defer></script>
 </head>
 <body>
 <header class="site">
@@ -142,11 +143,12 @@ No data is collected until you add a provider. -->
       <option value="Branded setup (€79)">Branded setup — up to 5 templates — €79</option>
       <option value="White-label license (€199)">White-label license — all 25 for client deliverables — €199</option>
       <option value="Custom project / other">Custom project / other (scope & price by quote)</option>
+      <option value="Free template audit (lead magnet)">Free template audit — review 3 templates (lead magnet)</option>
     </select>
   </p>
   <p style="margin:0"><label for="qmsg">Project message *</label><br><textarea id="qmsg" name="message" required rows="5" style="width:100%;padding:10px;border:1px solid #cfc5b4;border-radius:8px;background:#fff;color:#0f172a;font-family:inherit" placeholder="Tell me what you need, your brand assets, and timeline."></textarea></p>
   <p style="margin:0;display:none" aria-hidden="true"><label>Website (leave blank)<br><input id="qhp" name="website" type="text" tabindex="-1" autocomplete="off"></label></p>
-  <p style="margin:0"><button id="qsubmit" class="btn" type="submit">Send request</button></p>
+  <p style="margin:0"><button id="qsubmit" class="btn" type="submit" data-track="quote_submit_button">Send request</button></p>
   <p id="qstatus" role="status" aria-live="polite" style="margin:0;min-height:1.3em;font-size:0.9rem"></p>
   <p id="qfallback" style="margin:0;display:none;font-size:0.85rem">If the form did not work, <a href="mailto:medinaskatter@gmail.com?subject=Quote%20request%20from%20services%20page" style="text-decoration:underline">email the request directly</a>.</p>
 </form>
@@ -168,6 +170,7 @@ No data is collected until you add a provider. -->
     var service=form.service.value;
     var message=form.message.value.trim();
     var hp=form.website.value.trim();
+    var utm=window.dtsUtm||{};
     if(hp){ show('Submission blocked.', false); return; }
     if(!name){ show('Please enter your name.', false); form.name.focus(); return; }
     if(!email || !validEmail(email)){ show('Please enter a valid email address.', false); form.email.focus(); return; }
@@ -175,17 +178,24 @@ No data is collected until you add a provider. -->
     if(!message){ show('Please add a short project message.', false); form.message.focus(); return; }
     submit.disabled=true; submit.textContent='Sending…';
     show('Sending your request…', true);
-    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,service:service,message:message,template:'Quote request — '+service,source:location.pathname})})
+    if(window.dtsTrack) window.dtsTrack('quote_submit',{service:service});
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,service:service,message:message,template:'Quote request — '+service,source:location.pathname,utm_source:utm.utm_source||'',utm_medium:utm.utm_medium||'',utm_campaign:utm.utm_campaign||'',utm_term:utm.utm_term||'',utm_content:utm.utm_content||''})})
       .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
       .then(function(d){ if(!d||!d.ok) throw new Error('failed');
         show('Request received (ref #'+(d.id||'') +'). The owner will reply with scope, price and timeline within two business days. Nothing was charged.', true);
+        if(window.dtsTrack) window.dtsTrack('quote_success',{service:service,id:d.id||''});
         form.reset();
       })
-      .catch(function(){ show('Could not send the request. Please try again or use the email link below.', false); if(fallback) fallback.style.display='block'; })
+      .catch(function(){ show('Could not send the request. Please try again or use the email link below.', false); if(fallback) fallback.style.display='block'; if(window.dtsTrack) window.dtsTrack('quote_error',{service:service}); })
       .finally(function(){ submit.disabled=false; submit.textContent='Send request'; });
   });
 })();
 </script>
+
+<h2 id="care-plan">Template care plan (new revenue experiment)</h2>
+<p>A productized maintenance retainer for buyers who want their templates kept current. <strong>€29/month:</strong> one template update or new template per month, email support, and priority access to new releases. Cancel any time. Manual, agreed by email before billing. This is an experiment — pricing and scope may change; terms are confirmed in writing.</p>
+<p><a class="btn" href="mailto:medinaskatter@gmail.com?subject=Template%20Care%20Plan%20(€29%2Fmonth)&body=Hi,%20I%20would%20like%20to%20join%20the%20Template%20Care%20Plan%20(€29%2Fmonth).%0A%0AName:%0ABusiness:%0AWhich%20templates%20I%20use:%0A%0APlease%20send%20terms%20and%20billing%20details." data-track="care_plan_cta">Join the care plan — €29/month</a></p>
+<p class="fine">Prefer the existing €49/month retainer (two branded templates per month, priority support)? See the <a href="../offers/">offers page</a>.</p>
 
 <p style="margin:28px 0 0"><a href="/buying-guides/"><strong>Buying guides:</strong> formats, use cases and the €99 vs €299 comparison →</a></p>
 

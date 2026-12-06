@@ -90,7 +90,15 @@ Only after a prospect replies or books a call:
 
 ## Blockers
 
-- No analytics installed (ANALYTICS_HOOK_PLACEHOLDER not configured) — traffic source unknown.
+- No analytics account configured (ANALYTICS_HOOK_PLACEHOLDER not replaced) — traffic source tracked via /assets/tracking.js beacons to the lead endpoint (kind=analytics) as an interim.
 - Gumroad reports zero sales — no real proof to cite.
 - No external ad/social publishing account available — all promotion is manual and organic.
 - No CRM — leads are captured by email only.
+- Care plan (€29/month) is an unvalidated experiment.
+
+## Related docs
+
+- docs/outreach-sequences.md
+- docs/channel-posts.md
+- docs/referral-affiliate-offer.md
+- docs/launch-checklist.md
