@@ -138,13 +138,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://digital-templates-store.sitey.my/promo/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
+<url>
     <loc>https://digital-templates-store.sitey.my/referral/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
