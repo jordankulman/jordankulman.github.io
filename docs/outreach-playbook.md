@@ -101,4 +101,5 @@ Only after a prospect replies or books a call:
 - docs/outreach-sequences.md
 - docs/channel-posts.md
 - docs/referral-affiliate-offer.md
+- docs/sellbird/ (drop-in Sellbird config + writer rules + prospect list)
 - docs/launch-checklist.md

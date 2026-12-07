@@ -17,6 +17,7 @@
 - [ ] Confirm demand before scaling; terms in writing.
 
 ## Outreach assets
+- [x] docs/sellbird/ kit: sellbird.local.yaml, email_rules.md, prospects.md, README.md (owner runs it; not executed here).
 - [x] docs/outreach-sequences.md (A/B/C/D).
 - [x] docs/channel-posts.md (Reddit/LinkedIn/Facebook/IH/HN).
 - [x] docs/referral-affiliate-offer.md.
