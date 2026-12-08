@@ -17,6 +17,7 @@
 - [ ] Confirm demand before scaling; terms in writing.
 
 ## Outreach assets
+- [x] tools/outreach/ local desk: leads, prospect URLs, public posts, drafts, overnight loop (no subscription, sends nothing).
 - [x] docs/outreach-sequences.md (A/B/C/D).
 - [x] docs/channel-posts.md (Reddit/LinkedIn/Facebook/IH/HN).
 - [x] docs/referral-affiliate-offer.md.

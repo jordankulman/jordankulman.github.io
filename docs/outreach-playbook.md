@@ -98,6 +98,7 @@ Only after a prospect replies or books a call:
 
 ## Related docs
 
+- tools/outreach/ — local outreach desk (leads, prospect URLs, public posts; drafts replies, sends nothing)
 - docs/outreach-sequences.md
 - docs/channel-posts.md
 - docs/referral-affiliate-offer.md

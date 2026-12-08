@@ -1,0 +1,74 @@
+{
+  "project": "Outreach desk (local, subscription-free)",
+  "updated": "2026-12-07",
+  "stories": [
+    {
+      "id": "US-1",
+      "title": "Pull real leads from the store form",
+      "description": "As the store owner I want the leads captured by the free-template form so I can answer each one with the right offer instead of guessing.",
+      "acceptance_criteria": [
+        { "id": "AC-1.1", "description": "`inbox` reads GET /api/leads with the bearer token from .leads-token or LEADS_TOKEN.", "passes": true },
+        { "id": "AC-1.2", "description": "Leads already seen are not duplicated in state.json.", "passes": true },
+        { "id": "AC-1.3", "description": "Test addresses (example.com and similar) are labelled test and excluded from the real-lead count.", "passes": true },
+        { "id": "AC-1.4", "description": "`inbox --draft` writes one paste-ready reply per new real lead with subject and body.", "passes": true },
+        { "id": "AC-1.5", "description": "A missing token prints an actionable error instead of crashing.", "passes": true }
+      ]
+    },
+    {
+      "id": "US-2",
+      "title": "Draft first emails for a list of prospect URLs",
+      "description": "As the owner I want to paste a list of URLs and get a scored, personalised first email for each, so prospecting does not depend on a paid tool.",
+      "acceptance_criteria": [
+        { "id": "AC-2.1", "description": "`import <file>` accepts one URL per line and CSV rows, and rejects lines that are not URLs.", "passes": true },
+        { "id": "AC-2.2", "description": "Each page is fetched once and scored on agency/freelancer, client-work, admin-work and branding signals.", "passes": true },
+        { "id": "AC-2.3", "description": "Prospects below fit 2 are skipped with a printed reason.", "passes": true },
+        { "id": "AC-2.4", "description": "The business name is the short title segment, not the whole page title.", "passes": true },
+        { "id": "AC-2.5", "description": "Offer follows the signals: agency to white-label, branding to branded, otherwise free pack.", "passes": true }
+      ]
+    },
+    {
+      "id": "US-3",
+      "title": "Find public posts asking for templates",
+      "description": "As the owner I want to find people publicly asking for invoice/proposal/contract templates so I can answer where it is welcome.",
+      "acceptance_criteria": [
+        { "id": "AC-3.1", "description": "Hacker News comments and GitHub issues are searched without an API key.", "passes": true },
+        { "id": "AC-3.2", "description": "Pull requests and feature-request titles are rejected as code work, not buyers.", "passes": true },
+        { "id": "AC-3.3", "description": "A match needs an ask in the opening, a concrete product keyword and the minimum score.", "passes": true },
+        { "id": "AC-3.4", "description": "A GitHub rate limit stops further GitHub requests for that pass and reports it.", "passes": true },
+        { "id": "AC-3.5", "description": "A blocked source is reported as skipped, never silently as zero results.", "passes": true }
+      ]
+    },
+    {
+      "id": "US-4",
+      "title": "Drafts cannot overclaim",
+      "description": "As the owner I need every draft to be true to the live site so no reply invents proof the store does not have.",
+      "acceptance_criteria": [
+        { "id": "AC-4.1", "description": "Every draft includes the store disclosure.", "passes": true },
+        { "id": "AC-4.2", "description": "Unverifiable claims (best-selling, star ratings, customers love, percent-off, guarantee, thousands of) are flagged.", "passes": true },
+        { "id": "AC-4.3", "description": "Prices and URLs come only from config.json and are printed in the draft.", "passes": true },
+        { "id": "AC-4.4", "description": "More than two links or over 800 characters is flagged.", "passes": true }
+      ]
+    },
+    {
+      "id": "US-5",
+      "title": "Run unattended overnight",
+      "description": "As the owner I want the desk to keep checking leads and posts while I sleep, and leave a record for the morning.",
+      "acceptance_criteria": [
+        { "id": "AC-5.1", "description": "`loop --hours N --every M` repeats inbox then scan then drafting on a timer.", "passes": true },
+        { "id": "AC-5.2", "description": "Each pass appends a timestamped line to outbox/loop.log.", "passes": true },
+        { "id": "AC-5.3", "description": "A failed pass is logged and the loop continues.", "passes": true },
+        { "id": "AC-5.4", "description": "New posts produce reply files and a digest for the day.", "passes": true },
+        { "id": "AC-5.5", "description": "The tool never sends anything itself.", "passes": true }
+      ]
+    },
+    {
+      "id": "US-6",
+      "title": "Keep prospect data off the public site",
+      "description": "As the owner I do not want lead emails or prospect names published by the GitHub Pages deploy.",
+      "acceptance_criteria": [
+        { "id": "AC-6.1", "description": "state.json, its backups and outbox/ are gitignored.", "passes": true },
+        { "id": "AC-6.2", "description": "Console output masks lead email addresses.", "passes": true }
+      ]
+    }
+  ]
+}

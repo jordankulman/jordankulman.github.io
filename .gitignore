@@ -1,2 +1,8 @@
 .leads-token
 .sitey-owner-token
+
+# Local outreach desk: prospect data and drafts never ship to Pages
+tools/outreach/state.json
+tools/outreach/state.json.bak
+tools/outreach/outbox/
+

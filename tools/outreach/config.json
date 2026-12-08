@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "brand": "Digital Templates Store",
+  "site": "https://digital-templates-store.sitey.my",
+  "disclosure": "I run the store",
+  "links": {
+    "free": "https://digital-templates-store.sitey.my/free/",
+    "offers": "https://digital-templates-store.sitey.my/offers/",
+    "services": "https://digital-templates-store.sitey.my/services/",
+    "whiteLabel": "https://digital-templates-store.sitey.my/white-label-templates/",
+    "referral": "https://digital-templates-store.sitey.my/referral/",
+    "carePlan": "https://digital-templates-store.sitey.my/services/#care-plan"
+  },
+  "prices": {
+    "invoice": "\u20ac9",
+    "single": "\u20ac7\u2013\u20ac15",
+    "bundle": "\u20ac99",
+    "separateTotal": "\u20ac299",
+    "customization": "\u20ac29",
+    "brandedSetup": "\u20ac79",
+    "whiteLabel": "\u20ac199",
+    "retainer": "\u20ac49/month",
+    "carePlan": "\u20ac29/month"
+  },
+  "productKeywords": [
+    "invoice", "invoicing", "proposal", "contract", "template", "templates",
+    "white label", "white-label", "retainer"
+  ],
+  "intentPhrases": [
+    "looking for", "need a", "need an", "need some", "recommend", "recommendations",
+    "anyone know", "where can i find", "where do i find", "suggestions",
+    "how do you", "how do i", "best way to", "alternative to", "help me find",
+    "any good", "struggling with", "what do you use", "any tools", "anyone got"
+  ],
+  "negativeKeywords": [
+    "hiring", "job", "salary", "internship", "course", "crypto", "nsfw",
+    "free download crack", "pirated"
+  ],
+  "queries": [
+    { "q": "invoice template freelancer", "offer": "free-pack" },
+    { "q": "freelance contract template", "offer": "free-pack" },
+    { "q": "freelance proposal template", "offer": "free-pack" },
+    { "q": "proposal template client", "offer": "free-pack" },
+    { "q": "white label templates agency", "offer": "white-label" },
+    { "q": "branded invoice template logo", "offer": "branded" }
+  ],
+  "sources": {
+    "hackernews": { "enabled": true, "weight": 1 },
+    "github": { "enabled": true, "weight": 1 },
+    "reddit": { "enabled": false, "weight": 1, "subreddits": ["freelance", "smallbusiness", "freelancing", "Entrepreneur"] }
+  },
+  "scoring": {
+    "intent": 2,
+    "product": 2,
+    "personalNeed": 1,
+    "question": 1,
+    "fresh48h": 1,
+    "minScore": 5
+  },
+  "leads": {
+    "endpoint": "https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads",
+    "tokenFile": "../../.leads-token",
+    "testEmailPatterns": ["@example.com", "test@", "+test"]
+  },
+  "limits": {
+    "daysBack": 14,
+    "perSourceHits": 40,
+    "dailyDraftCap": 15
+  }
+}
