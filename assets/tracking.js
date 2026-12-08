@@ -1,5 +1,5 @@
 (function(){
-  var ENDPOINT='https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads';
+  var ENDPOINT='https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/track';
   var UTM_KEYS=['utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
   function getUtm(){
     try{
