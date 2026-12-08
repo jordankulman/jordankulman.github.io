@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded',function(){
     var template=f.querySelector('select[name="template"]').value;
     if(!email||email.indexOf('@')<1) return;
     var s=document.getElementById('blogLeadStatus'); if(s) s.textContent='Sending your request...';
-    fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:location.pathname})})
+    fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:(location.pathname+(location.search||'')).slice(0,200)})})
     .then(function(r){return r.json();}).then(function(d){
       if(!d||!d.ok) throw new Error('failed');
       if(s) s.innerHTML='Request saved. <a href="../free/" style="color:var(--accent);text-decoration:underline;font-weight:600">Open the free starter pack page</a> for direct downloads. No automatic email is sent.';

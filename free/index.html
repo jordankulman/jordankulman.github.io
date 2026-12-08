@@ -108,17 +108,22 @@ No data is collected until you add a provider. -->
 
 <section aria-labelledby="money-lead-title" style="margin:48px 0;padding:26px;border:1px solid #d8d0c0;border-radius:14px;background:#f6efe2;color:#0f172a">
   <p style="margin:0 0 8px;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#8a5a2b">Free starter pack</p>
-  <h2 id="money-lead-title" style="margin:0 0 8px;font-size:1.45rem">Get the free 3-template pack.</h2>
-  <p style="margin:0 0 14px">Enter your email to save the request. The download links are above. No automatic email is sent.</p>
-  <form id="moneyLeadForm" novalidate style="display:flex;flex-wrap:wrap;gap:8px;margin:0">
-    <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address" style="flex:1 1 180px;padding:11px 12px;border-radius:8px;border:1px solid #cfc5b4;background:#fff;color:#0f172a;font-family:inherit">
-    <select name="template" aria-label="Which free template" style="flex:1 1 180px;padding:11px 12px;border-radius:8px;border:1px solid #cfc5b4;background:#fff;color:#0f172a;font-family:inherit">
+  <h2 id="money-lead-title" style="margin:0 0 8px;font-size:1.45rem">Download the free 3-template pack.</h2>
+  <p style="margin:0 0 14px">No card, no subscription, no signup wall. The ZIP and the three files are direct downloads on this page. Leaving your email is optional and only saves your request &mdash; no email is sent automatically today.</p>
+  <p style="margin:0 0 6px"><a class="btn" id="freePackZip" href="starter-pack.zip" download>Download the free pack (ZIP)</a></p>
+  <form id="moneyLeadForm" novalidate style="display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0">
+    <input type="email" name="email" placeholder="your@email.com" required autocomplete="email" inputmode="email" enterkeyhint="send" aria-label="Email address" aria-describedby="moneyLeadStatus" style="flex:1 1 180px;padding:11px 12px;border-radius:8px;border:1px solid #cfc5b4;background:#fff;color:#0f172a;font-family:inherit;font-size:1rem">
+    <select name="template" aria-label="Which free template" style="flex:1 1 180px;padding:11px 12px;border-radius:8px;border:1px solid #cfc5b4;background:#fff;color:#0f172a;font-family:inherit;font-size:1rem">
       <option>Freelancer Starter Pack</option>
       <option>Invoice Template</option>
       <option>Monthly Budget Tracker</option>
       <option>Freelance Proposal Template</option>
     </select>
-    <button type="submit" style="flex:1 1 100%;padding:11px 16px;border-radius:8px;border:1px solid #0f172a;background:#0f172a;color:#fffaf0;font-weight:700;cursor:pointer">Save my email and show the free pack</button>
+    <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">
+      <label for="moneyLeadCompany">Company</label>
+      <input id="moneyLeadCompany" type="text" name="company" tabindex="-1" autocomplete="off">
+    </div>
+    <button type="submit" style="flex:1 1 100%;padding:11px 16px;border-radius:8px;border:1px solid #0f172a;background:#0f172a;color:#fffaf0;font-weight:700;cursor:pointer;font-size:1rem">Save my email and start the download</button>
   </form>
   <p id="moneyLeadStatus" role="status" aria-live="polite" style="margin:8px 0 0;min-height:1.2em;font-size:0.88rem"></p>
   <a id="moneyLeadFallback" href="mailto:medinaskatter@gmail.com?subject=Free%20Starter%20Pack%20Request" style="display:none;font-size:0.82rem;text-decoration:underline">If the form did not work, email us instead</a>
@@ -128,23 +133,53 @@ No data is collected until you add a provider. -->
   var LEAD_ENDPOINT='https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads';
   var form=document.getElementById('moneyLeadForm');
   if(!form) return;
+  var btn=form.querySelector('button[type="submit"]');
+  var status=document.getElementById('moneyLeadStatus');
+  var busy=false;
+  function setStatus(msg,isError){
+    if(!status) return;
+    status.textContent=msg;
+    status.style.color=isError?'#8a2b2b':'';
+  }
+  function startDownload(){
+    var a=document.getElementById('freePackZip');
+    if(a){ try{ a.click(); }catch(e){} }
+  }
+  function badEmail(){
+    setStatus('That email address looks incomplete. The download still works from the link above.',true);
+    form.email.focus();
+  }
   form.addEventListener('submit',function(e){
     e.preventDefault();
-    var email=form.email.value.trim();
-    var template=form.template.value;
-    var status=document.getElementById('moneyLeadStatus');
-    if(!email||email.indexOf('@')<1){ if(status) status.textContent='Enter a valid email.'; return; }
-    if(status) status.textContent='Saving your request...';
-    fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,template:template,source:location.pathname})})
+    if(busy) return;
+    var email=(form.email.value||'').trim();
+    var at=email.indexOf('@');
+    if(!email){ setStatus('Enter your email, or use the ZIP link above.',true); form.email.focus(); return; }
+    if(at<1||email.indexOf('.',at)<0||/\s/.test(email)){ badEmail(); return; }
+    if(form.email.checkValidity&&!form.email.checkValidity()){ badEmail(); return; }
+    busy=true;
+    if(btn) btn.disabled=true;
+    setStatus('Saving your email...');
+    var ctrl=typeof AbortController==='function'?new AbortController():null;
+    var timer=ctrl?setTimeout(function(){ctrl.abort();},12000):null;
+    var payload={
+      email:email,
+      template:form.template.value,
+      source:(location.pathname+(location.search||'')).slice(0,200),
+      company:(form.company?form.company.value:'')
+    };
+    fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:ctrl?ctrl.signal:undefined})
       .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
       .then(function(d){ if(!d||!d.ok) throw new Error('failed');
-        if(status) status.innerHTML='Request saved. The download links are above. No automatic email is sent.';
         form.reset();
+        setStatus('Saved. Your download starts now. If it did not, use the ZIP link above.');
+        startDownload();
       })
       .catch(function(){
-        if(status) status.textContent='Could not save the request. You can still open the free starter pack.';
+        setStatus('Could not save the email. The download still works from the link above.',true);
         var f=document.getElementById('moneyLeadFallback'); if(f) f.style.display='inline';
-      });
+      })
+      .then(function(){ if(timer) clearTimeout(timer); busy=false; if(btn) btn.disabled=false; });
   });
 })();
 </script>

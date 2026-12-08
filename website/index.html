@@ -1357,7 +1357,7 @@ document.addEventListener('DOMContentLoaded', function(){
       fetch(LEAD_ENDPOINT, {
         method:'POST',
         headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({email:email, template:template, source:location.pathname})
+        body:JSON.stringify({email:email, template:template, source:(location.pathname+(location.search||'')).slice(0,200)})
       }).then(function(r){ return r.json(); }).then(function(data){
         if(!data || !data.ok) throw new Error('failed');
         var addr = document.getElementById('leadAddress');

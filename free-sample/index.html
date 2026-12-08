@@ -161,7 +161,7 @@ No data is collected until you add a provider. -->
     fetch('https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads', {
       method:'POST',
       headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({email:email, template:template, source:location.pathname, company: company ? company.value : ''})
+      body:JSON.stringify({email:email, template:template, source:(location.pathname+(location.search||'')).slice(0,200), company: company ? company.value : ''})
     }).then(function(r){ return r.json(); }).then(function(data){
       if(!data || !data.ok) throw new Error('failed');
       if(status){ status.innerHTML = 'Request saved. <a href="../free/" style="text-decoration:underline;font-weight:700">Open the free starter pack page</a> for direct downloads. No automatic email is sent. Know a freelancer? <a href="../referral/" style="text-decoration:underline;font-weight:700">Refer them — 10% of paid orders</a>.'; }
