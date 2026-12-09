@@ -124,16 +124,9 @@ No data is collected until you add a provider. -->
   <li>Full 25-template bundle: €99 · White-label licence: €199 · Retainer: €49/month</li>
 </ul>
 <p class="lead"><strong>Preview first, then pay.</strong> For the €399 admin system I send the finished files before you pay anything: you check your name, logo, tax rate and invoice numbering, then decide. If it is not right, you owe nothing.</p>
-<h2>Inquiry form (mailto)</h2>
-<form onsubmit="var n=document.getElementById('sname').value,e=document.getElementById('semail').value,d=document.getElementById('sdesc').value;var body='Name: '+n+'%0AEmail: '+e+'%0A%0AScope: '+encodeURIComponent(d);window.location.href='mailto:medinaskatter@gmail.com?subject=Custom%20Template%20Work%20Inquiry&body='+body;return false;">
-  <p><label>Name<br><input id="sname" required style="width:100%;padding:8px"></label></p>
-  <p><label>Email<br><input id="semail" type="email" required style="width:100%;padding:8px"></label></p>
-  <p><label>What do you need?<br><textarea id="sdesc" required rows="6" style="width:100%;padding:8px"></textarea></label></p>
-  <p><button class="btn" type="submit">Send inquiry by email</button></p>
-</form>
-<p class="fine">No payment is taken here. I reply with scope, price and timeline within two business days.</p>
-<h2>Request a quote (lead capture)</h2>
-<p class="fine">Fill in the form and your request is saved and emailed to the owner. Required fields are marked. Nothing is charged automatically.</p>
+<h2 id="quote">Request the €399 system — or a smaller set-up</h2>
+
+<p class="fine">Your request is saved and I reply within one business day. Nothing is charged automatically.</p>
 <form id="quoteForm" novalidate style="display:grid;gap:12px;max-width:640px">
   <p style="margin:0"><label for="qname">Name *</label><br><input id="qname" name="name" type="text" required autocomplete="name" style="width:100%;padding:10px;border:1px solid #cfc5b4;border-radius:8px;background:#fff;color:#0f172a;font-family:inherit"></p>
   <p style="margin:0"><label for="qemail">Email *</label><br><input id="qemail" name="email" type="email" required autocomplete="email" style="width:100%;padding:10px;border:1px solid #cfc5b4;border-radius:8px;background:#fff;color:#0f172a;font-family:inherit"></p>

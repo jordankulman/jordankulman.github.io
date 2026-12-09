@@ -32,3 +32,15 @@ Blocked (not mine to do):
   - Gumroad: confirm the €99 product actually contains the deliverable files, and that
     payouts are connected.
   - Sending the 30 warm messages; no accounts, no messages sent from this machine.
+
+PASS 2 — 2026-12-09 — services page sells the outcome
+  services/index.html
+    <title>, meta description, OG and Twitter copy rewritten. They said "pricing
+    placeholders" in the search snippet and on every social share.
+    Duplicate mailto: form removed (it dies silently without a mail client and sat above
+    the working form). Page now has exactly one form, anchored at #quote.
+    H1: "Done-for-you client paperwork".
+  Verification: 17/17 checks green, live page confirmed carrying the new title.
+  Gotcha: PowerShell 5.1 Get-Content -Raw reads UTF-8 as ANSI and Set-Content -Encoding
+  UTF8 writes it back double-encoded ("â‚¬"). Do not edit HTML with PowerShell here.
+  Use the edit tool or Node with fs.readFileSync(path,'utf8').
