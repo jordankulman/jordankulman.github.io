@@ -44,6 +44,7 @@ add('services.no_from_49', !/from €49/i.test(services), 'stale €49 entry gon
 const ladder = ['€29', '€79', '€99', '€199', '€399'].filter((p) => services.includes(p));
 add('services.canonical_ladder', ladder.length === 5, `${ladder.length}/5 prices present: ${ladder.join(' ')}`);
 add('services.preview_then_pay', /Preview first, then pay/i.test(services), 'risk reversal present');
+add('services.meta_clean', !/pricing placeholders/i.test(services), 'title/social copy has no placeholder wording');
 
 // 4. The sample kit exists and is client-ready.
 const dir = path.resolve(root, 'samples/example-studio/deliverables');
