@@ -1,0 +1,76 @@
+{
+  "project": "Revenue Generation in 14 Days",
+  "updated": "2026-12-09",
+  "invariants": [
+    "Never fabricate revenue, leads, testimonials or ratings.",
+    "Only claimed money that appears in revenue/ledger.csv with a payment reference.",
+    "All work stays inside this folder."
+  ],
+  "verified_by": "tools/ralph/validate.mjs — all checks green on 2026-12-09",
+  "stories": [
+    {
+      "id": "US-001",
+      "title": "Price consistency across the store",
+      "description": "Every public page quotes one canonical price ladder (EUR 29 / 79 / 99 / 199 / 399) and no page calls its own prices placeholders.",
+      "acceptanceCriteria": [
+        { "id": "AC-1.1", "description": "services/index.html no longer contains the phrase 'Indicative pricing (placeholders)'.", "passes": true },
+        { "id": "AC-1.2", "description": "The services page shows the canonical EUR 29 / 79 / 99 / 199 / 399 ladder.", "passes": true },
+        { "id": "AC-1.3", "description": "No public HTML claims sales, ratings, reviews or testimonials.", "passes": true }
+      ],
+      "priority": 1,
+      "passes": true,
+      "notes": "Old page quoted 'from EUR 49' beside a EUR 29 product and called its prices placeholders."
+    },
+    {
+      "id": "US-002",
+      "title": "A deliverable that justifies a EUR 399 sale",
+      "description": "A generator turns a client brief into branded, client-ready files, so the promised 48-hour delivery is real and demonstrable.",
+      "acceptanceCriteria": [
+        { "id": "AC-2.1", "description": "tools/brandkit/generate.mjs runs from the repo root with no external dependencies.", "passes": true },
+        { "id": "AC-2.2", "description": "samples/example-studio/deliverables contains invoice, proposal, contract, onboarding and budget files.", "passes": true },
+        { "id": "AC-2.3", "description": "Generated files contain the client's business name and no 'Your Business' or 'Acme Corp' placeholder.", "passes": true }
+      ],
+      "priority": 1,
+      "passes": true,
+      "notes": "Generator reports ok:true with zero leftovers; 6 files including delivery notes."
+    },
+    {
+      "id": "US-003",
+      "title": "An outreach pack a non-salesperson can send",
+      "description": "Four short message scripts, one follow-up, objection answers, and a slot to log 30 names.",
+      "acceptanceCriteria": [
+        { "id": "AC-3.1", "description": "outreach/warm-30.md exists with all four scripts and a follow-up.", "passes": true },
+        { "id": "AC-3.2", "description": "Every script is under 90 words and discloses that the sender runs the store.", "passes": true },
+        { "id": "AC-3.3", "description": "The file includes a 30-slot log table for names and outcomes.", "passes": true }
+      ],
+      "priority": 2,
+      "passes": true,
+      "notes": "30/30 rows present."
+    },
+    {
+      "id": "US-004",
+      "title": "Honest revenue tracking",
+      "description": "Every euro is logged with a payment reference; totals are computed, never typed.",
+      "acceptanceCriteria": [
+        { "id": "AC-4.1", "description": "revenue/ledger.csv exists with a fixed schema and one row per payment.", "passes": true },
+        { "id": "AC-4.2", "description": "revenue/pipeline.csv tracks named prospects with a stage and a euro value.", "passes": true },
+        { "id": "AC-4.3", "description": "The validator computes the paid total from the ledger and fails if MISSION.md disagrees.", "passes": true }
+      ],
+      "priority": 1,
+      "passes": true,
+      "notes": "Validator reports paid_eur 0 and MISSION.md agrees."
+    },
+    {
+      "id": "US-005",
+      "title": "A plan that fits the remaining days",
+      "description": "Daily quotas from 9 to 21 December, each tied to one channel, with a kill rule per channel.",
+      "acceptanceCriteria": [
+        { "id": "AC-5.1", "description": "docs/14-day-plan.md lists every remaining day with a concrete quota.", "passes": true },
+        { "id": "AC-5.2", "description": "Each channel has a numeric kill rule.", "passes": true }
+      ],
+      "priority": 2,
+      "passes": true,
+      "notes": "13/13 days, five kill rules."
+    }
+  ]
+}

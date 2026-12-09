@@ -1,0 +1,14 @@
+{
+  "businessName": "Lumen Studio",
+  "ownerName": "Alex Chen",
+  "ownerEmail": "alex@lumens.studio",
+  "ownerAddress": "101 Light Way, Innovation City, UAE",
+  "website": "https://lumens.studio",
+  "clientName": "New Client Inc.",
+  "clientEmail": "client@newclient.com",
+  "accent": "#007bff",
+  "accentHex": "007bff",
+  "font": "Inter",
+  "taxRate": "5%",
+  "currency": "EUR"
+}
