@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freelancer Tax Estimator — Estimate Your Quarterly Taxes</title>
+<meta name="description" content="Estimate your quarterly and annual taxes as a freelancer. Calculate self-employment tax, federal income tax, and set aside the right amount. Free, no signup.">
+<link rel="canonical" href="https://digital-templates-store.sitey.my/tax-estimator/">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#1e293b;line-height:1.6}
+.wrap{max-width:800px;margin:0 auto;padding:24px 16px}
+h1{font-size:1.8rem;margin-bottom:8px}
+p.sub{color:#64748b;margin-bottom:24px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px;margin-bottom:20px}
+.card h2{font-size:1.1rem;margin-bottom:16px;color:#334155}
+label{display:block;font-size:.85rem;font-weight:600;margin-bottom:4px;color:#475569}
+input,select{width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:.95rem;margin-bottom:16px}
+input:focus{outline:2px solid #4f46e5;border-color:transparent}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.result{background:#4f46e5;color:#fff;border-radius:12px;padding:24px;text-align:center;margin-top:20px}
+.result .big{font-size:2.5rem;font-weight:700}
+.result .label{font-size:.9rem;opacity:.9;margin-top:4px}
+.results-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.result-card{background:#f1f5f9;border-radius:8px;padding:12px;text-align:center}
+.result-card .val{font-size:1.3rem;font-weight:700;color:#4f46e5}
+.result-card .lbl{font-size:.75rem;color:#64748b;margin-top:2px}
+.cta{display:inline-block;padding:12px 24px;background:#4f46e5;color:#fff;border-radius:8px;font-weight:600;text-decoration:none;margin-top:16px}
+.cta:hover{background:#4338ca}
+footer{text-align:center;margin-top:40px;padding:20px 0;color:#94a3b8;font-size:.8rem}
+footer a{color:#4f46e5;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Freelancer Tax Estimator</h1>
+<p class="sub">Estimate your self-employment tax, federal income tax, and quarterly payments. US-based freelancers. Free, no signup.</p>
+
+<div class="card">
+<h2>Your Income</h2>
+<div class="grid">
+<div>
+<label>Annual Gross Income (1099)</label>
+<input type="number" id="income" value="80000" min="0" step="1000">
+</div>
+<div>
+<label>Business Expenses (annual)</label>
+<input type="number" id="expenses" value="5000" min="0" step="500">
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Filing Status</h2>
+<div>
+<label>Filing Status</label>
+<select id="status">
+<option value="single">Single</option>
+<option value="married">Married Filing Jointly</option>
+<option value="hof">Head of Household</option>
+</select>
+</div>
+<div>
+<label>State Income Tax Rate (%)</label>
+<input type="number" id="state" value="5" min="0" max="15" step="0.5">
+</div>
+</div>
+
+<button onclick="calculate()" style="width:100%;padding:14px;background:#4f46e5;color:#fff;border:none;border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer">Estimate My Taxes</button>
+
+<div class="result" id="result" style="display:none">
+<div class="big" id="quarterly">$0</div>
+<div class="label">Quarterly Estimated Tax Payment</div>
+<div class="results-grid">
+<div class="result-card"><div class="val" id="seTax">$0</div><div class="lbl">Self-Employment Tax</div></div>
+<div class="result-card"><div class="val" id="fedTax">$0</div><div class="lbl">Federal Income Tax</div></div>
+<div class="result-card"><div class="val" id="stateTax">$0</div><div class="lbl">State Income Tax</div></div>
+<div class="result-card"><div class="val" id="totalTax">$0</div><div class="lbl">Total Annual Tax</div></div>
+<div class="result-card"><div class="val" id="netIncome">$0</div><div class="lbl">Net Income (after tax)</div></div>
+<div class="result-card"><div class="val" id="effective">$0</div><div class="lbl">Effective Tax Rate</div></div>
+</div>
+</div>
+
+<div style="text-align:center;margin-top:24px">
+<p style="color:#64748b;font-size:.85rem;margin-bottom:8px">Need professional email templates for your freelance business?</p>
+<a href="https://medinaskat.gumroad.com/l/xkoxxv" class="cta" target="_blank">Buy Email Templates (€9)</a>
+</div>
+
+<footer>
+<p>Free tools by <a href="https://digital-templates-store.sitey.my/">Digital Templates Store</a></p>
+<p><a href="https://digital-templates-store.sitey.my/invoice-generator/">Invoice Generator</a> · <a href="https://digital-templates-store.sitey.my/freelance-rate-calculator/">Rate Calculator</a></p>
+</footer>
+</div>
+
+<script>
+function calculate(){
+  const income=parseFloat(document.getElementById('income').value)||0;
+  const expenses=parseFloat(document.getElementById('expenses').value)||0;
+  const status=document.getElementById('status').value;
+  const stateRate=parseFloat(document.getElementById('state').value)||0;
+
+  const netIncome=income-expenses;
+  const seTaxBase=netIncome*0.9235;
+  const seTax=seTaxBase*0.153;
+  const seDeduction=seTax/2;
+  const agi=netIncome-seDeduction;
+
+  let standardDeduction=14600;
+  if(status==='married') standardDeduction=29200;
+  if(status==='hof') standardDeduction=21900;
+
+  const taxableIncome=Math.max(0,agi-standardDeduction);
+
+  // 2026 federal brackets (single)
+  let brackets;
+  if(status==='married'){
+    brackets=[[23200,0.10],[94300,0.12],[201050,0.22],[383900,0.24],[487450,0.32],[731200,0.35],[Infinity,0.37]];
+  } else if(status==='hof'){
+    brackets=[[16550,0.10],[63100,0.12],[100500,0.22],[191950,0.24],[243700,0.32],[609350,0.35],[Infinity,0.37]];
+  } else {
+    brackets=[[11600,0.10],[47150,0.12],[100525,0.22],[191950,0.24],[243725,0.32],[609350,0.35],[Infinity,0.37]];
+  }
+
+  let fedTax=0;
+  let prev=0;
+  for(const [limit,rate] of brackets){
+    if(taxableIncome<=prev) break;
+    const amt=Math.min(taxableIncome,limit)-prev;
+    fedTax+=amt*rate;
+    prev=limit;
+  }
+
+  const stateTax=taxableIncome*stateRate/100;
+  const totalTax=seTax+fedTax+stateTax;
+  const quarterly=totalTax/4;
+  const net=netIncome-totalTax;
+  const effective=netIncome>0?(totalTax/netIncome*100):0;
+
+  document.getElementById('quarterly').textContent='$'+quarterly.toFixed(0);
+  document.getElementById('seTax').textContent='$'+seTax.toFixed(0);
+  document.getElementById('fedTax').textContent='$'+fedTax.toFixed(0);
+  document.getElementById('stateTax').textContent='$'+stateTax.toFixed(0);
+  document.getElementById('totalTax').textContent='$'+totalTax.toFixed(0);
+  document.getElementById('netIncome').textContent='$'+net.toFixed(0);
+  document.getElementById('effective').textContent=effective.toFixed(1)+'%';
+  document.getElementById('result').style.display='block';
+}
+calculate();
+</script>
+</body>
+</html>
