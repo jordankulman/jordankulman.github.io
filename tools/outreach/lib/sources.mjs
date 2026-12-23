@@ -119,7 +119,56 @@ async function reddit(query, { daysBack, perSourceHits, subreddits }) {
   return out.slice(0, perSourceHits);
 }
 
-const SOURCES = { hackernews, github, reddit };
+// Stack Overflow: people asking how to invoice / manage freelance work.
+async function stackoverflow(query, { daysBack, perSourceHits }) {
+  const since = Math.floor(Date.now() / 1000) - daysBack * 86400;
+  const url =
+    "https://api.stackexchange.com/2.3/search/advanced?" +
+    new URLSearchParams({
+      order: "desc",
+      sort: "creation",
+      q: query,
+      site: "stackoverflow",
+      fromdate: String(since),
+      pagesize: String(Math.min(perSourceHits, 30)),
+      filter: "default",
+    });
+  const data = await getJSON(url);
+  return (data.items || []).map((item) => ({
+    id: `so-${item.question_id}`,
+    source: "stackoverflow",
+    title: String(item.title || "").slice(0, 140),
+    text: stripHTML(item.body || "").slice(0, 1200),
+    url: item.link,
+    author: item.owner?.display_name || "",
+    createdAt: new Date((item.creation_date || 0) * 1000).toISOString(),
+    community: "Stack Overflow",
+  }));
+}
+
+// DEV.to: articles tagged freelance/small-business.
+async function devto(query, { daysBack, perSourceHits }) {
+  const url =
+    "https://dev.to/api/articles?" +
+    new URLSearchParams({
+      tag: "freelance",
+      per_page: String(Math.min(perSourceHits, 30)),
+      top: String(daysBack),
+    });
+  const data = await getJSON(url);
+  return (Array.isArray(data) ? data : []).map((item) => ({
+    id: `devto-${item.id}`,
+    source: "devto",
+    title: String(item.title || "").slice(0, 140),
+    text: String(item.description || "").slice(0, 1200),
+    url: item.url,
+    author: item.user?.username || "",
+    createdAt: item.published_at || "",
+    community: "DEV.to",
+  }));
+}
+
+const SOURCES = { hackernews, github, stackoverflow, devto, reddit };
 
 export async function scanSource(sourceName, query, opts) {
   const fn = SOURCES[sourceName];

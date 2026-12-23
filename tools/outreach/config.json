@@ -47,6 +47,8 @@
   "sources": {
     "hackernews": { "enabled": true, "weight": 1 },
     "github": { "enabled": true, "weight": 1 },
+    "stackoverflow": { "enabled": true, "weight": 1 },
+    "devto": { "enabled": true, "weight": 1 },
     "reddit": { "enabled": false, "weight": 1, "subreddits": ["freelance", "smallbusiness", "freelancing", "Entrepreneur"] }
   },
   "scoring": {
