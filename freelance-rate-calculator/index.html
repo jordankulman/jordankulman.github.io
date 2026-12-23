@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freelance Rate Calculator — Find Your Hourly Rate</title>
+<meta name="description" content="Calculate your freelance hourly rate based on desired income, expenses, taxes, and billable hours. Free calculator, no signup.">
+<link rel="canonical" href="https://digital-templates-store.sitey.my/freelance-rate-calculator/">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#1e293b;line-height:1.6}
+.wrap{max-width:800px;margin:0 auto;padding:24px 16px}
+h1{font-size:1.8rem;margin-bottom:8px}
+p.sub{color:#64748b;margin-bottom:24px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px;margin-bottom:20px}
+.card h2{font-size:1.1rem;margin-bottom:16px;color:#334155}
+label{display:block;font-size:.85rem;font-weight:600;margin-bottom:4px;color:#475569}
+input,select{width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:.95rem;margin-bottom:16px}
+input:focus{outline:2px solid #4f46e5;border-color:transparent}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.result{background:#4f46e5;color:#fff;border-radius:12px;padding:24px;text-align:center;margin-top:20px}
+.result .big{font-size:2.5rem;font-weight:700}
+.result .label{font-size:.9rem;opacity:.9;margin-top:4px}
+.results-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:16px}
+.result-card{background:#f1f5f9;border-radius:8px;padding:12px;text-align:center}
+.result-card .val{font-size:1.3rem;font-weight:700;color:#4f46e5}
+.result-card .lbl{font-size:.75rem;color:#64748b;margin-top:2px}
+.cta{display:inline-block;padding:12px 24px;background:#4f46e5;color:#fff;border-radius:8px;font-weight:600;text-decoration:none;margin-top:16px}
+.cta:hover{background:#4338ca}
+footer{text-align:center;margin-top:40px;padding:20px 0;color:#94a3b8;font-size:.8rem}
+footer a{color:#4f46e5;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Freelance Rate Calculator</h1>
+<p class="sub">Find your minimum hourly rate based on your income goals, expenses, taxes, and billable hours. Free, no signup.</p>
+
+<div class="card">
+<h2>Your Income Goal</h2>
+<div class="grid">
+<div>
+<label>Desired Annual Income (after tax)</label>
+<input type="number" id="income" value="60000" min="0" step="1000">
+</div>
+<div>
+<label>Tax Rate (%)</label>
+<input type="number" id="tax" value="25" min="0" max="60" step="1">
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Your Expenses</h2>
+<div class="grid">
+<div>
+<label>Annual Business Expenses</label>
+<input type="number" id="expenses" value="5000" min="0" step="500">
+</div>
+<div>
+<label>Software & Tools (annual)</label>
+<input type="number" id="tools" value="1200" min="0" step="100">
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Your Time</h2>
+<div class="grid">
+<div>
+<label>Billable Hours per Week</label>
+<input type="number" id="hours" value="25" min="1" max="60" step="1">
+</div>
+<div>
+<label>Weeks Working per Year</label>
+<input type="number" id="weeks" value="48" min="1" max="52" step="1">
+</div>
+</div>
+<div>
+<label>Vacation / Non-billable Hours (%)</label>
+<input type="number" id="nonbillable" value="20" min="0" max="50" step="5">
+</div>
+</div>
+
+<button onclick="calculate()" style="width:100%;padding:14px;background:#4f46e5;color:#fff;border:none;border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer">Calculate My Rate</button>
+
+<div class="result" id="result" style="display:none">
+<div class="big" id="hourly">$0</div>
+<div class="label">Minimum Hourly Rate</div>
+<div class="results-grid">
+<div class="result-card"><div class="val" id="daily">$0</div><div class="lbl">Daily Rate</div></div>
+<div class="result-card"><div class="val" id="weekly">$0</div><div class="lbl">Weekly Rate</div></div>
+<div class="result-card"><div class="val" id="monthly">$0</div><div class="lbl">Monthly Rate</div></div>
+</div>
+<div class="results-grid" style="margin-top:8px">
+<div class="result-card"><div class="val" id="project">$0</div><div class="lbl">Per Project (40 hrs)</div></div>
+<div class="result-card"><div class="val" id="annual">$0</div><div class="lbl">Annual Revenue Needed</div></div>
+<div class="result-card"><div class="val" id="billable">$0</div><div class="lbl">Total Billable Hours/Year</div></div>
+</div>
+</div>
+
+<div style="text-align:center;margin-top:24px">
+<p style="color:#64748b;font-size:.85rem;margin-bottom:8px">Need professional email templates for your freelance business?</p>
+<a href="https://medinaskat.gumroad.com/l/xkoxxv" class="cta" target="_blank">Buy Email Templates (€9)</a>
+</div>
+
+<footer>
+<p>Free tools by <a href="https://digital-templates-store.sitey.my/">Digital Templates Store</a></p>
+<p><a href="https://digital-templates-store.sitey.my/invoice-generator/">Invoice Generator</a> · <a href="https://digital-templates-store.sitey.my/products/">Templates</a></p>
+</footer>
+</div>
+
+<script>
+function calculate(){
+  const income=parseFloat(document.getElementById('income').value)||0;
+  const tax=parseFloat(document.getElementById('tax').value)||0;
+  const expenses=parseFloat(document.getElementById('expenses').value)||0;
+  const tools=parseFloat(document.getElementById('tools').value)||0;
+  const hours=parseFloat(document.getElementById('hours').value)||1;
+  const weeks=parseFloat(document.getElementById('weeks').value)||1;
+  const nonbillable=parseFloat(document.getElementById('nonbillable').value)||0;
+
+  const totalExpenses=expenses+tools;
+  const grossIncome=income/(1-tax/100);
+  const totalRevenueNeeded=grossIncome+totalExpenses;
+  const totalBillableHours=hours*weeks*(1-nonbillable/100);
+  const hourlyRate=totalRevenueNeeded/totalBillableHours;
+
+  document.getElementById('hourly').textContent='$'+hourlyRate.toFixed(2);
+  document.getElementById('daily').textContent='$'+(hourlyRate*8).toFixed(0);
+  document.getElementById('weekly').textContent='$'+(hourlyRate*hours).toFixed(0);
+  document.getElementById('monthly').textContent='$'+(totalRevenueNeeded/12).toFixed(0);
+  document.getElementById('project').textContent='$'+(hourlyRate*40).toFixed(0);
+  document.getElementById('annual').textContent='$'+totalRevenueNeeded.toFixed(0);
+  document.getElementById('billable').textContent=totalBillableHours.toFixed(0);
+  document.getElementById('result').style.display='block';
+}
+calculate();
+</script>
+</body>
+</html>
