@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Invoice Generator — Create Professional Invoices Online</title>
+<meta name="description" content="Create professional invoices for free. Fill in your details, add line items, preview, and download as PDF. No signup, no watermarks, no limits.">
+<meta name="keywords" content="free invoice generator, invoice maker, create invoice online, invoice template, freelance invoice, small business invoice">
+<meta name="author" content="Digital Templates Store">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://digital-templates-store.sitey.my/invoice-generator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Invoice Generator — Create Professional Invoices Online">
+<meta property="og:description" content="Create professional invoices for free. Fill in your details, add line items, preview, and download as PDF. No signup, no watermarks.">
+<meta property="og:url" content="https://digital-templates-store.sitey.my/invoice-generator/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Invoice Generator — Create Professional Invoices Online">
+<meta name="twitter:description" content="Create professional invoices for free. No signup, no watermarks, no limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:#f5f7fa;color:#1a1a2e;line-height:1.5}
+.container{max-width:1200px;margin:0 auto;padding:20px}
+header{background:#1a1a2e;color:#fff;padding:20px 0;text-align:center}
+header h1{font-size:1.8rem;font-weight:700;margin-bottom:4px}
+header p{opacity:.8;font-size:.95rem}
+.main{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}
+@media(max-width:900px){.main{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:12px;padding:24px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card h2{font-size:1.1rem;font-weight:600;margin-bottom:16px;color:#1a1a2e;border-bottom:2px solid #e8ecf1;padding-bottom:8px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.85rem;font-weight:500;margin-bottom:4px;color:#555}
+.field input,.field textarea,.field select{width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:.9rem;font-family:inherit;transition:border .2s}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:#4f46e5}
+.field textarea{resize:vertical;min-height:60px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.items-table{width:100%;border-collapse:collapse;margin-bottom:12px}
+.items-table th,.items-table td{padding:8px;text-align:left;font-size:.85rem}
+.items-table th{background:#f0f2f5;font-weight:600;border-bottom:2px solid #e8ecf1}
+.items-table td input{width:100%;padding:6px 8px;border:1px solid #d1d5db;border-radius:6px;font-size:.85rem}
+.items-table .remove-btn{background:none;border:none;color:#ef4444;cursor:pointer;font-size:1.1rem;padding:4px}
+.add-item{background:#4f46e5;color:#fff;border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-size:.85rem;font-weight:500;margin-bottom:16px}
+.add-item:hover{background:#4338ca}
+.totals{border-top:2px solid #e8ecf1;padding-top:12px}
+.totals .line{display:flex;justify-content:space-between;padding:4px 0;font-size:.9rem}
+.totals .line.total{font-weight:700;font-size:1.1rem;border-top:1px solid #e8ecf1;margin-top:8px;padding-top:8px}
+.actions{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.btn{padding:12px 24px;border:none;border-radius:8px;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .2s}
+.btn-primary{background:#4f46e5;color:#fff}
+.btn-primary:hover{background:#4338ca}
+.btn-secondary{background:#e8ecf1;color:#1a1a2e}
+.btn-secondary:hover{background:#d1d5db}
+.btn-print{background:#059669;color:#fff}
+.btn-print:hover{background:#047857}
+/* Invoice preview */
+.invoice-preview{background:#fff;border:1px solid #e8ecf1;border-radius:8px;padding:40px;min-height:600px}
+.inv-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:30px}
+.inv-title{font-size:2rem;font-weight:700;color:#1a1a2e}
+.inv-meta{text-align:right;font-size:.85rem;color:#555}
+.inv-meta div{margin-bottom:2px}
+.inv-parties{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-bottom:30px}
+.inv-party h3{font-size:.8rem;text-transform:uppercase;color:#999;margin-bottom:6px;letter-spacing:.5px}
+.inv-party p{font-size:.9rem;margin-bottom:2px}
+.inv-table{width:100%;border-collapse:collapse;margin-bottom:20px}
+.inv-table th{background:#f0f2f5;padding:10px;text-align:left;font-size:.8rem;text-transform:uppercase;color:#555;letter-spacing:.5px}
+.inv-table td{padding:10px;border-bottom:1px solid #f0f2f5;font-size:.9rem}
+.inv-table .amount{text-align:right}
+.inv-totals{text-align:right;margin-top:10px}
+.inv-totals .line{display:flex;justify-content:flex-end;gap:40px;padding:4px 0;font-size:.9rem}
+.inv-totals .line.total{font-weight:700;font-size:1.1rem;border-top:2px solid #1a1a2e;margin-top:8px;padding-top:8px}
+.inv-notes{margin-top:30px;padding-top:20px;border-top:1px solid #e8ecf1}
+.inv-notes h3{font-size:.8rem;text-transform:uppercase;color:#999;margin-bottom:6px}
+.inv-notes p{font-size:.85rem;color:#555;white-space:pre-wrap}
+.inv-footer{margin-top:40px;text-align:center;font-size:.75rem;color:#999}
+.upsell{background:#fef3c7;border:1px solid #fcd34d;border-radius:8px;padding:16px;margin-top:20px;font-size:.85rem}
+.upsell a{color:#92400e;font-weight:600}
+@media print{
+  body{background:#fff}
+  header,.main .card:first-child,.upsell,.actions{display:none}
+  .main{grid-template-columns:1fr}
+  .invoice-preview{border:none;padding:20px;box-shadow:none}
+  .container{max-width:100%;padding:0}
+}
+footer{text-align:center;padding:30px 0;font-size:.8rem;color:#999}
+footer a{color:#4f46e5;text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Free Invoice Generator</h1>
+  <p>Create professional invoices in seconds. No signup. No watermarks. No limits.</p>
+</header>
+<div class="container">
+  <div class="main">
+    <!-- Form -->
+    <div class="card">
+      <h2>Your Details</h2>
+      <div class="row">
+        <div class="field"><label>Business Name</label><input type="text" id="bizName" placeholder="Your Business Name"></div>
+        <div class="field"><label>Your Name</label><input type="text" id="yourName" placeholder="Your Full Name"></div>
+      </div>
+      <div class="field"><label>Address</label><textarea id="bizAddress" placeholder="Street, City, Country"></textarea></div>
+      <div class="row">
+        <div class="field"><label>Email</label><input type="email" id="bizEmail" placeholder="you@example.com"></div>
+        <div class="field"><label>Phone</label><input type="text" id="bizPhone" placeholder="+1 234 567 890"></div>
+      </div>
+      <div class="field"><label>Tax/VAT Number (optional)</label><input type="text" id="taxId" placeholder="VAT123456"></div>
+
+      <h2>Client Details</h2>
+      <div class="field"><label>Client Name</label><input type="text" id="clientName" placeholder="Client Company or Person"></div>
+      <div class="field"><label>Client Address</label><textarea id="clientAddress" placeholder="Street, City, Country"></textarea></div>
+      <div class="field"><label>Client Email</label><input type="email" id="clientEmail" placeholder="client@example.com"></div>
+
+      <h2>Invoice Details</h2>
+      <div class="row">
+        <div class="field"><label>Invoice Number</label><input type="text" id="invNumber" placeholder="INV-001" value="INV-001"></div>
+        <div class="field"><label>Invoice Date</label><input type="date" id="invDate"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label>Due Date</label><input type="date" id="dueDate"></div>
+        <div class="field"><label>Currency</label>
+          <select id="currency">
+            <option value="EUR">EUR (€)</option>
+            <option value="USD">USD ($)</option>
+            <option value="GBP">GBP (£)</option>
+          </select>
+        </div>
+      </div>
+
+      <h2>Line Items</h2>
+      <table class="items-table">
+        <thead><tr><th>Description</th><th style="width:60px">Qty</th><th style="width:90px">Rate</th><th style="width:90px">Amount</th><th style="width:30px"></th></tr></thead>
+        <tbody id="itemsBody"></tbody>
+      </table>
+      <button class="add-item" onclick="addItem()">+ Add Line Item</button>
+
+      <div class="row">
+        <div class="field"><label>Tax Rate (%)</label><input type="number" id="taxRate" value="0" min="0" max="100" step="0.1"></div>
+        <div class="field"><label>Discount (%)</label><input type="number" id="discount" value="0" min="0" max="100" step="0.1"></div>
+      </div>
+      <div class="field"><label>Notes / Payment Terms</label><textarea id="notes" placeholder="Payment due within 14 days. Bank details: IBAN..."></textarea></div>
+
+      <div class="actions">
+        <button class="btn btn-primary" onclick="generate()">Generate Invoice</button>
+        <button class="btn btn-print" onclick="window.print()">Download PDF</button>
+      </div>
+
+      <div class="upsell">
+        Want professional invoice templates you can edit in Excel or Google Sheets? <a href="https://digital-templates-store.sitey.my/free/?utm_source=invoice_generator&utm_medium=tool&utm_campaign=free_pack">Get a free 3-template starter pack</a> or browse the <a href="https://digital-templates-store.sitey.my/?utm_source=invoice_generator&utm_medium=tool&utm_campaign=store">full template store</a>.
+      </div>
+    </div>
+
+    <!-- Preview -->
+    <div class="card">
+      <h2>Invoice Preview</h2>
+      <div class="invoice-preview" id="preview">
+        <div class="inv-header">
+          <div>
+            <div class="inv-title" id="pInvTitle">INVOICE</div>
+          </div>
+          <div class="inv-meta">
+            <div id="pInvNumber">INV-001</div>
+            <div id="pInvDate">Date: —</div>
+            <div id="pDueDate">Due: —</div>
+          </div>
+        </div>
+        <div class="inv-parties">
+          <div class="inv-party">
+            <h3>From</h3>
+            <p id="pBizName"><strong>Your Business</strong></p>
+            <p id="pYourName"></p>
+            <p id="pBizAddress"></p>
+            <p id="pBizEmail"></p>
+            <p id="pBizPhone"></p>
+            <p id="pTaxId"></p>
+          </div>
+          <div class="inv-party">
+            <h3>To</h3>
+            <p id="pClientName"><strong>Client Name</strong></p>
+            <p id="pClientAddress"></p>
+            <p id="pClientEmail"></p>
+          </div>
+        </div>
+        <table class="inv-table">
+          <thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th class="amount">Amount</th></tr></thead>
+          <tbody id="pItems"></tbody>
+        </table>
+        <div class="inv-totals">
+          <div class="line"><span>Subtotal</span><span id="pSubtotal">€0.00</span></div>
+          <div class="line"><span>Discount</span><span id="pDiscount">€0.00</span></div>
+          <div class="line"><span>Tax</span><span id="pTax">€0.00</span></div>
+          <div class="line total"><span>Total</span><span id="pTotal">€0.00</span></div>
+        </div>
+        <div class="inv-notes">
+          <h3>Notes / Payment Terms</h3>
+          <p id="pNotes">—</p>
+        </div>
+        <div class="inv-footer">Generated with digital-templates-store.sitey.my/invoice-generator</div>
+      </div>
+    </div>
+  </div>
+</div>
+<footer>
+  <p><a href="https://digital-templates-store.sitey.my/">Digital Templates Store</a> — Free tools and editable templates for freelancers and small businesses.</p>
+</footer>
+<script>
+var items = [];
+var currencySymbols = {EUR:'€', USD:'$', GBP:'£'};
+
+function getCurrency(){ return document.getElementById('currency').value; }
+function sym(){ return currencySymbols[getCurrency()] || '€'; }
+
+function fmt(n){ return sym() + n.toFixed(2); }
+
+function addItem(){
+  items.push({desc:'', qty:1, rate:0});
+  renderItems();
+}
+
+function removeItem(i){
+  items.splice(i,1);
+  renderItems();
+  generate();
+}
+
+function renderItems(){
+  var tbody = document.getElementById('itemsBody');
+  tbody.innerHTML = '';
+  items.forEach(function(item,i){
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td><input type="text" value="'+esc(item.desc)+'" placeholder="Service description" onchange="items['+i+'].desc=this.value;generate()"></td>'
+      + '<td><input type="number" value="'+item.qty+'" min="1" style="width:50px" onchange="items['+i+'].qty=parseFloat(this.value)||1;generate()"></td>'
+      + '<td><input type="number" value="'+item.rate+'" min="0" step="0.01" style="width:80px" onchange="items['+i+'].rate=parseFloat(this.value)||0;generate()"></td>'
+      + '<td style="font-size:.85rem;font-weight:500">'+fmt(item.qty*item.rate)+'</td>'
+      + '<td><button class="remove-btn" onclick="removeItem('+i+')">&times;</button></td>';
+    tbody.appendChild(tr);
+  });
+  if(items.length===0) addItem();
+}
+
+function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+function generate(){
+  var bizName = document.getElementById('bizName').value || 'Your Business';
+  var yourName = document.getElementById('yourName').value;
+  var bizAddress = document.getElementById('bizAddress').value;
+  var bizEmail = document.getElementById('bizEmail').value;
+  var bizPhone = document.getElementById('bizPhone').value;
+  var taxId = document.getElementById('taxId').value;
+  var clientName = document.getElementById('clientName').value || 'Client Name';
+  var clientAddress = document.getElementById('clientAddress').value;
+  var clientEmail = document.getElementById('clientEmail').value;
+  var invNumber = document.getElementById('invNumber').value || 'INV-001';
+  var invDate = document.getElementById('invDate').value;
+  var dueDate = document.getElementById('dueDate').value;
+  var taxRate = parseFloat(document.getElementById('taxRate').value) || 0;
+  var discount = parseFloat(document.getElementById('discount').value) || 0;
+  var notes = document.getElementById('notes').value;
+
+  // Update preview
+  document.getElementById('pInvNumber').textContent = invNumber;
+  document.getElementById('pInvDate').textContent = 'Date: ' + (invDate || '—');
+  document.getElementById('pDueDate').textContent = 'Due: ' + (dueDate || '—');
+
+  document.getElementById('pBizName').innerHTML = '<strong>' + esc(bizName) + '</strong>';
+  document.getElementById('pYourName').textContent = yourName;
+  document.getElementById('pBizAddress').textContent = bizAddress;
+  document.getElementById('pBizEmail').textContent = bizEmail;
+  document.getElementById('pBizPhone').textContent = bizPhone;
+  document.getElementById('pTaxId').textContent = taxId ? 'Tax ID: ' + taxId : '';
+
+  document.getElementById('pClientName').innerHTML = '<strong>' + esc(clientName) + '</strong>';
+  document.getElementById('pClientAddress').textContent = clientAddress;
+  document.getElementById('pClientEmail').textContent = clientEmail;
+
+  // Items
+  var pItems = document.getElementById('pItems');
+  pItems.innerHTML = '';
+  var subtotal = 0;
+  items.forEach(function(item){
+    var amount = item.qty * item.rate;
+    subtotal += amount;
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td>' + esc(item.desc || '—') + '</td><td>' + item.qty + '</td><td>' + fmt(item.rate) + '</td><td class="amount">' + fmt(amount) + '</td>';
+    pItems.appendChild(tr);
+  });
+  if(items.length === 0){
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td colspan="4" style="text-align:center;color:#999">No items added yet</td>';
+    pItems.appendChild(tr);
+  }
+
+  var discountAmount = subtotal * (discount / 100);
+  var afterDiscount = subtotal - discountAmount;
+  var taxAmount = afterDiscount * (taxRate / 100);
+  var total = afterDiscount + taxAmount;
+
+  document.getElementById('pSubtotal').textContent = fmt(subtotal);
+  document.getElementById('pDiscount').textContent = '-' + fmt(discountAmount);
+  document.getElementById('pTax').textContent = fmt(taxAmount);
+  document.getElementById('pTotal').textContent = fmt(total);
+  document.getElementById('pNotes').textContent = notes || '—';
+}
+
+// Init
+document.getElementById('invDate').value = new Date().toISOString().split('T')[0];
+var due = new Date();
+due.setDate(due.getDate() + 14);
+document.getElementById('dueDate').value = due.toISOString().split('T')[0];
+addItem();
+generate();
+
+// Auto-generate on input change
+document.querySelectorAll('input, textarea, select').forEach(function(el){
+  el.addEventListener('input', generate);
+  el.addEventListener('change', generate);
+});
+</script>
+</body>
+</html>
